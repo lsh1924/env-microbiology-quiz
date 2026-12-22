@@ -1,0 +1,2765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="闭卷复习台">
+<meta name="theme-color" content="#F2F2F7">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23232427%22%2F%3E%3Cg%20transform%3D%22rotate(35%2032%2032)%22%20fill%3D%22%23f5f5f7%22%3E%3Crect%20x%3D%2218%22%20y%3D%229%22%20width%3D%2213%22%20height%3D%2234%22%20rx%3D%226.5%22%2F%3E%3Crect%20x%3D%2235%22%20y%3D%2222%22%20width%3D%2213%22%20height%3D%2227%22%20rx%3D%226.5%22%2F%3E%3Ccircle%20cx%3D%2224.5%22%20cy%3D%2251%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2241.5%22%20cy%3D%2214%22%20r%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23232427%22%2F%3E%3Cg%20transform%3D%22rotate(35%2032%2032)%22%20fill%3D%22%23f5f5f7%22%3E%3Crect%20x%3D%2218%22%20y%3D%229%22%20width%3D%2213%22%20height%3D%2234%22%20rx%3D%226.5%22%2F%3E%3Crect%20x%3D%2235%22%20y%3D%2222%22%20width%3D%2213%22%20height%3D%2227%22%20rx%3D%226.5%22%2F%3E%3Ccircle%20cx%3D%2224.5%22%20cy%3D%2251%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2241.5%22%20cy%3D%2214%22%20r%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<title>环境微生物学 · 闭卷复习台</title>
+<meta name="description" content="185 道环境微生物学复习题，包含章节练习、冲刺速刷与模拟闭卷。">
+<style>
+:root {
+ color-scheme:light; --bg:#F2F2F7; --glow:#fcfcff; --card:#FFFFFF; --raised:#f7f7fa;
+ --edge:#E5E5EA; --line:#D1D1D6; --ink:#1D1D1F; --muted:#6E6E73; --weak:#8E8E93;
+ --main:#1D1D1F; --on-main:#FFFFFF; --blue:#007AFF; --blue-text:#0059b9;
+ --glass:rgba(255,255,255,.68); --glass-glint:rgba(255,255,255,.85); --shadow:rgba(31,31,42,.085);
+ --good:#28A745; --partial:#C98200; --again:#D73A49;
+ --good-tint:rgba(40,167,69,.08); --again-tint:rgba(215,58,73,.08); --partial-tint:rgba(201,130,0,.08);
+ --again-border:rgba(215,58,73,.25); --partial-border:rgba(201,130,0,.25);
+ --good-text:#146331; --partial-text:#755000; --again-text:#a32035;
+ --r-xl:27px; --r-card:20px; --r-ui:13px; --ease:cubic-bezier(.22,1,.36,1);
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+ font-synthesis:none;
+}
+:root[data-theme=dark] {
+ color-scheme:dark; --bg:#000; --glow:#17171a; --card:#1C1C1E; --raised:#2C2C2E;
+ --edge:#38383a; --line:#48484a; --ink:#F5F5F7; --muted:#98989D; --weak:#98989D;
+ --main:#F5F5F7; --on-main:#1D1D1F; --blue:#0a84ff; --blue-text:#71b8ff;
+ --glass:rgba(28,28,30,.68); --glass-glint:rgba(255,255,255,.16); --shadow:rgba(0,0,0,.48);
+ --good:#30D158; --partial:#FFD60A; --again:#FF453A;
+ --good-tint:rgba(48,209,88,.14); --again-tint:rgba(255,69,58,.14); --partial-tint:rgba(255,214,10,.14);
+ --again-border:rgba(255,69,58,.32); --partial-border:rgba(255,214,10,.29);
+ --good-text:#80de98; --partial-text:#ffe371; --again-text:#ff918a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 45% 0,var(--glow),transparent 660px),var(--bg);color:var(--ink);font-size:16px;line-height:1.55}
+[hidden]{display:none!important}
+h1,h2,p{margin:0}
+h1{font-size:1.75rem;font-size:clamp(1.75rem,4.3vw,2.65rem);line-height:1.22;letter-spacing:-.035em;overflow-wrap:anywhere}
+h2{font-size:1.23rem;line-height:1.35;letter-spacing:-.02em}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.5}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.shell{width:calc(100% - 44px);max-width:900px;margin-left:auto;margin-right:auto}
+.glass{background:var(--card);border:1px solid var(--edge)}
+.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.icon-button{width:44px;height:44px}
+.icon-button.close{
+ flex:none;border:0;border-radius:50%;padding:0;
+ background:var(--raised);font-size:1.32rem;line-height:1;color:var(--ink);
+}
+main{padding-top:30px;padding-bottom:44px;min-height:75vh}
+.card,.tile,.question-row,.progress-row,.stat{border:1px solid var(--edge);background:var(--card);border-radius:var(--r-card)}
+.muted,.tile span,.tile small,small,.meta,.focus-meta,footer{color:var(--muted)}
+.button{border:1px solid var(--line);border-radius:var(--r-ui);background:var(--card);padding:9px 15px;font-weight:650}
+.button:hover{background:var(--raised)}
+.button.primary{background:var(--main);color:var(--on-main);border-color:var(--main)}
+.button.primary:hover{opacity:.88}
+.button.plain{border-color:transparent;background:transparent;padding-left:8px;padding-right:8px}
+.button.danger{color:var(--again-text)}
+.stats,.quick-grid,.chapter-grid{display:grid;gap:10px}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0}
+.stat{min-width:0;padding:15px 17px}
+.stat span{display:block;font-size:.85rem;color:var(--muted)}
+.stat strong{font-size:clamp(1.4rem,4vw,2rem);display:block;line-height:1.2;font-variant-numeric:tabular-nums;margin-top:4px}
+.stat small{font-size:.84rem;font-weight:500}
+.chapter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{padding:15px;text-align:left;display:grid;gap:3px;align-content:start}
+.tile:hover,.question-row:hover,.progress-row:hover{box-shadow:0 5px 18px var(--shadow);border-color:var(--line)}
+.tile span{font-size:.88rem}
+.tile strong{font-size:1.04rem}
+.section{margin:25px 0 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.section .muted{font-size:.89rem}
+progress{width:100%;height:6px;appearance:none;border:0;background:var(--edge);border-radius:999px;overflow:hidden;display:block;margin:8px 0 0;accent-color:var(--blue)}
+progress::-webkit-progress-bar{background:var(--edge)}
+progress::-webkit-progress-value{background:var(--blue);border-radius:999px}
+progress::-moz-progress-bar{background:var(--blue);border-radius:999px}
+.page-head{margin:12px 0 20px}
+.page-head p{color:var(--muted);margin-top:7px}
+.seg{position:relative;isolation:isolate;display:inline-flex;max-width:100%;overflow-x:auto;scrollbar-width:thin;background:var(--edge);padding:3px;border-radius:var(--r-ui);gap:1px}
+.seg button{padding:5px 12px;min-height:44px;border:0;background:none;border-radius:11px;font-weight:650;font-size:.91rem;white-space:nowrap}
+.seg button:focus-visible{outline-offset:-3px}
+.seg button[aria-pressed=true]{color:var(--on-main)}
+.slide{position:absolute;pointer-events:none;z-index:-1;left:0;top:3px;bottom:3px;width:var(--seg-w,0);transform:translateX(var(--seg-x,0));border-radius:10px;background:var(--main);box-shadow:0 2px 4px var(--shadow);transition:transform .34s var(--ease),width .27s var(--ease)}
+.search-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:12px;margin-top:14px}
+.search-row label,.timer-setting{display:grid;gap:4px;color:var(--muted)}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:44px;min-width:0;font-size:16px;border:1px solid var(--line);border-radius:var(--r-ui);background:var(--raised);padding:10px 12px;color:var(--ink)}
+input[type=checkbox]{width:19px;height:19px;accent-color:var(--main);flex:none}
+textarea{resize:vertical;line-height:1.65}
+.list{display:grid;gap:8px}
+.question-row,.progress-row{display:grid;width:100%;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;text-align:left}
+.question-row small{display:block}
+.pill{display:inline-flex;border-radius:999px;background:var(--raised);color:var(--ink);padding:4px 9px;font-size:.83rem;font-weight:650;white-space:nowrap}
+.progress-row{grid-template-columns:minmax(120px,1fr) minmax(40px,1fr) auto}
+.progress-row progress{margin:0}
+.panel,.empty{padding:18px}
+.empty{text-align:center}
+.empty p{margin:9px 0 14px}
+.empty .actions{justify-content:center}
+.tag-list{padding:0;margin:0;list-style:none}
+.tag-list li{display:flex;align-items:center;justify-content:space-between;min-height:44px;border-bottom:1px solid var(--edge);gap:10px}
+.tag-list li:last-child{border-bottom:0}
+.tag-list span{color:var(--muted)}
+.focus{width:100%;max-width:760px;margin-left:auto;margin-right:auto}
+.focused #footer{visibility:hidden}
+.focus-meta{display:flex;justify-content:space-between;gap:8px;align-items:center;font-variant-numeric:tabular-nums;font-size:.88rem}
+.focus>progress{margin:6px 0 13px}
+.question{padding:18px;padding:clamp(17px,4.5vw,35px);box-shadow:0 10px 24px var(--shadow)}
+.question h1{margin:13px 0 16px;font-size:1.45rem;font-size:clamp(1.38rem,3.5vw,2rem)}
+.question h1:focus{outline:none}
+.meta{display:flex;align-items:center;gap:8px;font-size:.9rem}
+.choices,.blanks{display:grid;gap:8px}
+.choice{display:flex;align-items:center;gap:11px;text-align:left;border:1px solid var(--line);border-radius:var(--r-ui);padding:10px;background:var(--raised);min-height:50px}
+.choice:disabled{opacity:1}
+.letter{display:grid;place-items:center;width:28px;height:28px;flex:none;background:var(--card);border:1px solid var(--edge);border-radius:8px;font-weight:650}
+.choice[aria-pressed=true]:not(:disabled){background:var(--main);border-color:var(--main);color:var(--on-main)}
+.choice[aria-pressed=true]:not(:disabled) .letter{background:transparent;color:inherit}
+.choice small{margin-left:auto}
+.choice.good{border-color:var(--good);background-color:var(--good-tint)}
+.choice.again{border-color:var(--again);background-color:var(--again-tint);animation:shake .26s var(--ease) 1}
+.blanks label,.write-label{color:var(--muted);display:grid;gap:3px;margin-bottom:4px}
+.control-dock{position:-webkit-sticky;position:sticky;bottom:8px;bottom:calc(8px + env(safe-area-inset-bottom, 0px));margin-top:13px;padding:10px 12px;border-radius:18px;z-index:3}
+.control-dock .actions{justify-content:flex-end}
+.keyhelp{display:block;text-align:right;font-size:.78rem;margin:5px 4px 0}
+.answer,.hint{border:1px solid var(--edge);background:var(--raised);margin-top:14px;padding:13px 15px;border-radius:var(--r-ui);scroll-margin-top:92px;scroll-margin-bottom:110px}
+.answer{animation:arrive .27s var(--ease)}
+.answer h2{margin-bottom:8px}
+.answer ol{padding-left:23px;margin:5px 0}
+.answer li+li{margin-top:5px}
+.answer li small{margin-left:6px}
+.answer.good{border-left:3px solid var(--good)}
+.answer.partial{border-left:3px solid var(--partial)}
+.answer.again{border-left:3px solid var(--again)}
+.answer.good h2,.choice.good small{color:var(--good-text)}
+.answer.partial h2{color:var(--partial-text)}
+.answer.again h2{color:var(--again-text)}
+.memory,.matched{margin-top:10px;padding-top:9px;border-top:1px solid var(--edge)}
+.matched span{font-size:.82rem;color:var(--muted)}
+.matched-input{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--edge);border-radius:var(--r-ui);padding:10px 12px;margin-top:5px}
+mark{color:var(--ink);background:transparent;text-decoration:underline .16em var(--blue);text-underline-offset:3px;font-weight:700}
+.check{display:inline-grid;place-items:center;border:1px solid var(--good);border-radius:50%;width:22px;height:22px;font-size:.85rem;animation:check .35s var(--ease)}
+.score-bar{display:flex;overflow:hidden;height:9px;border-radius:999px;background:var(--edge)}
+.score-bar .good{background:var(--good)}.score-bar .partial{background:var(--partial)}.score-bar .again{background:var(--again)}
+.nested{margin-bottom:0}
+.modal-backdrop{position:fixed;overflow:auto;overscroll-behavior:contain;top:0;right:0;bottom:0;left:0;z-index:20;display:grid;place-items:center;padding:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom));background:rgba(0,0,0,.38);animation:fadeIn .18s var(--ease)}
+.modal-backdrop[hidden]{display:none!important}
+.modal-box{width:100%;max-width:540px;max-height:calc(100vh - 36px);overflow-y:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:var(--r-xl);padding:0;box-shadow:inset 0 1px 0 var(--glass-glint),0 22px 70px rgba(0,0,0,.26);animation:arrive .22s var(--ease)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.dialog-inner{padding:19px}
+.dialog-inner header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;gap:10px}
+.dialog-inner p+p,.dialog-inner .actions,.setting+.setting,.timer-setting,.timer-setting+p{margin-top:12px}
+.setting{display:grid;justify-items:start;gap:8px}
+fieldset{border:1px solid var(--edge);border-radius:var(--r-ui);margin:12px 0;padding:8px 11px;min-width:0}
+legend{padding:0 4px;color:var(--muted)}
+.rubric{display:flex;min-height:44px;align-items:center;gap:8px;cursor:pointer}
+.answer-grid-panel{margin-top:15px}
+.answer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:5px;margin-top:8px}
+.answer-grid button{border:1px solid var(--line);border-radius:10px;background:var(--card);min-width:44px;padding:4px}
+.answer-grid [aria-current=step]{outline:2px solid var(--blue);outline-offset:0}
+.answer-grid .filled{background:var(--main);color:var(--on-main)}
+.exam-result summary{min-height:44px;cursor:pointer;padding:12px 14px}
+.exam-result summary small{margin-left:8px;white-space:nowrap}
+.result-body{padding:0 15px 15px}
+.own-answer{white-space:pre-wrap;overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;gap:7px;flex-wrap:wrap;font-size:.82rem;border-top:1px solid var(--edge);padding:12px 0 calc(20px + env(safe-area-inset-bottom))}
+.toast{position:fixed;z-index:50;left:50%;bottom:20px;bottom:calc(20px + env(safe-area-inset-bottom, 0px));transform:translateX(-50%);width:max-content;max-width:calc(100% - 36px);border-radius:14px;padding:10px 14px}
+.notice{margin-top:10px;color:var(--again-text)}
+.enter{animation:arrive .29s var(--ease)}
+@keyframes arrive{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@keyframes shake{0%,100%{transform:translateX(0)}28%{transform:translateX(-4px)}60%{transform:translateX(3px)}}
+@keyframes check{from{transform:scale(.72);opacity:.25}to{transform:scale(1);opacity:1}}
+@media(max-width:710px){
+ .shell{width:calc(100% - 28px)}
+
+ .hero-side{padding:12px}.sample{padding:12px;min-height:120px}.sample strong{font-size:1.2rem}
+ .chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{padding:10px}
+}
+@media(max-width:500px){
+ main{padding-top:17px}
+ .stat{padding:10px 8px}.stat span{font-size:.79rem}.stat small{font-size:.71rem}
+
+ .search-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}
+ .question-row{grid-template-columns:auto minmax(0,1fr);gap:3px 8px}.row-status{grid-column:2}
+ .keyhelp{display:none}.control-dock .actions{justify-content:center}.control-dock .button{padding-left:10px;padding-right:10px}
+
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+
+/* Compact mobile-first overview and full-width practice actions. */
+.hero{padding:29px 16px 12px;text-align:center;border-radius:var(--r-xl)}
+.hero h1{font-size:2rem;margin:0 0 6px}
+.hero .hero-action{display:block;width:100%;max-width:310px;min-height:52px;margin:18px auto 3px}
+.hero-links{display:flex;flex-wrap:wrap;justify-content:center}
+.hero-links .button{font-size:.875rem;color:var(--muted);padding-left:9px;padding-right:9px;margin:0}
+.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}
+.quick{display:flex;align-items:center;justify-content:space-between;padding:12px 15px}
+.quick strong{font-size:1.25rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.chapter{position:relative;grid-template-rows:auto minmax(1.65em,1fr) auto auto;min-height:103px}
+.chapter strong{line-height:1.32}
+.chapter progress{margin-top:6px}
+.chapter .chapter-count{position:absolute;top:8px;right:8px;border-radius:16px;min-width:22px;padding:1px 5px;background:var(--raised);color:var(--muted);text-align:center;font-size:.76rem;line-height:1.5}
+.type-strip{display:flex;flex-wrap:nowrap;overflow-x:auto;padding:3px 3px 5px;-webkit-overflow-scrolling:touch}
+.type-chip{border-radius:999px;font-size:.9rem;white-space:nowrap;flex:none;margin-right:6px}
+.type-chip:last-child{margin-right:0}
+.practice-actions .stretch{flex:1 1 100%;min-height:49px}
+.practice-actions .button.plain{min-height:44px}
+.grade-buttons{width:100%;display:flex}
+.grade-buttons .button{flex:1 1 0;min-height:49px;padding:8px 4px}
+.grade-buttons .button+.button{margin-left:7px}
+.grade-buttons [data-value="again"]{border-color:var(--again-border);color:var(--again-text)}
+.grade-buttons [data-value="again"]:hover,.grade-buttons [data-value="again"]:active{background-color:var(--again-tint)}
+.grade-buttons [data-value="partial"]{border-color:var(--partial-border);color:var(--partial-text)}
+.grade-buttons [data-value="partial"]:hover,.grade-buttons [data-value="partial"]:active{background-color:var(--partial-tint)}
+.key-only{padding-top:5px}
+.focus-meta{flex-wrap:wrap}
+.focus-meta small{font-size:.77rem}
+.copy-proxy{position:fixed;top:0;left:0;width:2px!important;height:2px;min-height:0!important;opacity:.01;pointer-events:none}
+#dialog-box label+textarea{margin-top:5px}
+#toast{max-width:calc(100% - 36px);width:auto;text-align:center}
+@media(max-width:500px){
+  .hero{padding-top:22px}
+  .hero h1{font-size:1.78rem}
+  .focus-meta{gap:3px;font-size:.81rem}
+  .focus-meta small{white-space:nowrap;font-size:.72rem}
+  .chapter{min-height:99px}
+}
+@supports not (display:grid){
+  .chapter-grid,.quick-grid,.stats{display:flex;flex-wrap:wrap;justify-content:space-between}
+  .chapter-grid .chapter,.quick-grid .quick{width:48%;margin-bottom:8px}
+  .stats .stat{width:32%}
+  .modal-backdrop{display:flex;align-items:center;justify-content:center}
+  .choice{width:100%;margin-bottom:7px}
+}
+
+/* 实色阅读表面与悬浮玻璃分别调色。 */
+:root{
+ --safe-t:0px;--safe-r:0px;--safe-b:0px;--safe-l:0px;
+ --r-xl:28px;--r-card:22px;--r-ui:15px;
+ --muted:#58585e;--weak:#58585e;--edge:rgba(0,0,0,.10);--line:rgba(0,0,0,.17);
+ --blue:#55555c;--blue-text:#34343a;
+ --float:rgba(255,255,255,.60);--luminance:1.06;
+ --chrome-hi:rgba(255,255,255,.99);--chrome-side:rgba(255,255,255,.66);
+ --chrome-shadow:rgba(0,0,0,.095);--dock-selection:rgba(35,35,41,.10);
+ --glass-edge:rgba(40,40,48,.12);--rim-hi:rgba(255,255,255,.84);--halo:rgba(255,255,255,.63);
+ --glass-shadow:rgba(31,31,42,.042);--sheet-shadow:rgba(25,25,34,.14);
+ --light-a:#fff;--light-b:#dedee5;--light-c:#fcfcfe;
+ --modal-shade:rgba(28,28,34,.26);--sheen:rgba(255,255,255,.28);
+}
+:root[data-theme=dark]{
+ --muted:#b7b7bd;--weak:#b7b7bd;--edge:rgba(255,255,255,.12);--line:rgba(255,255,255,.21);
+ --blue:#b7b7bf;--blue-text:#dedee4;
+ --float:rgba(32,32,36,.54);--luminance:1.12;
+ --chrome-hi:rgba(255,255,255,.52);--chrome-side:rgba(255,255,255,.19);
+ --chrome-shadow:rgba(0,0,0,.37);--dock-selection:rgba(245,245,247,.16);
+ --glass-edge:rgba(245,245,250,.13);--rim-hi:rgba(255,255,255,.19);--halo:rgba(255,255,255,.09);
+ --glass-shadow:rgba(0,0,0,.20);--sheet-shadow:rgba(0,0,0,.45);
+ --light-a:#191a1e;--light-b:#080809;--light-c:#121317;
+ --modal-shade:rgba(0,0,0,.53);--sheen:rgba(255,255,255,.08);
+}
+@supports (padding-top:env(safe-area-inset-top)){
+ :root{
+  --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);
+ }
+}
+html{overscroll-behavior-y:auto;scroll-padding-top:calc(68px + var(--safe-t));scroll-padding-bottom:calc(88px + var(--safe-b))}
+#app-motion,footer.shell{padding-left:var(--safe-l);padding-right:var(--safe-r)}
+footer.shell{padding-bottom:calc(20px + var(--safe-b))}
+@media(max-width:390px){
+ .hero-links .button{padding-left:5px;padding-right:5px}
+ .progress-row{grid-template-columns:minmax(0,1.8fr) minmax(40px,1fr) auto;gap:6px}
+ .question{padding:14px}
+ .control-dock{padding:8px}
+ .dialog-inner{padding:14px}
+}
+html.eased-edge{overscroll-behavior-y:contain}
+html,body,#dialog-box{-webkit-overflow-scrolling:touch}
+body{background:var(--bg);isolation:isolate}
+body::before,body::after{
+ content:"";position:fixed;top:0;right:0;bottom:0;left:0;
+ pointer-events:none;z-index:-1;
+ transform:translate3d(0,0,0);will-change:transform;
+}
+body::before{
+ background:radial-gradient(ellipse at 14% 3%,var(--light-a),transparent 60%),
+ radial-gradient(ellipse at 93% 38%,var(--light-b),transparent 58%),
+ radial-gradient(ellipse at 26% 95%,var(--light-c),transparent 65%);
+}
+body::after{
+ opacity:.02;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.83' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23808080' d='M0 0h128v128H0z' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+.card,.tile,.stat{
+ background:var(--card);border-color:var(--edge);
+ box-shadow:0 6px 22px var(--glass-shadow);
+}
+.question,.question-row,.progress-row{background-color:var(--card)}
+.answer,.hint,.matched-input,select,textarea{background-color:var(--raised)}
+.question,.answer,.hint,.dialog-inner p{line-height:1.7;overflow-wrap:anywhere}
+.question h1{line-height:1.47}
+.list{gap:0;background:var(--card);border-radius:var(--r-card);box-shadow:0 6px 22px var(--glass-shadow)}
+.list .question-row,.list .progress-row{border:none;border-radius:0;box-shadow:none}
+.list>:first-child{border-top-left-radius:var(--r-card);border-top-right-radius:var(--r-card)}
+.list>:last-child{border-bottom-left-radius:var(--r-card);border-bottom-right-radius:var(--r-card)}
+.list>.exam-result{border:0;background:transparent;box-shadow:none;border-radius:0}
+.list>.exam-result+.exam-result{border-top:1px solid var(--edge)}
+.list .question-row+.question-row,.list .progress-row+.progress-row,
+.setting+.setting{border-top:1px solid var(--edge)}
+.setting+.setting{padding-top:16px;margin-top:16px}
+.setting,.search-row label,.setting>.actions,.meta{min-width:0;overflow-wrap:anywhere}
+.setting{grid-template-columns:minmax(0,1fr)}
+.setting p,.dialog-inner p,.dialog-inner legend,.dialog-inner label,.glass .keyhelp{color:var(--ink)}
+.dialog-inner fieldset{border:0;padding:0;margin:16px 0}
+.dialog-inner legend{font-weight:650}
+.dialog-inner .rubric+.rubric{border-top:1px solid var(--edge)}
+.dialog-inner .seg{background:var(--raised)}
+.dialog-inner .seg button{padding-left:10px;padding-right:10px}
+@media (hover:hover){
+ .list .question-row:hover,.list .progress-row:hover{background-color:var(--raised)}
+}
+.choice,.answer-grid button,.button{background-color:var(--raised)}
+.choice.good{background-color:var(--good-tint);border-color:var(--good)}
+.choice.again{background-color:var(--again-tint);border-color:var(--again)}
+.answer.good{border-left-color:var(--good)}
+.answer.partial{border-left-color:var(--partial)}
+.answer.again{border-left-color:var(--again)}
+.button.primary,.choice[aria-pressed=true]:not(:disabled),.answer-grid .filled{background-color:var(--main)}
+.button.plain{background-color:transparent}
+/* 双弧高光只画在轮廓上，遮罩不可用时由边缘内晕保留层次。 */
+.glass,.modal-box{
+ background-color:var(--card);border-color:var(--glass-edge);
+ box-shadow:inset 0 0 0 1px var(--rim-hi),inset 0 0 12px 1px var(--halo),0 8px 28px var(--chrome-shadow);
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ .glass,.modal-box{
+  background-color:var(--float);
+  -webkit-backdrop-filter:blur(27px) saturate(200%) brightness(var(--luminance));
+  backdrop-filter:blur(27px) saturate(200%) brightness(var(--luminance));
+ }
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ .glass,.modal-box{background-color:var(--card)}
+}
+@supports ((-webkit-mask-composite:xor) or (mask-composite:exclude)){
+ .glass::after,.modal-box::after,.dock-indicator::after{
+  content:"";position:absolute;top:-1px;right:-1px;bottom:-1px;left:-1px;
+  box-sizing:border-box;pointer-events:none;border-radius:inherit;padding:1.5px;
+  background:linear-gradient(138deg,var(--chrome-hi) 3%,var(--chrome-side) 18%,transparent 34%,
+     transparent 65%,var(--chrome-side) 82%,var(--chrome-hi) 98%);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  transition:opacity .16s var(--ease);opacity:.85;
+ }
+}
+.slide{transition:transform .32s var(--ease)}
+#toast,.type-chip,.pill{border-radius:999px}
+button,[data-act],.tile,.question-row,.choice{transition:transform .22s var(--ease),filter .22s var(--ease)}
+button:active:not(:disabled),[data-act]:active:not(:disabled),.tile:active:not(:disabled),.question-row:active:not(:disabled),.choice:active:not(:disabled){
+ transition-duration:.05s;transform:scale(.97);filter:brightness(.94);
+}
+#top .chrome-button:active:not(:disabled),#navigation:active,#navigation.scrubbing{
+ transform:scale(1.05);filter:brightness(1.08);transition-duration:.09s;
+}
+#navigation button:active:not(:disabled){transform:none;filter:none}
+#top .chrome-button:active::after,#navigation:active::after,#navigation.scrubbing::after,
+#navigation.scrubbing .dock-indicator::after{opacity:1;padding:2px}
+#navigation.scrubbing .dock-indicator::after{
+ background:linear-gradient(125deg,var(--chrome-hi),transparent 42%,transparent 64%,var(--chrome-hi));
+}
+@media(hover:hover) and (pointer:fine){
+ .button:hover:not(:disabled),.chrome-button:hover:not(:disabled),#navigation button:hover:not(:disabled),.tile:hover:not(:disabled),.question-row:hover:not(:disabled),.choice:hover:not(:disabled){
+  background-image:linear-gradient(136deg,var(--sheen),transparent 47%);
+ }
+}
+
+#app-motion{min-width:0}
+
+/* Fade a static scrim separately from the movable, readable Sheet. */
+.modal-backdrop{animation:none;background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;isolation:isolate}
+.modal-backdrop::before{
+ content:"";position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;pointer-events:none;
+ background:var(--modal-shade);
+}
+.modal-box{position:relative;animation:none;
+ box-shadow:inset 0 0 0 1px var(--rim-hi),inset 0 0 14px var(--halo),0 14px 42px var(--sheet-shadow);
+}
+.modal-backdrop.sheet-in::before{animation:sheet-fade-in .26s var(--ease) both}
+.modal-backdrop.sheet-out::before{animation:sheet-fade-out .18s var(--ease) both}
+.modal-backdrop.sheet-in .modal-box{animation:sheet-center-in .29s var(--ease) both}
+.modal-backdrop.sheet-out .modal-box{animation:sheet-center-out .18s var(--ease) both}
+.modal-backdrop.sheet-out{pointer-events:none}
+.modal-backdrop.sheet-out *{pointer-events:none!important}
+@keyframes sheet-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes sheet-fade-out{from{opacity:var(--sheet-dim,1)}to{opacity:0}}
+@keyframes sheet-center-in{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes sheet-center-out{to{transform:scale(.975);opacity:0}}
+@keyframes sheet-bottom-in{from{transform:translate3d(0,28px,0);opacity:0}to{transform:translate3d(0,0,0);opacity:1}}
+@keyframes sheet-bottom-out{from{transform:translate3d(0,var(--sheet-y,0px),0)}to{transform:translate3d(0,100%,0);opacity:0}}
+@media(max-width:600px){
+ .modal-backdrop{align-items:end;padding:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+ .modal-backdrop.sheet-in .modal-box{animation-name:sheet-bottom-in}
+ .modal-backdrop.sheet-out .modal-box{animation-name:sheet-bottom-out}
+}
+@supports not (display:grid){
+ @media(max-width:600px){.modal-backdrop{align-items:flex-end}}
+}
+
+#app-motion.edge-return{transition:transform .42s var(--ease)}
+#pull-status{
+ position:fixed;z-index:11;top:65px;top:calc(65px + env(safe-area-inset-top, 0px));
+ left:50%;transform:translate3d(-50%,-6px,0);
+ padding:7px 13px;opacity:0;border-radius:999px;pointer-events:none;
+ white-space:nowrap;font-size:.83rem;font-weight:650;
+ transition:transform .22s var(--ease),opacity .22s var(--ease);
+}
+#pull-status.visible{opacity:1;transform:translate3d(-50%,0,0)}
+#pull-status .pull-ring{
+ display:inline-block;vertical-align:-1px;width:12px;height:12px;margin-right:6px;
+ border:1.5px solid var(--line);border-top-color:var(--ink);border-radius:50%;
+}
+#pull-status.loading .pull-ring{animation:pull-spin .64s linear infinite}
+@keyframes pull-spin{to{transform:rotate(360deg)}}
+
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active),(update:slow){
+ body::before,body::after,.glass::after,.modal-box::after,.dock-indicator::after{display:none}
+ .glass,.modal-box{
+  background:var(--card)!important;border-color:var(--line);box-shadow:none;
+  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+ }
+}
+@media (prefers-contrast:more),(forced-colors:active){
+ :root,:root[data-theme=dark]{
+  --muted:var(--ink);--weak:var(--ink);--line:var(--ink);--edge:var(--ink);
+  --blue:var(--ink);--glass-edge:var(--ink);--modal-shade:rgba(0,0,0,.67);
+ }
+ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--ink)}
+ .button:not(.plain),.list,.seg,.setting .seg{border:1px solid var(--ink)}
+ .seg [aria-pressed=true],#navigation [aria-current=page]{text-decoration:underline;text-underline-offset:3px}
+ .button.primary{border-color:var(--on-main)}
+}
+@media (prefers-reduced-motion:reduce){
+ html,html.eased-edge{overscroll-behavior-y:none}
+ #app-motion,.modal-backdrop::before,.modal-box,
+ #pull-status,#pull-status .pull-ring,button,[data-act],.tile,.question-row,.choice,.enter,.answer,.check{
+  animation:none!important;transition:none!important;transform:none!important;filter:none!important;
+ }
+ #navigation,#navigation.scrubbing,#navigation:active{transform:none!important;filter:none!important}
+ #pull-status,#pull-status.visible{transform:translateX(-50%)!important}
+}
+
+/* The fixed controls sit outside the animated reading surface. */
+#top{
+ position:fixed;top:0;right:0;left:0;z-index:10;
+ padding-top:0;padding-top:env(safe-area-inset-top,0px);
+ pointer-events:none;
+}
+.top-inner{
+ position:relative;display:flex;justify-content:space-between;align-items:center;
+ width:auto;max-width:none;min-height:62px;margin:0;
+ padding:0 14px;
+ padding-left:calc(14px + env(safe-area-inset-left,0px));
+ padding-right:calc(14px + env(safe-area-inset-right,0px));
+}
+#top .chrome-button{
+ position:relative;display:flex;align-items:center;justify-content:center;
+ flex:none;min-width:44px;min-height:44px;height:44px;padding:0;
+ border-radius:999px;color:var(--ink);pointer-events:auto;
+}
+#chrome-leading{width:44px}
+#top .icon-button{font-size:1.28rem;line-height:1}
+#top .icon-button span{display:block;transform:translateY(-1px)}
+body:not(.dock-hidden) #footer{padding-bottom:88px;padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+.app-screen{padding-top:80px;padding-top:calc(80px + env(safe-area-inset-top,0px))}
+#navigation{
+ position:fixed;z-index:9;left:0;right:0;bottom:12px;
+ bottom:calc(12px + env(safe-area-inset-bottom,0px));
+ left:var(--safe-l);right:var(--safe-r);
+ display:flex;flex-wrap:nowrap;gap:0;width:calc(100% - 40px - var(--safe-l) - var(--safe-r));max-width:300px;
+ margin:0 auto;padding:4px;border-radius:999px;
+ transition:opacity .28s var(--ease),transform .30s var(--ease),visibility 0s;
+}
+#navigation .dock-track{
+ position:absolute;top:4px;right:4px;bottom:4px;left:4px;pointer-events:none;
+}
+.dock-indicator{
+ position:relative;display:block;width:33.333333%;height:100%;border-radius:999px;transform:translate3d(0,0,0);
+ border:1px solid var(--glass-edge);background:var(--dock-selection);
+ box-shadow:inset 0 1px 0 var(--rim-hi);
+ transition:transform .32s var(--ease);
+}
+#navigation[data-active=review] .dock-indicator{transform:translate3d(100%,0,0)}
+#navigation[data-active=progress] .dock-indicator{transform:translate3d(200%,0,0)}
+#navigation button{
+ position:relative;flex:1 1 0;min-width:0;padding:5px 6px;
+ border-color:transparent;border-radius:999px;background-color:transparent;
+ color:var(--ink);font-size:.9rem;
+}
+#navigation button[aria-current=page]{font-weight:750}
+#navigation button:focus-visible{outline-offset:-2px}
+.dock-hidden #navigation{
+ opacity:0;transform:translate3d(0,22px,0);
+ pointer-events:none;visibility:hidden;
+ transition:opacity .21s var(--ease),transform .28s var(--ease),visibility 0s .28s;
+}
+#toast,#pull-status{
+ left:calc((100% + var(--safe-l) - var(--safe-r)) / 2);
+ width:max-content;max-width:calc(100% - 36px - var(--safe-l) - var(--safe-r));
+ overflow-wrap:anywhere;pointer-events:none;
+}
+#toast{bottom:calc(77px + var(--safe-b));max-height:calc(100vh - 148px - var(--safe-b) - var(--safe-t))}
+.dock-hidden #toast{
+ top:calc(8px + var(--safe-t));bottom:auto;
+ max-width:calc(100% - 128px - var(--safe-l) - var(--safe-r));font-size:.88rem;
+}
+.modal-backdrop{
+ padding:calc(12px + var(--safe-t)) calc(12px + var(--safe-r)) calc(12px + var(--safe-b)) calc(12px + var(--safe-l));
+}
+.modal-box{
+ min-width:0;max-height:calc(100vh - 28px - var(--safe-t) - var(--safe-b));
+ max-height:calc(100dvh - 28px - var(--safe-t) - var(--safe-b));
+}
+.button{border-radius:999px}
+.control-dock{border-radius:24px}
+@media (max-width:500px){
+ .app-screen{padding-top:75px;padding-top:calc(75px + env(safe-area-inset-top,0px))}
+}
+@media (prefers-contrast:more){
+ .dock-indicator{border-color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){
+ .dock-hidden #navigation{transform:none!important}
+}
+
+/* The viewport snapshots each have an opaque background and stay below the controls. */
+.motion-stage,.route-panel,#swipe-underlay{
+ position:fixed;top:0;right:0;bottom:0;left:0;
+ overflow:hidden;pointer-events:none;
+}
+.motion-stage{z-index:4;contain:paint}
+
+.route-panel{position:absolute;animation-duration:.31s;animation-timing-function:var(--ease);animation-fill-mode:both}
+.route-copy{position:absolute;margin:0;max-width:none;min-height:0}
+.route-copy *{pointer-events:none!important}
+.route-shade{position:absolute;top:0;right:0;bottom:0;left:0;background:#000;opacity:0}
+.push .route-old{animation-name:push-parallax}
+.push .route-new{animation-name:push-cover}
+.push .route-old .route-shade{animation:route-dim .31s var(--ease) both}
+.pop .route-new{animation-name:pop-parallax}
+.pop .route-old{animation-name:pop-cover}
+.pop .route-new .route-shade{animation:route-undim .31s var(--ease) both}
+.tab-next .route-panel,.tab-prev .route-panel{animation-duration:.28s}
+.tab-next .route-old{animation-name:tab-out-left}
+.tab-next .route-new{animation-name:tab-in-right}
+.tab-prev .route-old{animation-name:tab-out-right}
+.tab-prev .route-new{animation-name:tab-in-left}
+@keyframes push-parallax{to{transform:translate3d(-24%,0,0)}}
+@keyframes push-cover{from{transform:translate3d(100%,0,0)}}
+@keyframes pop-parallax{from{transform:translate3d(var(--route-reveal,-24%),0,0)}}
+@keyframes pop-cover{from{transform:translate3d(var(--route-from,0px),0,0)}to{transform:translate3d(100%,0,0)}}
+@keyframes route-dim{to{opacity:.09}}
+@keyframes route-undim{from{opacity:var(--route-shade,.09)}to{opacity:0}}
+@keyframes tab-out-left{to{transform:translate3d(-100%,0,0)}}
+@keyframes tab-out-right{to{transform:translate3d(100%,0,0)}}
+@keyframes tab-in-right{from{transform:translate3d(100%,0,0)}}
+@keyframes tab-in-left{from{transform:translate3d(-100%,0,0)}}
+
+#swipe-underlay{z-index:1;background:var(--swipe-underlay)}
+#app-motion.edge-page{position:relative;z-index:2}
+#app-motion.edge-page.edge-snap{transition:transform .29s var(--ease)}
+:root{--swipe-underlay:#dedee4}
+:root[data-theme=dark]{--swipe-underlay:#141416}
+#navigation,.sheet-grabber{touch-action:none;-webkit-user-select:none;user-select:none}
+#navigation.scrubbing .dock-indicator{
+ transform:translate3d(var(--scrub-x,0px),0,0);
+ transition:none;background-color:var(--dock-drag);
+ box-shadow:inset 0 1px 0 var(--chrome-hi),inset 1px 0 0 var(--chrome-side),0 3px 10px var(--chrome-shadow);
+}
+#navigation.scrubbing button{transform:none;filter:none}
+:root{--dock-drag:rgba(255,255,255,.83)}
+:root[data-theme=dark]{--dock-drag:rgba(245,245,247,.24)}
+.sheet-grabber{display:none}
+@media(max-width:600px){
+ .sheet-grabber{
+  display:flex;position:-webkit-sticky;position:sticky;top:0;z-index:1;align-items:center;justify-content:center;
+  width:100%;min-height:44px;padding:0;border:0;border-radius:999px;background:transparent;
+ }
+ .sheet-grabber::before{
+  content:"";display:block;width:36px;height:4px;border-radius:999px;background:var(--muted);opacity:.68;
+ }
+ .sheet-grabber+.dialog-inner{padding-top:3px}
+}
+.modal-backdrop.sheet-drag .modal-box{transform:translate3d(0,var(--sheet-y,0px),0);animation:none}
+.modal-backdrop.sheet-drag::before{opacity:var(--sheet-dim,1);animation:none}
+.modal-backdrop.sheet-snap .modal-box{transition:transform .28s var(--ease)}
+.modal-backdrop.sheet-snap::before{transition:opacity .28s var(--ease)}
+@media(prefers-reduced-motion:reduce){
+ .motion-stage,#swipe-underlay{display:none!important}
+ #navigation.scrubbing .dock-indicator{transform:translate3d(var(--scrub-x,0px),0,0)}
+}
+@media(prefers-contrast:more), (prefers-reduced-transparency:reduce){
+ #navigation.scrubbing .dock-indicator{background:var(--raised);border-color:var(--ink)}
+}
+
+.reminder-card{margin-top:24px;scroll-margin-top:100px;scroll-margin-top:calc(100px + env(safe-area-inset-top,0px))}
+.reminder-title{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin-bottom:6px}
+.reminder-title .muted{font-size:.87rem}
+.reminder-card details+details{border-top:1px solid var(--edge)}
+.reminder-card summary{min-height:44px;padding:10px 3px;cursor:pointer;font-weight:650}
+.reminder-card ul{margin:3px 0 0;padding-left:23px;padding-right:6px}
+.reminder-card li+li{margin-top:4px}
+
+/* 页面位移只合成内容层。顶栏、底栏和背景均留在外面。 */
+:root{--route-ease:cubic-bezier(.22,1,.36,1)}
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+body::before,body::after{transform:translate3d(0,0,0);will-change:transform}
+.motion-stage{z-index:1;background:transparent}
+.motion-stage.route-above{z-index:4}
+.motion-stage .route-panel,#app-motion.route-active,#app-motion.edge-page{
+ background:var(--bg);will-change:transform,opacity;
+}
+#app-motion.route-active{position:relative;z-index:3}
+.motion-stage,.motion-stage *,#app-motion.route-active,#app-motion.route-active *,
+#app-motion.edge-page,#app-motion.edge-page *{
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+ box-shadow:none!important;transition:none!important;
+}
+.motion-stage .route-copy *{animation:none!important}
+#app-motion.route-active .enter,#app-motion.route-active .answer{animation-delay:-1s}
+#app-motion.route-push,#app-motion.edge-page,.motion-stage.route-above .route-panel{
+ border-left:1px solid var(--line);
+}
+.motion-stage.route-above .route-panel{transform:translate3d(var(--route-from,0px),0,0)}
+#app-motion.route-push,#app-motion.route-tab-next{transform:translate3d(100%,0,0)}
+#app-motion.route-tab-prev{transform:translate3d(-100%,0,0)}
+#app-motion.route-pop{transform:translate3d(var(--route-reveal,-24%),0,0)}
+#app-motion.route-active.route-running,.motion-stage .route-panel{
+ animation-duration:260ms;animation-timing-function:var(--route-ease);animation-fill-mode:both;
+}
+.motion-stage.tab-next .route-panel,.motion-stage.tab-prev .route-panel,
+#app-motion.route-tab-prev.route-running,#app-motion.route-tab-next.route-running{animation-duration:220ms}
+@keyframes real-page-in{to{transform:translate3d(0,0,0)}}
+#app-motion.route-active.route-running{animation-name:real-page-in}
+#app-motion.edge-page.edge-snap{transition:transform 260ms var(--route-ease)!important}
+#navigation .dock-indicator{transform:translate3d(0,0,0);transition:transform 220ms var(--route-ease)}
+#navigation[data-active=review] .dock-indicator{transform:translate3d(100%,0,0)}
+#navigation[data-active=progress] .dock-indicator{transform:translate3d(200%,0,0)}
+#navigation.scrubbing .dock-indicator{
+ transform:translate3d(var(--scrub-x,0px),0,0);transition:none;
+ box-shadow:inset var(--scrub-light,0px) 1px 2px var(--chrome-hi),inset 0 -1px 1px var(--rim-low);
+}
+#navigation button:active:not(:disabled){transform:none;filter:none}
+@media (prefers-reduced-motion:no-preference){
+ #top .chrome-button:active:not(:disabled),body:not(.dock-hidden) #navigation:active,
+ body:not(.dock-hidden) #navigation.scrubbing{
+   transform:scale(1.05);filter:brightness(1.09);transition-duration:85ms;
+ }
+ #app .tile:active:not(:disabled),#app .choice:active:not(:disabled),
+ #app .question-row:active:not(:disabled),#app .progress-row:active:not(:disabled){
+   transform:scale(.97);
+ }
+}
+@media (prefers-reduced-motion:reduce){
+ #app-motion.edge-page.edge-snap{transition:none!important}
+}
+
+.pager{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin:18px 0}
+.pager strong{font-variant-numeric:tabular-nums}
+.pager .button{min-height:44px}
+.fast-recall{width:100%;min-height:96px;white-space:normal}
+.fast-recall[aria-expanded=true]{min-height:44px}
+</style>
+</head>
+<body>
+<header id="top" data-back="false"><div class="top-inner">
+  <button type="button" id="chrome-leading" class="glass chrome-button" data-act="chromeBack" aria-label="返回上一页">
+    <svg class="leading-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="glass chrome-button icon-button" data-act="settings" aria-label="外观与设置" title="外观与设置"><span aria-hidden="true">◐</span></button>
+  <span id="chrome-context" aria-hidden="true" hidden></span>
+</div></header>
+<div id="swipe-underlay" aria-hidden="true" hidden></div>
+<div id="app-motion"><main class="shell app-screen" id="app"></main></div>
+<div id="pull-status" class="glass" aria-hidden="true"><span class="pull-ring"></span><span id="pull-label">松手刷新</span></div>
+<footer class="shell" id="footer"><span>离线可用 · 记录保存在当前浏览器</span></footer>
+<nav id="navigation" class="glass" data-active="home" aria-label="主导航">
+  <span class="dock-track" aria-hidden="true"><span class="dock-indicator"></span></span>
+  <button type="button" data-nav="home" aria-current="page">复习</button>
+  <button type="button" data-nav="review">清单</button>
+  <button type="button" data-nav="progress">进度</button>
+</nav>
+<div id="dialog" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="dialog-title" hidden><div id="dialog-box" class="modal-box" tabindex="-1"></div></div>
+<input id="import-file" type="file" accept=".json,application/json" hidden>
+<div id="toast" class="toast glass" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+<script>
+const chapters=[
+ ['绪论','微生物的分类','三域 · 原核、真核和非细胞型'],
+ ['第1章','病毒','病毒粒子 · 噬菌体 · 溶原'],
+ ['第2章','原核微生物','拟核 · 质粒 · 芽孢 · 细胞内含物'],
+ ['第3章','真核微生物与原生动物','真菌 · 藻类 · 原生动物'],
+ ['第4章','微生物生理','营养 · 光合作用 · 呼吸与发酵'],
+ ['第5章','生长与生存因子','生长曲线 · 连续培养 · 需氧类型'],
+ ['第7章','水体微生物生态','自净 · 氧垂曲线 · 污化带 · 富营养化'],
+ ['第8章','微生物与物质循环','氮循环 · 硫循环 · 磷矿化'],
+ ['第9章','污水微生物处理','活性污泥 · 生物膜 · 污泥膨胀'],
+ ['第10章','深度处理与消毒','生物脱氮除磷 · 人工湿地 · 消毒'],
+ ['第11章','固废与废气处理','好氧堆肥 · 填埋气 · 生物净化']
+];
+const K='名词解释',F='填空',S='单选',A='简答',E='论述';
+const types=[K,F,S,A,E];
+const bank=[];
+function choice(id,c,tag,prompt,choices,[answer],ex){bank.push({id,c,tag,prompt,t:S,choices,answer,ex})}
+function written(id,c,t,tag,prompt,hint,points,ex){bank.push({id,c,t,tag,prompt,hint,points,ex})}
+function fill(id,c,tag,prompt,blanks,ex){bank.push({id,c,t:F,tag,prompt,blanks,ex})}
+choice('intro1',0,'原核与真核','下列哪一类属于原核生物？',['酵母菌','蓝细菌','草履虫','绿藻'],[1],'蓝细菌能光合作用，但没有核膜包着的细胞核，归在细菌里。');
+choice('virus1',1,'病毒基本特征','病毒为什么必须在适宜的活细胞内增殖？',['病毒只能在低温下生存','病毒不能自己完成蛋白质合成等过程','病毒粒子不含遗传物质','病毒有完整的独立代谢系统'],[1],'病毒得借宿主的核糖体等系统。离开宿主仍可能有感染性，但不能独立增殖。');
+choice('virus3',1,'溶原与裂解','溶原菌的典型特征是什么？',['一定已经裂解','丢失了所有遗传物质','携带可随宿主遗传的前噬菌体','不能繁殖'],[2],'溶原时宿主可以继续繁殖，前噬菌体随宿主传给后代。');
+choice('bac1',2,'拟核与质粒','细菌的质粒通常有什么特点？',['必须与主要染色体连成一条 DNA','是独立于主要染色体的遗传元件，通常可自主复制','有核膜包围','负责蛋白质合成'],[1],'主要染色体集中在拟核区。质粒是染色体外的遗传元件。');
+choice('bac3',2,'细胞内含物','PHB 颗粒主要储存什么？',['磷','用于趋磁的铁磁性矿物','碳源和能量','蛋白质合成所需的核糖体'],[2],'PHB 是碳和能量储备。异染颗粒多为多聚磷酸盐。');
+choice('bac5',2,'细胞包被','按典型的革兰阴性菌结构，周质空间位于哪里？',['外膜与细胞质膜之间','核膜与细胞核之间','细胞质膜包围的细胞质内部','外膜外侧'],[0],'革兰阴性菌有内外两层膜，周质区在两膜之间，里面有薄的肽聚糖层。');
+choice('bac7',2,'菌落与菌胶团','活性污泥中细菌靠胞外黏性物质聚成的团块称为什么？',['芽孢','菌落','菌胶团','胞囊'],[2],'菌胶团在水中聚成絮体。菌落一般指固体培养基上肉眼可见的生长群体。');
+choice('euk3',3,'原生动物','草履虫主要靠什么运动？',['菌丝','纤毛','芽孢','磁小体'],[1],'草履虫表面有许多纤毛，摆动时能移动，也能帮助摄食。');
+choice('phys1',4,'培养基','要利用不同微生物产生的颜色变化把它们区分开，主要用哪类培养基？',['选择培养基','鉴别培养基','只含水的培养基','任何培养基都可以'],[1],'选择培养基让目标菌更容易长出来，鉴别培养基用不同反应把它们分开。');
+choice('phys2',4,'发酵和呼吸','发酵和无氧呼吸的主要区别是什么？',['是否需要任何电子受体','是否涉及有机物','末端电子受体来源及获取能量的方式','是否一定产生氧气'],[2],'发酵通常用底物自身形成的有机中间产物接电子。无氧呼吸用外源电子受体并经过呼吸链。');
+choice('grow1',5,'分批培养生长曲线','分批培养时，活菌数在哪一期按近似恒定的比生长速率增加？',['停滞期','对数期','静止期','衰亡期'],[1],'对数期活菌数以近似恒定比例增长。用活菌数的对数作纵轴，这一段近似直线。');
+choice('grow3',5,'恒化与恒浊','恒浊培养装置用什么量做反馈？',['培养液中菌体密度或浊度','菌体颜色','菌落边缘形状','培养瓶材质'],[0],'浊度高了就调节流速。恒化培养则靠设定的稀释速率和限制性营养条件控制状态。');
+choice('grow7',5,'微生物关系','甲受益，乙无明显收益或损害，属于哪种关系？',['寄生','竞争','偏利共生','互利共生'],[2],'偏利共生是一方得利，另一方基本不受影响。互利共生双方都得利。');
+choice('water1',6,'氧垂曲线','氧垂曲线达到最低点时，理想模型中的关系是什么？',['耗氧率约等于复氧率','溶解氧必须为零','复氧率等于零','耗氧率大于复氧率'],[0],'最低点是 DO 从下降转为回升的地方，两个速率在这一点抵消。DO 可以大于零。');
+choice('water2',6,'污化带','按有机污染程度从重到轻，污化带怎么排？',['寡污带 → β-中污带 → α-中污带 → 多污带','多污带 → β-中污带 → α-中污带 → 寡污带','多污带 → α-中污带 → β-中污带 → 寡污带','α-中污带 → 多污带 → β-中污带 → 寡污带'],[2],'先记“多到寡”，中间先 α 后 β。');
+choice('cycle1',7,'氨化与固氮','有机氮转化为氨或铵，称为什么？',['反硝化','氨化','硝化','固氮'],[1],'氨化是把有机物里的氮释放成氨态氮。固氮的起点是 N₂。');
+choice('cycle2',7,'硝化与反硝化','典型硝化中，氮形态变化的顺序是什么？',['NO₃⁻ → NO₂⁻ → NH₄⁺','NH₄⁺ → N₂ → NO₃⁻','NH₄⁺ → NO₂⁻ → NO₃⁻','N₂ → NO₃⁻ → NH₄⁺'],[2],'先把氨态氮氧化成亚硝酸盐，再把亚硝酸盐氧化成硝酸盐。');
+choice('cycle6',7,'磷循环','含磷有机物经矿化后，可释放出什么？',['氮气','磷酸盐','硫酸盐','甲烷'],[1],'矿化把有机结合态的磷转成无机磷。若要净除磷，还要把磷移出系统。');
+choice('process1',8,'活性污泥法','二沉池最主要的作用是什么？',['给曝气池供氧','把污泥和处理水分开','去除大块垃圾','把污水加热'],[1],'曝气池负责生物反应，二沉池让污泥沉下去、清水从上面流出。');
+choice('process4',8,'污泥膨胀','丝状菌膨胀时，二沉池最直接面临什么问题？',['污泥沉降分离变差','污水里所有菌立刻死亡','水温必然升高','回流渠一定堵死'],[0],'丝状菌长得过多会把絮体撑松，污泥不容易压实，出水还可能带泥。');
+choice('process6',8,'污泥运行指标','SV₃₀ 表示什么？',['30 分钟污泥沉降比','混合液悬浮固体浓度','污泥负荷','溶解氧浓度'],[0],'SV₃₀ 看混合液静置 30 分钟后，沉下来的污泥占多少体积。混合液悬浮固体浓度是 MLSS。');
+choice('advanced1',9,'A²/O 流程','从进水到二沉池，A²/O 的三个反应区怎么排？',['好氧 → 厌氧 → 缺氧','缺氧 → 厌氧 → 好氧','厌氧 → 缺氧 → 好氧','缺氧 → 好氧 → 厌氧'],[2],'两个 A 依次是厌氧和缺氧，O 是好氧。');
+choice('advanced2',9,'A²/O 流程','A²/O 的硝化液内回流通常从哪里送到哪里？',['好氧区送到缺氧区','缺氧区送到好氧区','进水送到二沉池','二沉池出水送回格栅'],[0],'好氧区产生硝态氮，把它送回缺氧区，才有条件继续做反硝化。');
+choice('waste1',10,'好氧堆肥','典型好氧堆肥的温度变化分期是什么？',['高温 → 腐熟 → 升温 → 降温','升温 → 高温 → 降温 → 腐熟','升温 → 降温 → 高温 → 腐熟','腐熟 → 降温 → 高温 → 升温'],[1],'前期分解易降解有机物并放热。底物逐步减少后温度回落，堆体进一步稳定。');
+
+written('k-prok',0,K,'原核与真核','原核微生物','核心看细胞核的结构。',['原核微生物的遗传物质不被核膜包围。','主要染色体集中在拟核区，细菌和古菌属于原核生物。'],'看到“无核膜”，就写出拟核和例子。');
+written('k-virus',1,K,'病毒基本特征','病毒','先说结构，再说怎样增殖。',['病毒是无细胞结构的感染因子。','缺乏独立的代谢及蛋白质合成系统，只能在适宜的活宿主细胞内增殖。'],'“无细胞、靠宿主”是最短的答题骨架。');
+written('k-prophage',1,K,'溶原与裂解','前噬菌体','想想温和噬菌体在溶原时留下了什么。',['前噬菌体是处于溶原状态的温和噬菌体遗传物质。','它可以随宿主细胞繁殖传给子代。'],'写的是遗传物质及其状态，别写成一颗完整的病毒粒子。');
+written('k-lysogen',1,K,'溶原与裂解','溶原菌','从名称想，问的是细菌。',['携带前噬菌体的细菌。','可继续繁殖，并在繁殖中将前噬菌体传给后代。'],'前噬菌体是遗传物质，溶原菌是携带它的宿主。');
+written('k-plasmid',2,K,'拟核与质粒','质粒','这段遗传物质和主要染色体是什么关系？',['质粒是独立于细菌主要染色体的染色体外遗传元件。','通常能自主复制，可携带某些附加性状相关的基因。'],'答出“染色体外、可复制”比只写“小环状 DNA”更稳。');
+written('k-spore',2,K,'芽孢','芽孢','它对细菌有什么用？',['某些细菌在不利条件下形成的耐受性休眠结构。','有利于度过不良环境，条件适合时可以萌发。'],'关键词是休眠和抗逆。形成芽孢不会让个体数增加。');
+written('k-floc',2,K,'菌落与菌胶团','菌胶团','用什么把细菌聚在一起？',['细菌依靠胞外黏性物质聚集形成的团块。','是活性污泥絮体的重要组成部分。'],'想象一团细菌被自己分泌的胶黏在一起。');
+written('k-cyst',3,K,'原生动物','胞囊','它常在什么条件下形成？',['一些原生动物在不利环境下形成的保护性休眠结构。','有助于抵抗环境变化，条件改善后可恢复活动。'],'答题时先写“原生动物”，避免和细菌芽孢混写。');
+written('k-growthfactor',4,K,'微生物营养','生长因子','自身合成能力、需求量、物质类型。',['微生物自身不能合成或合成量不足的有机物。','正常生长所需，通常要从外界少量获得。'],'把“自己不够、外面补一点、是有机物”串起来。');
+written('k-ferment',4,K,'发酵和呼吸','发酵','想末端电子受体从哪来，ATP 主要怎么来。',['以底物分解产生的内源有机中间产物作为末端电子受体。','主要通过底物水平磷酸化获得能量。'],'“内源有机受体”是和无氧呼吸区分时最值钱的词。');
+written('k-chemo',5,K,'恒化与恒浊','连续培养','进、出和体积三个词。',['持续加入新鲜培养基。','同时排出等量培养液，使培养体系体积基本恒定。'],'进多少，出多少；营养持续补，体系体积保持住。');
+written('k-generation',5,K,'生长与繁殖','代时','按细菌分裂来想。',['细菌完成一个世代所需的时间。','可理解为由一次分裂到下一次分裂所需的时间。'],'“一代花多久”，单位是时间。');
+written('k-self',6,K,'水体自净','水体自净','列出三类过程，再说变化结果。',['污染物进入水体后，发生物理、化学和生物过程。','这些过程使污染逐渐减轻，水质逐步恢复。'],'写清楚“靠什么恢复”，不要只写“水变干净”。');
+written('k-do',6,K,'氧垂曲线','氧垂曲线','先确定横轴和纵轴是什么。',['有机污染物进入河流后，溶解氧沿下游变化的曲线。','典型形态是先降低，到达最低点后逐渐回升。'],'横轴是沿河方向的距离，纵轴是 DO。');
+written('k-eut',6,K,'富营养化','富营养化','从营养盐写到水质。',['水体氮、磷等营养盐过量。','导致藻类等初级生产者异常增殖，并引起水质恶化。'],'记“氮磷多 → 藻类多 → 水质变差”。');
+written('k-ammo',7,K,'氨化与固氮','氨化作用','只问氮从哪一种形态变到哪一种。',['微生物分解含氮有机物。','有机氮被转化为氨或铵态氮。'],'氨化起点是有机氮，固氮起点是 N₂。');
+written('k-nit',7,K,'硝化与反硝化','硝化作用','按两个氧化步骤说。',['典型硝化是在有氧条件下发生的氧化过程。','氨态氮先变为亚硝态氮，随后变为硝态氮。'],'先亚硝酸盐，后硝酸盐。');
+written('k-film',8,K,'生物膜法','生物膜','载体、微生物、附着。',['微生物在载体表面附着生长。','微生物及其胞外基质共同形成的膜状群落。'],'把“附着在载体上”说清楚。');
+written('k-bulk',8,K,'污泥膨胀','污泥膨胀','抓住沉降性能这条主线。',['活性污泥絮体沉降与压实性能变差。','常表现为沉降体积或污泥体积指数升高，严重时随出水流失。'],'“污泥多”本身不等于膨胀，要看能不能沉稳。');
+written('k-disinfect',9,K,'水处理消毒','消毒','回答目标和范围。',['杀灭或灭活传播媒介或水中具有卫生危害的微生物。','处理以达到卫生要求为目标，不要求灭除所有芽孢。'],'灭菌看是否去除所有微生物，消毒看是否达到卫生要求。');
+written('k-compost',10,K,'好氧堆肥','好氧堆肥','写明条件、作用者、结果。',['由好氧微生物在有氧条件下分解可降解有机固体废物。','有机物经转化逐步稳定，最终形成腐熟产物。'],'“有氧、分解、稳定”三个词够你起笔。');
+
+fill('f-domains',0,'微生物分类','三域系统包括细菌域、〔1〕和〔2〕。',[['古菌域','古菌','古细菌域'],['真核生物域','真核域','真核生物']],'古菌是独立的一域。');
+fill('f-name',0,'学名书写','双名法中，属名首字母用〔1〕，种加词用〔2〕字母。',[['大写'],['小写']],'属名在前，种加词在后。');
+fill('f-phage',1,'噬菌体与病毒','以细菌为宿主的病毒称为〔1〕。',[['噬菌体','细菌病毒']],'“噬菌体”说的是宿主类型。');
+fill('f-content',2,'细胞内含物','异染颗粒主要储存〔1〕，PHB 颗粒可作为〔2〕和能量的储备。',[['多聚磷酸盐','多聚磷酸','聚磷酸盐','磷酸盐'],['碳源','碳','碳素']],'异染颗粒记磷，PHB 记碳。');
+fill('f-cell',2,'拟核与质粒','细菌主要染色体集中在〔1〕；独立于主要染色体、通常可自主复制的遗传元件叫〔2〕。',[['拟核','拟核区','核区'],['质粒']],'主要染色体看拟核，染色体外看质粒。');
+fill('f-yeast',3,'酵母菌','不少酵母主要通过〔1〕增殖；芽体连接成串，可形成〔2〕。',[['出芽','出芽生殖','芽殖'],['假菌丝']],'芽体连在一起，所以看起来像菌丝。');
+fill('f-media',4,'培养基','帮助目标微生物优先生长的培养基是〔1〕；利用生化反应差异区分微生物的培养基是〔2〕。',[['选择培养基','选择性培养基'],['鉴别培养基','鉴别性培养基']],'选择是让谁长，鉴别是看长出来的有什么区别。');
+fill('f-light',4,'光合作用','光能自养微生物从〔1〕获得能量，常以〔2〕为主要碳源。',[['光','光能','光照','光线','太阳光'],['CO₂','CO2','二氧化碳','无机碳']],'能量来源和碳来源，分开记。');
+fill('f-growth',5,'分批培养生长曲线','停滞期之后，细菌进入〔1〕期；活菌数大致维持不变的时期是〔2〕期。',[['对数','对数期','指数','指数期','对数生长期'],['静止','静止期','稳定','稳定期','平衡','平衡期']],'先适应，再加速增长；活菌数量稳定就是到平台了。');
+fill('f-chemo',5,'恒化与恒浊','恒化培养常靠限制性营养物和〔1〕来控制；恒浊培养以〔2〕作为反馈信号。',[['稀释速率','稀释率','稀释速度'],['浊度','菌体密度','细胞密度']],'恒浊的“浊”就是反馈量。');
+fill('f-oxygen',6,'氧垂曲线','DO 下降段，耗氧率〔1〕复氧率；最低点两者〔2〕。',[['大于','高于','超过','＞','>'],['相等','约相等','基本相等','近似相等','≈','=']],'看净变化方向，比死记曲线形状更牢靠。');
+fill('f-zone',6,'污化带','多污带 → 〔1〕 → 〔2〕 → 寡污带。',[['α-中污带','α中污带','alpha中污带','a中污带'],['β-中污带','β中污带','beta中污带','b中污带']],'从重到轻：多、α、β、寡。');
+fill('f-index',6,'P/H 与 BIP','有机污染通常加重时，P/H 往往〔1〕，BIP 往往〔2〕。',[['降低','下降','减小','变小'],['升高','上升','增大','变大','提高']],'有机污染重时异养者占优，P/H 低，BIP 高。');
+fill('f-nit',7,'硝化与反硝化','硝化过程可简写为 NH₄⁺ → 〔1〕 → 〔2〕。',[['NO₂⁻','NO2-','亚硝酸盐','亚硝酸根','亚硝态氮'],['NO₃⁻','NO3-','硝酸盐','硝酸根','硝态氮']],'先亚硝，后硝酸。');
+fill('f-anammox',7,'厌氧氨氧化','厌氧氨氧化中，NH₄⁺ 供电子，〔1〕受电子，主要生成〔2〕。',[['NO₂⁻','NO2-','亚硝酸盐','亚硝酸根','亚硝态氮'],['N₂','N2','氮气','分子氮']],'铵加亚硝酸盐，主要产物是氮气。');
+fill('f-sludge',8,'活性污泥法','活性污泥的混合液在〔1〕中完成固液分离，部分沉下来的污泥回到〔2〕池。',[['二沉池','二沉','二次沉淀池'],['曝气','曝气池']],'用“二沉分离、曝气反应、回流保菌”串起流程。');
+fill('f-methane',8,'厌氧消化','厌氧消化中，产甲烷微生物归在〔1〕域。',[['古菌','古菌域','古细菌']],'主要负责产甲烷的是古菌。');
+fill('f-ao',9,'A²/O 流程','A²/O 的顺序是厌氧区 → 〔1〕区 → 〔2〕区。',[['缺氧','缺氧区','缺氧池'],['好氧','好氧区','好氧池']],'两个 A：厌氧、缺氧；O：好氧。');
+fill('f-p',9,'生物除磷','聚磷菌典型情况下厌氧〔1〕，好氧过量〔2〕。',[['释磷','释放磷','释放磷酸盐'],['吸磷','吸收磷','吸收磷酸盐']],'记“厌氧放，好氧收，排泥带走”。');
+fill('f-gas',10,'填埋气','填埋气主要由 CH₄ 和〔1〕组成。',[['CO₂','CO2','二氧化碳']],'填埋气里两种主角：甲烷和二氧化碳。');
+
+written('a-compare',1,A,'溶原与裂解','比较烈性噬菌体与温和噬菌体。','分共同点、烈性、温和三点说。',['二者都是以细菌为宿主的病毒。','烈性噬菌体感染后走裂解途径，子代释放时宿主裂解。','温和噬菌体可使宿主进入溶原状态，也可进入裂解途径；溶原时前噬菌体能随宿主传递。'],'看到“温和”先想到两条路，再写溶原时宿主仍能繁殖。');
+written('a-envelope',2,A,'细胞包被','比较典型革兰阳性菌和革兰阴性菌的细胞包被及染色结果。','按肽聚糖、外膜、颜色三条比。',['阳性菌一般有较厚的肽聚糖层，无典型的革兰阴性菌外膜，染后呈紫色。','阴性菌一般肽聚糖层较薄，有外膜，复染后呈红色或粉红色。','脱色后阳性菌保留结晶紫–碘复合物；阴性菌脱色后呈现复染色。'],'先写“厚紫、薄红”，再补“阴性菌有外膜”。');
+written('a-proto',3,A,'原生动物','原生动物对污水生物处理有哪些作用？','写一个处理作用，再写一个指示作用。',['可摄食游离细菌和细小颗粒，有助于出水澄清。','群落组成和活动状态可辅助判断运行情况，如稳定系统中常能观察到附着型纤毛虫。','结合有无附着、活动强弱和水质指标综合判断。'],'考场至少答出“摄食”和“指示”两点，再举一个例子。');
+written('a-metab',4,A,'发酵和呼吸','比较好氧呼吸、无氧呼吸和发酵。','先列三种末端电子受体，再补 ATP 来源。',['好氧呼吸以 O₂ 为末端电子受体，利用呼吸链获得能量。','无氧呼吸以非氧的外源物质为末端电子受体，例如硝酸盐，也利用呼吸链。','发酵通常以底物产生的内源有机中间产物为末端电子受体，ATP 主要来自底物水平磷酸化。'],'按“氧、其他外源物、内源有机物”答，区分最快。');
+written('a-transport',4,A,'物质运输','微生物跨膜运输的常见方式有哪四种？说明基本区别。','依次看顺不顺浓度梯度、是否依赖载体、有没有化学变化。',['单纯扩散：顺浓度梯度，通常不依赖载体。','促进扩散：借助载体或通道，顺浓度梯度，无须额外供能。','主动运输：需要能量，可逆浓度或电化学梯度。','基团转位：运输与化学反应耦合，物质跨膜时发生化学改变。'],'答“基团转位”一定带上“进去时变了”。');
+written('a-growth',5,A,'分批培养生长曲线','分批培养的四个基本生长时期是什么？各期活菌数有什么特点？','用“适应、快增、持平、下降”排顺序。',['停滞期：适应新环境，活菌数变化小。','对数期：活菌数近似指数增长。','静止期：增长和死亡大体相抵，活菌数相对稳定。','衰亡期：死亡占优势，活菌数下降。'],'静止期说的是总数相对稳定，群体中仍可有个体分裂。');
+written('a-continuous',5,A,'恒化与恒浊','连续培养为什么能维持体积？恒化和恒浊各靠什么控制？','先写液体平衡，再对比控制量。',['进新鲜培养基，同时流出等量培养液，使体系体积基本恒定。','恒化以限制性营养物和设定稀释速率控制培养状态。','恒浊根据菌体密度或浊度调节流量。'],'遇到“反馈”想恒浊，遇到“限制性营养”想恒化。');
+written('a-do',6,A,'氧垂曲线','说明有机污染后氧垂曲线的三个阶段及成因。','按下降、最低、回升写三句。',['下降：微生物分解有机物耗氧，耗氧率大于复氧率。','最低点：耗氧率与复氧率约相等，DO 由降转升。','回升：有机污染负荷下降，复氧率超过耗氧率，DO 逐步恢复。'],'用速率大小解释每段，最低点不需要写成零。');
+written('a-eut',6,A,'富营养化','简述水体富营养化的主要成因、后果和控制方向。','从输入到藻类，再到水质。',['生活污水、农业径流等带入过量氮、磷，营养盐积累。','藻类异常增长，可能形成水华；藻体分解会耗氧，影响水生生物和水质。','从源头削减氮磷输入，并改善污水脱氮除磷。'],'写危害时，把“藻类分解会耗氧”这一步补上。');
+written('a-sulfur',7,A,'硫循环','简述硫酸盐还原和硫氧化的方向，并各举一个环境影响。','一条向低价硫，一条往回氧化。',['硫酸盐还原可把高价态硫转成硫化物，可能导致恶臭等问题。','硫氧化可将硫化物或单质硫氧化成硫酸盐等，产物取决于环境条件，某些情形可引起酸化。'],'先写还原产硫化物，再写氧化往硫酸盐走。');
+written('a-film',8,A,'生物膜法','简述生物膜形成、净化污水和更新的过程。','按附着、反应、脱落更新组织。',['微生物在载体上附着，分泌胞外基质，逐渐形成生物膜。','污染物传入膜，微生物吸收和转化。氧的传质可造成外层好氧、内层缺氧或厌氧。','老化或过厚的生物膜可脱落，剩余菌群继续生长更新。'],'按“先贴上，再分解，最后脱落更新”记。');
+written('a-dis',9,A,'水处理消毒','比较氯、臭氧和紫外线消毒的主要特点。','一个能留余量，一个强氧化，一个靠照射。',['氯消毒依靠含氯活性物质杀灭或灭活微生物，可留余氯，需关注消毒副产物。','臭氧是强氧化剂，反应快，通常难保持持续的消毒余量。','紫外线损伤微生物遗传物质，出水不留持续的紫外消毒余量，处理效果受透光性影响。'],'考试常问：需要持续余量，先想到氯。');
+written('a-gas',10,A,'废气生物净化','简述废气生物处理原理，并列举三类常见装置。','先说传质，再说微生物转化。',['污染物先从气相转移到水相或湿润生物膜中。','可生物降解的成分被微生物利用、分解或转化。','常用装置有生物过滤装置、生物滴滤装置和生物洗涤装置。'],'只写“菌能吃污染物”容易丢传质这一步。');
+
+written('e-community',3,E,'原生动物','论述如何借助原生动物观察活性污泥运行状态。','答题骨架：作用 → 观察什么 → 如何判断 → 局限。',['作用：原生动物摄食游离细菌和微小颗粒，帮助澄清出水。','观察：看优势类群、数量变化和活动状态。处理状态稳定时往往能看到附着型纤毛虫等。','判断：类群变化可提示负荷、溶氧、污泥龄或毒性冲击发生变化。','验证：结合出水水质、DO、污泥沉降和运行记录，避免凭某一种生物直接下结论。'],'用“看到什么，说明什么，还要查什么”把分拿齐。');
+written('e-self',6,E,'水体自净','论述有机污染进入河流后的自净过程，并说明如何做生物学评价。','从污染输入写到水质恢复，最后列两类评价证据。',['自净作用：物理上发生稀释、混合和沉降，化学上发生氧化还原等转化，生物上微生物降解有机物。','DO 变化：起初耗氧超过复氧，DO 下降；最低点两率相当，随后复氧占优使 DO 回升。','群落变化：可结合耐污与清洁水指示生物，说明多污带至寡污带的变化趋势。','综合评价：污染加重时 P/H 常下降、BIP 常升高，与 DO、BOD 等水质指标对照判断。'],'论述用四段：过程、曲线、污化带、指标。');
+written('e-nitrogen',7,E,'氮循环','论述氮循环中典型的微生物过程及其在城镇污水脱氮中的意义。','先答四个转换，再把两步关键过程放进污水系统。',['固氮把 N₂ 转换为可利用的还原态氮，氨化将有机氮矿化为氨态氮。','有氧条件下，典型硝化将 NH₄⁺ 经 NO₂⁻ 氧化成 NO₃⁻。','缺氧条件下，典型反硝化将硝态氮还原成 N₂ 等气体。','常规生物脱氮把好氧硝化与缺氧反硝化衔接，例如将硝化液回流至缺氧区。','点明净去除：硝化主要改变氮的形态，反硝化把氮转成气态移出水体。'],'先写箭头再写环境条件，最后补“谁把氮真正带走”。');
+written('e-bulk',8,E,'污泥膨胀','论述活性污泥膨胀的现象、成因、危害与处理思路。','四段分别写“看、找、影响、改”。',['现象：絮体松散，沉降压实不良，SVI 可能升高。','可能成因：丝状菌过度生长，受低 DO、营养不平衡、负荷变化等条件影响；也有非丝状膨胀。','危害：二沉池固液分离变差，出水夹带污泥，系统有效污泥量受影响。','处理：先结合镜检、DO、负荷和进水检查成因，再针对性调整供氧、负荷、营养或污泥运行条件。'],'“先诊断再调整”比背一套通用操作更好写。');
+written('e-sludge',8,E,'活性污泥法','论述活性污泥如何净化污水，以及如何判断系统运行是否稳定。','按作用机理、工艺分工、监测指标三块展开。',['絮体通过吸附截留部分污染物，微生物分解有机物，一部分转为生物量。','曝气池提供生物反应环境，二沉池固液分离。回流污泥维持生物量，剩余污泥排出。','结合 DO、MLSS、SV₃₀ 或 SVI、进水负荷和出水水质看运行。','发现沉降或出水异常时，把镜检或污泥状态与负荷、供氧、回流和排泥记录对应。'],'写工艺时一定交代“回流”和“排泥”各干什么。');
+written('e-ao',9,E,'A²/O 流程','结合 A²/O，论述生物脱氮与生物除磷的过程。','写三个区，再写两条回流和排泥。',['厌氧区：聚磷菌摄取易利用有机物并储存，伴随释磷。','缺氧区：反硝化微生物利用回流液的硝态氮，在适合条件下将其转为气态氮。','好氧区：硝化进行，聚磷菌过量吸磷。','硝化液由好氧区回流到缺氧区，沉淀污泥按典型流程回流至厌氧区。','排出富磷剩余污泥，才把磷移出系统。'],'两件真正移出的事：氮变气走，磷随泥走。');
+written('e-compost',10,E,'好氧堆肥','论述好氧堆肥分期及运行条件如何影响腐熟。','按四期交代温度，再按通气和水分谈管理。',['升温期：微生物利用易降解有机物并放热，堆温上升。','高温期：适应高温的微生物继续分解有机物，堆体维持较高温度一段时间。','降温与腐熟：易降解底物减少，产热下降，堆体继续稳定。','通气为好氧分解提供氧；水分太少会限制活动，太多会影响通气。原料碳氮配比与孔隙条件也影响进程。'],'温度的起落要能解释，不能只会背四个阶段。');
+
+
+// 名词解释
+written('k-capsid',1,K,'病毒基本特征','衣壳','说清它是什么做的，包着什么。',['由蛋白质亚单位组成、包围病毒基因组的结构。','它可保护病毒核酸，并与病毒颗粒的形态和对称性有关。'],'衣壳是蛋白质结构。核酸和衣壳合在一起叫核衣壳。');
+written('k-capsule',2,K,'细胞包被','荚膜','想位置、状态和作用。',['某些细菌细胞壁外紧密包被、具有一定结构的黏性物质层。','可起到保护细胞和帮助黏附等作用。'],'荚膜在细胞壁外。遇到问运动的题，想鞭毛。');
+written('k-colony',2,K,'菌落与菌胶团','菌落','它在哪里形成？肉眼能看到吗？',['一个微生物细胞或一团细胞在固体培养基上繁殖。','繁殖后形成肉眼可见的群体。'],'菌落是在固体表面长出来的，菌胶团是在水里黏成一团的。');
+written('k-pseudohypha',3,K,'酵母菌','假菌丝','从酵母出芽后的变化说起。',['酵母出芽后子细胞未及时分离。','连续相接的细胞形成丝状结构，细胞连接处通常可见缢缩。'],'一串芽体连起来，看着像菌丝。');
+written('k-translocation',4,K,'物质运输','基团转位','运输前后，物质本身发生了什么？',['基团转位是与化学反应偶联的一种跨膜运输。','被运输的物质在通过膜的过程中发生化学变化。'],'抓两件事：过膜，同时改结构。');
+written('k-degeneration',5,K,'菌种退化与保藏','菌种退化','菌种还能长，但什么变了？',['菌种在传代、培养或保存过程中，原有的优良性状减弱或丧失。','可表现为产量、代谢能力或其他目标性状下降。'],'菌活着和菌好用是两回事。');
+written('k-zone',6,K,'污化带','污化带','想河流下游为什么会分区。',['有机污染水体在自净过程中，沿水流方向逐渐形成的不同区段。','各区段的污染程度、水质和典型生物群落有差别。'],'水质逐段变化，住在里面的生物也跟着换。');
+written('k-denit',7,K,'硝化与反硝化','反硝化作用','按条件、底物、产物来写。',['在缺氧等适宜条件下，微生物利用硝酸盐或亚硝酸盐作为电子受体。','这些含氮物质经还原，可形成氮气等气态产物。'],'硝化把氮氧化到硝态，反硝化把硝态氮往氮气方向还原。');
+written('k-srt',8,K,'污泥运行指标','污泥龄（SRT）','问的是固体待多久，还是水待多久？',['处理系统内固体，主要是活性污泥中的微生物，所经历的平均停留时间。','它反映污泥固体在系统中的更新快慢。'],'看到污泥龄，就想“菌和固体在系统里平均待多久”。');
+
+// 填空
+fill('f-nucleocapsid',1,'病毒基本特征','病毒的基因组核酸与蛋白质衣壳合称为〔1〕；有些病毒在其外还有〔2〕。',[['核衣壳'],['包膜','囊膜','外包膜']],'从里往外想：核酸加衣壳，部分病毒还有包膜。');
+fill('f-cell-structures',2,'细胞包被','典型革兰阴性菌的薄肽聚糖层位于外膜和〔1〕之间，这一区域叫〔2〕。',[['细胞质膜','细胞膜','质膜','内膜'],['周质空间','周质区','周质']],'外膜和内膜夹着周质空间，薄肽聚糖就在里面。');
+fill('f-protozoa-motion',3,'原生动物','变形虫主要靠〔1〕运动，眼虫主要靠〔2〕运动。',[['伪足'],['鞭毛']],'变形虫伸出伪足，眼虫甩鞭毛，草履虫摆纤毛。');
+fill('f-holoenzyme',4,'酶','按本课口径，需要辅助因子的酶，其全酶由酶蛋白和〔1〕组成；活性中心包括结合部位与〔2〕部位。',[['辅助因子','辅因子'],['催化','催化部位']],'先结合好底物，再由催化部位促成反应。');
+fill('f-growth-factor-measures',5,'生长测定','平板活菌计数常用〔1〕表示形成的菌落单位；用〔2〕可间接比较培养液中的菌量。',[['CFU','菌落形成单位','菌落形成数'],['浊度','光密度','OD','吸光度']],'菌落数用 CFU。浊度反映混浊程度，只能间接估算菌量。');
+fill('f-reoxygenation',6,'氧垂曲线','典型氧垂曲线的回升段，复氧率〔1〕耗氧率，DO 逐渐〔2〕。',[['大于','超过','高于','＞','>'],['升高','增加','上升','回升']],'水里补回来的氧比耗掉的多，DO 才会回升。');
+fill('f-carbon-cycle',7,'碳循环','自养微生物可固定〔1〕形成有机碳；厌氧分解形成的可燃气体之一是〔2〕。',[['二氧化碳','CO2','CO₂'],['甲烷','CH4','CH₄']],'固碳把二氧化碳变进有机物。厌氧产气时，能烧的是甲烷。');
+fill('f-sludge-index',8,'污泥运行指标','MLSS 表示〔1〕，SVI 表示〔2〕。',[['混合液悬浮固体浓度','混合液悬浮物浓度','混合液悬浮固体质量浓度'],['污泥体积指数','污泥容积指数']],'MLSS 看单位体积里的悬浮固体有多少，SVI 看单位质量污泥沉下来占多大体积。');
+fill('f-phosphorus-removal',9,'生物除磷','聚磷菌吸磷后，要把磷真正移出系统，应排出富磷的〔1〕。',[['剩余污泥','富磷剩余污泥','富磷污泥','排放的剩余污泥']],'吸磷只是把磷从水里搬进菌体，排泥才把它搬出系统。');
+fill('f-compost-peak',10,'好氧堆肥','按典型温度变化，好氧堆肥依次经历升温期、高温期、〔1〕期和〔2〕期。',[['降温','降温期','冷却','冷却期'],['腐熟','腐熟期','成熟','成熟期']],'先升温，经历高温后往下回落，最后继续腐熟。');
+
+// 单选
+choice('x-classification',0,'原核与真核','下列哪组微生物都具有核膜包被的细胞核？',['酵母和小球藻','蓝细菌和酵母','古菌和草履虫','放线菌和蓝细菌'],[0],'酵母是真菌，小球藻是真核藻类。蓝细菌、放线菌和古菌都属于原核微生物。');
+choice('x-virus-size',1,'病毒基本特征','关于完整病毒粒子的结构，哪项正确？',['所有病毒粒子都有包膜','病毒衣壳由肽聚糖组成','病毒基因组为 DNA 或 RNA，部分病毒在衣壳外另有包膜','所有病毒粒子都有完整核糖体'],[2],'一般病毒粒子含基因组和蛋白质衣壳。包膜只在部分病毒中存在。');
+choice('x-blue-bacteria',2,'原核与真核','念珠藻和衣藻都能进行产氧光合作用，为什么分属不同类群？',['前者为原核蓝细菌，后者为真核藻类','前者没有色素，后者才有色素','前者属于真菌，后者属于细菌','前者和后者都属真核，只是颜色不同'],[0],'能放氧不是区分原核和真核的标准。要看细胞核等细胞结构。');
+choice('x-gram-result',2,'细胞包被','某菌的外层有含脂多糖的外膜，肽聚糖层薄。按典型结构和染色结果判断，最终通常呈什么颜色？',['红色或粉红色','紫色','蓝色','无色'],[0],'有含脂多糖的外膜，说明它符合典型革兰阴性菌的包被结构；最终看到复染的颜色。');
+choice('x-fungal-spores',3,'真菌','按课上常见例子，曲霉和青霉常产生哪类繁殖结构？',['细菌芽孢','分生孢子','原生动物胞囊','异形胞'],[1],'曲霉、青霉常产生分生孢子。根霉、毛霉则常用孢囊孢子来辨认。');
+choice('x-catalysis',4,'酶','对同一可逆反应加酶，下面哪项变化一定符合酶催化的基本特性？',['改变反应平衡常数','使催化过程吸收更多热量','降低反应活化能','只能加快正反应，不能加快逆反应'],[2],'酶让体系更快接近平衡，但不改变平衡位置。');
+choice('x-facilitated',4,'物质运输','某底物借助膜蛋白从高浓度一侧移向低浓度一侧，不额外消耗代谢能，也不改变结构。这是哪种运输？',['主动运输','促进扩散','基团转位','单纯扩散'],[1],'顺梯度、不用额外供能、有膜蛋白参与。这三个条件指向促进扩散。');
+choice('x-facultative',5,'需氧类型','一类微生物在有氧时能进行有氧代谢，没有氧时仍能用其他途径生长。它最符合哪种类型？',['专性好氧','专性厌氧','微好氧','兼性厌氧'],[3],'兼性厌氧菌有氧也能长，没氧也能换一种代谢方式继续生长。');
+choice('x-stationary',5,'分批培养生长曲线','营养不足、代谢产物积累后，活菌总数在一段时间内近似不变。对此最恰当的解释是什么？',['所有细胞都停止代谢','增长量和死亡量大致相当','所有细菌都立即形成芽孢','细胞仍按对数期速率增长，但完全没有死亡'],[1],'静止期描述的是活菌数总体稳定，其中仍可有一部分细胞繁殖，也有一部分死亡。');
+choice('x-water-index',6,'P/H 与 BIP','沿同一条河流下游监测，发现 DO 逐步回升、有机污染减轻。通常预期 P/H 和 BIP 怎样变化？',['P/H 回升，BIP 下降','P/H 与 BIP 一起回升','P/H 下降，BIP 回升','P/H 与 BIP 一起下降'],[0],'水体向较清洁状态恢复时，光能自养者相对回升，无叶绿素微生物占比通常下降。');
+choice('x-algal-bloom',6,'富营养化','一场水华消退后，水中溶解氧反而降低。最可能的直接原因是什么？',['藻类死亡立即释放大量氧气','藻体分解带来的微生物耗氧增加','水中所有微生物停止呼吸','只有风速变化能影响 DO'],[1],'水华退了，死藻还要分解。分解过程会耗氧，可能造成缺氧。');
+choice('x-nitrogen-fix',7,'氨化与固氮','豆科植物与根瘤菌共生时，固氮的转化方向是什么？',['有机氮 → 氨态氮','氨态氮 → 亚硝态氮','硝态氮 → 氮气','氮气 → 氨态氮'],[3],'固氮的输入是氮气。以有机氮为起点产生氨的是氨化。');
+choice('x-sulfur-reduction',7,'硫循环','在还原性沉积物中，若微生物把硫酸盐作为电子受体，最直接的含硫产物通常是哪一类？',['硫化物','硝酸盐','碳酸盐','有机磷'],[0],'硫酸盐还原可生成硫化物。若形成并逸出硫化氢，常会带来臭味。');
+choice('x-sludge-float',8,'污泥异常','二沉池污泥起初沉降正常，随后带着细小气泡成片浮起。哪项判断最符合现象？',['一定是丝状菌膨胀','可能发生反硝化产气，气泡托起污泥','活性污泥已完全失去沉降性','仅依据上浮就能确定进水含毒物'],[1],'先沉下去再被气泡托起，更像产气导致的上浮；膨胀的核心是沉降和压实性能差。');
+choice('x-wetland-flow',9,'人工湿地','污水以水平流动方式穿过湿地填料层，水面在填料表面以下。这属于哪种人工湿地？',['表面流湿地','水平潜流湿地','垂直潜流湿地','生物转盘'],[1],'潜流指水走在填料表面以下，水平或垂直再由流动方向判断。');
+choice('x-gas-biofilter',10,'废气生物净化','用生物滤池处理可降解废气时，气体污染物在被微生物利用前，通常先发生什么？',['在气相中直接合成细胞','全部凝成纯污染物液滴','从气相传入水相或湿润生物膜','直接在空气中被筛网截留'],[2],'先传质，后生物分解。气体通过填料孔隙只是到达生物膜附近。');
+
+// 简答
+written('a-membrane-wall',2,A,'细胞包被','简述细菌细胞壁和细胞质膜各自的主要功能。','细胞壁想支撑，质膜想屏障和代谢。',['细胞壁维持细胞形态，并帮助细胞抵抗渗透压力。','细胞质膜是选择性通透屏障，参与物质运输。','细菌的细胞质膜也参与能量代谢，如承载部分呼吸链组分。'],'细胞壁撑形、抗压；质膜管进出、参与产能。');
+written('a-enzyme',4,A,'酶','说明酶怎样影响反应，并简述温度、pH 和底物浓度对酶促反应的影响。','先写催化作用，再分三种因素。',['酶能降低活化能，加快反应到达平衡；不改变反应平衡。','温度影响反应速率，过高可能破坏酶的构象，存在适宜温度。','pH 改变酶和底物的解离状态或酶的构象，偏离适宜范围可使活性下降。','一定酶量下，底物浓度增加使速率升高，酶逐渐饱和后，增速趋缓。'],'温度、酸碱度看适宜范围，底物浓度看酶位点是否已经占满。');
+written('a-env-growth',5,A,'生长环境因素','简述温度、pH、氧和水活度如何影响微生物生长。','按每个因素各给一句具体作用。',['温度影响酶活性和细胞膜状态，微生物有最低、最适和最高生长温度。','pH 影响酶活性、养分形态及跨膜过程，偏离适宜范围常使生长变慢。','不同微生物对氧的利用和耐受程度不同，需根据其需氧类型判断。','水活度反映微生物能利用的水分，水活度过低会限制许多微生物的生长。'],'作答别只列四个词，每条补一句为什么。');
+written('a-zones',6,A,'污化带','比较典型水体自净过程中四个污化带的水质和指示生物。','先排带，再逐带写 BOD、DO 或代表性生物。',['多污带：有机污染重，BOD 高、DO 低，耐污的厌氧及兼性微生物常见。','α-中污带：有机污染减轻，DO 仍偏低，可见较耐污的原生动物等。','β-中污带：有机物进一步减少，DO 回升，藻类及部分固着纤毛虫可增多。','寡污带：有机污染轻，BOD 较低、DO 较充足，群落趋近清洁水体。'],'从多到寡，有机负荷总体下降，溶解氧总体恢复。');
+written('a-carbon-cycle',7,A,'碳循环','简述微生物在碳循环中的作用，至少说明碳固定、矿化和与甲烷有关的转化。','找出无机碳、有机碳和甲烷的流向。',['自养微生物固定 CO₂，把无机碳转为细胞有机物。','异养微生物分解有机物，矿化可使有机碳重新以 CO₂ 等形式进入环境。','无氧环境中，产甲烷古菌可生成 CH₄；甲烷氧化微生物能进一步利用甲烷，减少其积累。'],'一条线把碳固定进来，一条线把有机碳分解出去，厌氧环境还有甲烷支路。');
+written('a-sludge-variables',8,A,'污泥运行指标','MLSS、SV₃₀、SVI 和污泥龄分别反映什么？','按浓度、沉降体积、单位质量占体积、时间来写。',['MLSS 是混合液悬浮固体浓度。','SV₃₀ 是混合液静置 30 分钟后的污泥沉降体积比。','SVI 反映一定沉降条件下单位质量干污泥所占体积，常用来判断沉降压实性。','污泥龄是固体在处理系统内平均停留的时间。'],'看到 30 想静置半小时；看到污泥龄，答案单位是时间。');
+written('a-wetland',9,A,'人工湿地','分别说明人工湿地中基质、植物和微生物的净化作用。','按三类参与者分条，不要把所有去除都归给植物。',['基质通过过滤、截留、吸附和沉淀等作用减少污染物。','植物可吸收部分营养盐，并为根际微生物提供附着和生长环境。','微生物可降解有机物，并完成硝化、反硝化等氮转化。'],'填料拦和吸，植物吸养分、提供根际环境，微生物负责转化。');
+written('a-denit-conditions',9,A,'生物脱氮','常规生物脱氮里，为什么既要有好氧区，又要有缺氧区？','每个区各写发生什么，以及氮有没有离开水。',['好氧区内，硝化把氨态氮依次氧化成亚硝态氮和硝态氮。','缺氧区内，反硝化在适宜电子供体等条件下将亚硝态氮或硝态氮还原为气态氮。','用内回流等方式衔接两区，使硝化产物返回缺氧区，才能进一步实现气态脱氮。'],'好氧区先改氮的形态，缺氧区再让氮以气体形式离开。');
+
+// 论述
+written('e-digestion',8,E,'厌氧消化','按课程的四阶段学说，论述厌氧消化中有机物转化和各类微生物的相互关系。','先列四个阶段，再写清氢和乙酸怎样把它们接起来。',['水解发酵：复杂有机物经水解、发酵形成较小分子和挥发性脂肪酸等。','产氢产乙酸：进一步将一些中间代谢产物转成乙酸、氢和二氧化碳。','同型产乙酸：利用氢和二氧化碳形成乙酸，可与其他阶段并行发生。','产甲烷：产甲烷古菌利用乙酸，或利用氢和二氧化碳等底物，生成甲烷。','互作：前一环节产物可作后一环节底物；耗氢过程降低氢分压，有助于一些产氢产乙酸反应继续进行。','若产酸与后续利用脱节，挥发性脂肪酸可能积累、pH 下降，整个过程受影响。'],'主线是大分子逐步变成产气底物；同型产乙酸是一条支路，不是所有底物必经的一站。');
+written('e-shortcut-nitrogen',9,E,'生物脱氮','比较传统硝化反硝化、短程硝化反硝化和短程硝化–厌氧氨氧化的脱氮路径。','每条路径都说清氮走到哪一步、谁把它变成氮气。',['传统路线：好氧硝化到硝酸盐，随后缺氧反硝化把硝酸盐经中间产物还原成氮气。','短程硝化反硝化：好氧阶段主要停在亚硝酸盐，缺氧阶段直接以亚硝酸盐作为反硝化电子受体。','短程硝化–厌氧氨氧化：先将一部分铵氧化成亚硝酸盐，再由厌氧氨氧化微生物利用剩余铵和亚硝酸盐，主要生成氮气。','与传统路线相比，绕过亚硝酸盐进一步氧化这一步通常可减少需氧量；厌氧氨氧化本身不靠外加有机碳提供电子。','工程上要让相应反应衔接，关注氧环境、亚硝酸盐供给及功能菌群稳定性。'],'三条路线先问“硝化走到硝酸盐还是亚硝酸盐”，再问“谁来完成最后一步”。');
+</script>
+<script>
+const bonusStart=bank.length;
+// 考前补练，沿用原章节编号与判分规则。
+choice('b-intro-cell',0,'原核与真核','以下哪一种有由核膜包围的细胞核？',['蓝细菌','古菌','酵母菌','噬菌体'],[2],'酵母菌是真菌，有真正的细胞核。病毒连细胞结构都没有。');
+choice('b-intro-actino',0,'原核与真核','放线菌有时长得像真菌，但按细胞结构属于哪类？',['原核生物','原生动物','病毒','真核真菌'],[0],'有分枝丝状外形不等于是真菌。放线菌属细菌，判断先看细胞结构。');
+fill('b-intro-archaea',0,'三域系统','在三域系统中，产甲烷古菌归入〔1〕。',[['古菌域','古生菌域','古菌','古生菌','Archaea']],'产甲烷微生物属于古菌。写三域时，细菌域和古菌域要分开。');
+written('b-intro-euk',0,K,'原核与真核','真核微生物','看遗传物质有没有被核膜包住。',['具备真核细胞结构，核 DNA 由核膜包围。','酵母菌、霉菌和原生动物都是常见例子。'],'先写有成形的细胞核，再举一个例子。');
+written('b-intro-compare',0,A,'原核与真核','用细胞结构区分细菌、酵母菌和噬菌体。','先分有无细胞，再分有无核膜。',['细菌是原核生物，有细胞结构，核区没有核膜。','酵母菌是真核微生物，有细胞结构和核膜包围的细胞核。','噬菌体是感染细菌的病毒，无细胞结构。'],'顺序记成：原核细胞、真核细胞、无细胞。');
+
+choice('b-virus-capsid',1,'病毒基本特征','病毒衣壳的基本成分是什么？',['磷脂','蛋白质','肽聚糖','多聚磷酸盐'],[1],'衣壳是蛋白质外壳。有些病毒在衣壳外还有含脂质的包膜。');
+choice('b-virus-state',1,'溶原与裂解','温和噬菌体在溶原状态下，最符合哪种情况？',['宿主继续分裂，噬菌体遗传物质随之传递','立即产生大量子代并裂解所有宿主','噬菌体失去全部遗传物质','宿主永久停止分裂'],[0],'溶原期可随宿主繁殖；诱导后才可能转入裂解周期。');
+fill('b-virus-adsorb',1,'噬菌体与病毒','噬菌体先识别并结合宿主表面的受体，这一步叫〔1〕。',[['吸附','吸附阶段','附着','吸附作用']],'先认受体、黏上去，再进入后续阶段。');
+written('b-virus-range',1,K,'病毒基本特征','病毒的宿主范围','答清哪些宿主能被感染。',['指某一病毒能够感染的宿主种类或细胞类型的范围。','受到宿主受体识别和细胞内复制条件等因素影响。'],'能黏上只是第一关，细胞里还要有让它复制的条件。');
+written('b-virus-lytic',1,A,'溶原与裂解','按先后顺序简述典型烈性噬菌体的裂解周期。','从黏住宿主开始，到子代释放结束。',['吸附于宿主表面并将遗传物质送入宿主。','利用宿主系统合成噬菌体核酸和蛋白质。','组装成子代噬菌体，宿主裂解并释放子代。'],'吸附 → 侵入 → 合成 → 组装 → 释放。');
+
+choice('b-bac-murein',2,'细胞包被','与典型革兰阴性菌相比，典型革兰阳性菌的肽聚糖层怎样？',['更厚','没有','位于核膜上','只构成外膜'],[0],'阳性菌肽聚糖层通常较厚；阴性菌肽聚糖层较薄，外侧还有外膜。');
+choice('b-bac-magnet',2,'细胞内含物','帮助趋磁细菌沿磁场方向定向的结构是哪一个？',['异染颗粒','磁小体','质粒','芽孢'],[1],'磁小体负责定向；异染颗粒偏储磷，PHB 偏储碳。');
+fill('b-bac-pilus',2,'遗传物质传递','供体和受体经接触传递遗传物质，这种过程叫〔1〕。',[['接合','细菌接合','接合作用','接合转移']],'接合靠细胞接触；转化靠摄取游离 DNA；转导靠噬菌体。');
+written('b-bac-nucleoid',2,K,'拟核与质粒','拟核','说出它在细菌体内的位置和有没有膜。',['拟核是原核细胞内主要染色体 DNA 集中的区域。','它没有核膜包围。'],'写“染色体集中区、无核膜”即可。');
+written('b-bac-reserves',2,A,'细胞内含物','比较 PHB 颗粒、异染颗粒和磁小体的功能。','按储碳、储磷、定向分别写。',['PHB 颗粒主要储存碳和能量。','异染颗粒常以多聚磷酸盐形式储存磷。','磁小体帮助某些细菌沿磁场方向定向。'],'PHB 储碳，异染储磷，磁小体负责定向。');
+
+choice('b-euk-wall',3,'真菌','下列哪种是许多真菌细胞壁的典型组分？',['肽聚糖','几丁质','衣壳蛋白','PHB'],[1],'许多真菌细胞壁含几丁质和葡聚糖。肽聚糖是典型细菌细胞壁的成分。');
+choice('b-euk-sludge',3,'原生动物','活性污泥中的许多原生动物主要通过什么作用帮助降低水中游离细菌数量？',['直接固定氮气','形成芽孢','摄食游离细菌','把所有溶解有机物吸附在体表'],[2],'许多原生动物能摄食游离细菌，有助于出水澄清。');
+fill('b-euk-decomp',3,'真菌','霉菌的丝状营养结构称为〔1〕，许多这种结构组成的整体叫〔2〕。',[['菌丝'],['菌丝体']],'一根叫菌丝，许多根长成的整体叫菌丝体。');
+written('b-euk-algae',3,K,'藻类','藻殖段','想象丝状体断成能继续生长的小段。',['某些丝状藻类或丝状蓝细菌的丝状体断裂形成的短段。','短段可以脱离母体并继续生长，形成新的丝状体。'],'写“断成小段、小段能再长”，关键在繁殖。');
+written('b-euk-proto',3,A,'原生动物','比较变形虫、草履虫和眼虫的主要运动结构。','伪足、纤毛和鞭毛分别对应谁？',['变形虫主要以伪足运动。','草履虫主要依靠纤毛摆动运动。','眼虫主要依靠鞭毛运动。'],'变形伸伪足，草履靠纤毛，眼虫用鞭毛。');
+
+choice('b-phys-light',4,'光合作用','典型产氧光合作用释放的氧来自哪里？',['二氧化碳','葡萄糖','水','硝酸盐'],[2],'产氧光合作用的电子供体是水，释放的氧来自水。');
+choice('b-phys-nitrate',4,'发酵和呼吸','没有氧时，以外源硝酸盐作末端电子受体并通过呼吸链获取能量，属于哪种方式？',['有氧呼吸','无氧呼吸','发酵','氧合光合作用'],[1],'无氧呼吸仍有外源末端电子受体；发酵多用底物产生的内源有机中间物。');
+fill('b-phys-photohetero',4,'微生物营养','光能异养型微生物以〔1〕为主要能量来源，以〔2〕为主要碳源。',[['光能','光','光照','光能量'],['有机物','有机碳','有机碳源','有机化合物']],'“光能”看能量从哪来，“异养”看碳从哪来。');
+written('b-phys-autotroph',4,K,'微生物营养','化能无机自养','把“化能、无机、自养”拆开理解。',['通过氧化氨、亚硝酸盐等无机物获得能量。','以 CO₂ 等无机碳为主要碳源合成细胞有机物。'],'能量靠氧化无机物，碳靠固定无机碳。');
+written('b-phys-compare-photo',4,A,'光合作用','比较典型产氧光合作用和不产氧光合作用的电子供体及产氧情况。','两类都说供体，再判断是否放氧。',['典型产氧光合作用以水为电子供体，并释放氧气。','典型不产氧光合作用可用硫化氢等作为电子供体，不释放氧气。'],'看到“用水供电子”就能答到释放 O₂。');
+
+choice('b-grow-stationary',5,'分批培养生长曲线','分批培养进入稳定期时，较恰当的说法是？',['每个细胞都停止一切活动','活菌总数通常相对稳定','净增长始终最大','培养液的营养自动补足'],[1],'稳定期看的是活菌总数大体稳定，群体中可以同时有生长和死亡。');
+choice('b-grow-facultative',5,'需氧类型','某菌有氧时能生长，缺氧时也能改用其它代谢方式生长，属于哪类？',['专性好氧菌','专性厌氧菌','兼性厌氧菌','只靠光照生长的菌'],[2],'兼性厌氧菌两边都能长。有氧时通常优先利用氧。');
+fill('b-grow-chemostat',5,'恒化与恒浊','恒化器通常用特定的〔1〕营养物控制生长，并用预设的〔2〕速率调节运行。',[['限制性','限制','限量','限制性营养','限制性营养物'],['稀释','稀释率','稀释速率']],'恒化盯限制性营养和稀释速率，恒浊盯浊度。');
+written('b-grow-pasteur',5,K,'生长控制','巴氏消毒','说明处理特点和主要目标。',['用适度加热降低食品等材料中的致病微生物和部分腐败微生物。','目的是降低风险和延长保存时间，一般不保证杀灭芽孢或所有微生物。'],'巴氏消毒重点是降风险，灭菌要求更高。');
+written('b-grow-storage',5,A,'退化与保藏','为什么菌种保藏应减少代谢活动和连续传代？','从存活、性状稳定和污染三个方面答。',['代谢减慢有利于减少营养消耗，延长存活时间。','减少传代可降低长期筛选和突变导致重要性状丢失的风险。','减少开封和转接可降低混入杂菌的机会。'],'保藏追求活得久、性状稳、少污染。');
+
+choice('b-water-physical',6,'水体自净','污染物入河后，哪项主要属于物理自净过程？',['有机物被微生物矿化','有机氮被氨化','随水流混合稀释','氨态氮被硝化'],[2],'稀释降低局部浓度，未必减少污染物总量。氨化、硝化等属于生物转化。');
+choice('b-water-do-rise',6,'氧垂曲线','典型氧垂曲线在最低点之后逐步回升，此时通常满足什么关系？',['耗氧速率大于复氧速率','复氧速率大于耗氧速率','两者始终为零','耗氧速率一定为零'],[1],'DO 上升说明补进来的氧多于用掉的氧。最低点才是两者暂时相等。');
+fill('b-water-do-bod',6,'水质指标','水中现有的溶解氧用〔1〕表示，生化需氧量用〔2〕表示。',[['DO','溶解氧'],['BOD','BOD5','生化需氧量','生物化学需氧量']],'DO 是水里有多少氧，BOD 是分解有机物大致要用多少氧。');
+written('b-water-p-h',6,K,'P/H 与 BIP','P/H 指数','把 P 和 H 对应到两类微生物。',['光合型微生物数量与异养型微生物数量的比值，在本课程中用于辅助评价水体有机污染。','有机污染重时异养微生物易增多，P/H 通常较低。'],'P 偏光合，H 是异养。有机物多时 H 容易变大，比值容易变小。');
+written('b-water-compare',6,E,'有机污染与富营养化','比较有机污染与富营养化引起水体缺氧的过程。','先找两种污染各自的起点，再比较为什么都缺氧。',['有机污染输入可降解的有机物，异养微生物分解它们并消耗溶解氧。','富营养化以氮、磷等营养盐过量为起点，引起藻类大量繁殖。','藻类夜间呼吸和藻体死亡后的微生物分解会增加耗氧，严重时导致缺氧。','两者都可使耗氧超过复氧，但直接输入物和耗氧发生的路径不同。'],'一条线是“有机物多→分解耗氧”，另一条是“营养盐多→藻多→呼吸与分解耗氧”。');
+
+choice('b-cycle-anammox',7,'氮循环','厌氧氨氧化主要把哪两种含氮物质转化成氮气？',['氨态氮和亚硝态氮','氮气和有机氮','氨态氮和有机氮','硝态氮和氮气'],[0],'抓住两个底物 NH₄⁺ 和 NO₂⁻，主要产物是 N₂。');
+choice('b-cycle-sulfur',7,'硫循环','硫化物转化为硫酸盐，在硫循环中属于什么过程？',['硫酸盐还原','固氮','硫氧化','磷矿化'],[2],'硫化物到硫酸盐是氧化方向；硫酸盐到硫化物是还原方向。');
+fill('b-cycle-carbon',7,'碳循环','异养微生物分解有机碳并释放 CO₂，这一无机化过程称为〔1〕。',[['矿化','碳矿化','有机碳矿化','矿化作用','无机化','无机化作用']],'有机物回到无机形态是矿化，CO₂ 变成细胞有机物是碳固定。');
+written('b-cycle-methane',7,K,'碳循环','产甲烷作用','环境条件、参与者和主要产物。',['在厌氧条件下，产甲烷古菌利用适当底物生成甲烷。','是厌氧有机物分解和碳循环中的一个环节。'],'答题时写“厌氧、古菌、甲烷”。');
+written('b-cycle-compare-n',7,E,'氮循环','沿氮形态变化，串联固氮、氨化、硝化与反硝化。','每一步写起点和终点，硝化和反硝化再写氧条件。',['生物固氮把 N₂ 转化为氨态氮，进入生物可利用的氮库。','氨化使有机氮转化为氨或铵。','典型硝化是有氧过程，氨态氮先变为亚硝态氮，再变为硝态氮。','典型反硝化在缺氧条件下把硝态氮或亚硝态氮还原为气态氮，使氮返回大气。'],'固氮看 N₂ 进来；氨化看有机氮拆开；硝化看含氧形态增加；反硝化看气体出去。');
+
+choice('b-process-return',8,'活性污泥法','把二沉池一部分污泥送回曝气池，主要是为了什么？',['把溶解氧从二沉池带走','维持曝气池内足够的微生物量','只为稀释曝气池污水','替代剩余污泥排放'],[1],'回流让沉下去的菌重新参与处理。剩余污泥排放用于控制系统固体量等。');
+choice('b-process-film',8,'生物膜法','较厚的好氧生物膜由表面向内部，溶解氧通常怎样变化？',['由高到低','由低到高','始终完全一致','进入生物膜就立即全部为零'],[0],'氧从外侧向内扩散，同时一路被消耗，因此内层容易形成缺氧环境。');
+fill('b-process-svi',8,'污泥运行指标','同类系统中，污泥沉降性能变差、污泥体积更松散时，SVI 通常〔1〕。',[['升高','增大','提高','增加','变高','上升','偏高']],'SVI 看单位质量污泥沉降后占多少体积，越松往往占越大体积。');
+written('b-process-srt',8,K,'污泥运行指标','污泥龄','问的是固体平均待多久。',['污泥固体或微生物在生物处理系统内平均停留的时间。','不同于水力停留时间，污泥回流和排泥可影响固体停留。'],'污泥龄看菌待多久，水力停留时间看水待多久。');
+written('b-process-compare',8,E,'活性污泥法与生物膜法','从微生物存在形态、处理过程和生物量维持三方面比较活性污泥法与生物膜法。','先写悬浮与附着，再写处理和维护。',['活性污泥法的微生物主要以悬浮絮体存在，生物膜法主要附着在载体表面。','两者都依靠微生物降解污染物，生物膜需要物质向膜内扩散。','常规活性污泥法经二沉池固液分离，并回流部分污泥维持生物量。','生物膜法靠载体保留生物量，老化膜脱落后需要后续固液分离。'],'悬浮靠沉淀回流留住菌，附着靠载体留住菌。');
+
+choice('b-adv-paos',9,'生物除磷','强化生物除磷中，最终主要通过哪一步把积累的磷移出系统？',['加大内回流','在厌氧区放磷','排出富磷剩余污泥','只提高曝气量'],[2],'聚磷菌把磷储在体内，排出富磷污泥才把磷从水处理系统中移走。');
+choice('b-adv-uv',9,'消毒','以紫外线为主要手段的消毒过程主要通过直接影响什么实现失活？',['微生物的核酸','污水盐度','二沉池污泥回流','水中全部悬浮颗粒'],[0],'紫外线主要损伤核酸，使微生物不能正常复制。悬浮物可能形成遮挡。');
+fill('b-adv-denit',9,'生物脱氮','常规生物脱氮中，硝化主要在〔1〕区进行，反硝化主要在〔2〕区进行。',[['好氧','有氧','曝气','好氧区','有氧区'],['缺氧','缺氧区']],'好氧段把氨氮变成硝态氮，缺氧段再把硝态氮变成氮气。');
+written('b-adv-disinfect',9,K,'消毒','消毒与灭菌的区别','比较目标和芽孢是否包含在要求内。',['消毒是降低或消灭一定范围的病原微生物，以降低传播风险。','灭菌要求清除或杀灭全部可存活微生物，包括芽孢，要求更严格。'],'消毒看风险降到要求，灭菌看活的微生物是否全部去除。');
+written('b-adv-carbon',9,A,'生物脱氮','为什么常规异养反硝化有时受可利用有机碳不足限制？','用“供电子”和“受电子”把过程说圆。',['异养反硝化微生物利用有机物作为碳源和电子供体。','在缺氧条件下，硝酸盐或亚硝酸盐接受电子并还原为气态氮。','可利用有机碳不足时，供电子受到限制，硝态氮可能残留。'],'硝态氮要变成氮气，得有可以给电子的有机物。');
+
+choice('b-waste-landfill',10,'填埋气','稳定产气阶段的典型填埋气主要由哪两种气体组成？',['氧气和氮气','氢气和氧气','甲烷和二氧化碳','氨气和纯氮气'],[2],'填埋体内有机物逐步厌氧分解，主要产气是 CH₄ 与 CO₂。');
+choice('b-waste-compost',10,'好氧堆肥','好氧堆肥中孔隙被过多水分占据时，最直接的问题是什么？',['氧气在堆体内的传递受阻','所有有机质立刻消失','只会造成氮气增加','堆体一定直接进入腐熟期'],[0],'孔隙被水占满后不易通风，堆体内部可形成缺氧和臭味。');
+fill('b-waste-c-n',10,'好氧堆肥','常用来反映堆肥原料中碳源和氮源相对比例的指标叫〔1〕。',[['碳氮比','C/N','C:N','CN','碳氮比例','碳氮比值']],'C/N 是碳和氮的配比，和含水率、供氧一样影响堆肥。');
+written('b-waste-biofilter',10,K,'废气生物净化','生物滤池去除废气污染物的基本原理','先过湿润介质，再说微生物怎么作用。',['废气中的可降解污染物进入湿润填料或生物膜。','微生物通过代谢降解污染物，使其转变为较简单的产物和生物量。'],'先传过去，再被微生物分解。');
+written('b-waste-controls',10,A,'好氧堆肥','简述供氧、含水率和原料配比如何共同影响好氧堆肥。','三项各说一条，含水率要考虑过干和过湿。',['供氧支持好氧分解，通气不足容易使局部缺氧。','过干限制微生物活动，过湿堵塞孔隙并妨碍供氧。','合适的碳氮配比有利于微生物生长和有机质分解。'],'既要让菌有吃的，也要有水和空气。');
+
+const bonusBank=bank.slice(bonusStart);
+</script>
+<script>
+'use strict';
+const app = document.querySelector('#app');
+const dialog = document.querySelector('#dialog');
+const dialogBox = document.querySelector('#dialog-box');
+const hasOwn = (obj, key) => obj != null && Object.prototype.hasOwnProperty.call(obj, key);
+let modalClosing=false;
+const isDialogOpen = () => !dialog.hidden&&!modalClosing;
+let dialogReturn = null;
+let modalOverflow = '';
+function focusElement(el) {
+  if(!el)return;
+  try { el.focus({preventScroll:true}); } catch (error) { el.focus(); }
+}
+function hideDialog() {
+  if(!isDialogOpen())return;
+  clearTimeout(modalMotionTimer);
+  modalClosing=true;
+  moveFocusOutOfModal();
+  dialog.setAttribute('aria-hidden','true');
+  dialog.setAttribute('inert','');
+  dialog.classList.remove('sheet-in','sheet-drag','sheet-snap');
+  if(motionPreference.matches||document.hidden){finishModalClose();return;}
+  dialog.classList.add('sheet-out');
+  modalMotionTimer=setTimeout(finishModalClose,180);
+}
+function closeDialog() {
+  if(waitingForBack)return;
+  hideDialog();
+  if(routeEntry&&routeEntry.modal&&!requestBack(-1)){recordRoute(page,false,'replace');signalBack();}
+}
+function nearestButton(el) {
+  for(let node=el;node&&node!==document;node=node.parentNode) {
+    if(node.nodeType===1&&node.tagName==='BUTTON'&&(node.hasAttribute('data-act')||node.hasAttribute('data-nav')))return node;
+  }
+  return null;
+}
+const all=(root,query)=>Array.prototype.slice.call(root.querySelectorAll(query));
+const pairs=obj=>Object.keys(obj).map(key=>[key,obj[key]]);
+const values=obj=>Object.keys(obj).map(key=>obj[key]);
+function keyMap(pairs) {
+  return pairs.reduce((out,pair)=>{out[pair[0]]=pair[1];return out;},{});
+}
+const flatten=list=>[].concat.apply([],list);
+const has=(list,value)=>list.indexOf(value)!==-1;
+
+const canResume=s=>s&&!s.finished&&s.position<s.queue.length;
+function focusDialog() {
+  focusElement(dialogBox.querySelector('[data-autofocus]')||dialogBox.querySelector('button:not([disabled]):not(.sheet-grabber)')||dialogBox);
+}
+const previousKey='env-microbiology-recall-v3';
+const storageKey='env-microbiology-gesture-185-v3';
+const day = 86400000, hour = day / 24;
+const intervals = [1, 3, 7, 14, 30];
+const byId = new Map(bank.map(q => [q.id, q]));
+const isWritten = q => has([K,A,E],q.t);
+const ordered = flatten(chapters.map((_,c) => flatten(types.map(t => bank.filter(q => q.c === c && q.t === t)))));
+const chapterBank = c => ordered.filter(q => q.c === c);
+const gradeLabel = {again:'不会',partial:'模糊',good:'稳了'};
+const escapeHTML = str => String(str == null ? '' : str).replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+const h = escapeHTML;
+const defaultData = () => ({schema:3,records:{},settings:{theme:'system',schedule:'normal'},sessions:{},active:'normal',updated:0});
+let volatile = defaultData(), storageBlocked = false;
+function raw(key) {
+  try { return JSON.parse(localStorage.getItem(key)); }
+  catch (error) { return null; }
+}
+function recordMap(records, legacy=false) {
+  const valid={};
+  if(!records || typeof records !== 'object' || Array.isArray(records)) return valid;
+  for(const [id,r] of pairs(records)) {
+    if(!byId.has(id)||!r||!Number.isInteger(r.tries)||r.tries<1) continue;
+    if(legacy && typeof r.last!=='boolean') continue;
+    const grade=legacy?(r.last?'partial':'again'):r.grade;
+    if(!hasOwn(gradeLabel,grade))continue;
+    valid[id]={tries:r.tries,misses:Math.min(r.tries,Math.max(0,Number(r.misses)||0)),
+      level:legacy?0:Math.max(0,Math.min(5,Math.floor(Number(r.level)||0))),
+      grade,due:legacy?Date.now():Number.isFinite(r.due)?r.due:Date.now()};
+  }
+  return valid;
+}
+function adaptPrevious(data){
+  const result=defaultData();
+  const prefs=data.settings||{};
+  if(has(['system','light','dark'],prefs.theme))result.settings.theme=prefs.theme;
+  if(prefs.schedule==='tomorrow')result.settings.schedule='tomorrow';
+  if(typeof prefs.quickRecall==='boolean')result.settings.quickRecall=prefs.quickRecall;
+  const records=data.records||{};
+  result.records=recordMap(records);
+  for(const [id,r] of pairs(records)){
+    if(!byId.has(id)||!r||!Number.isInteger(r.attempts)||r.attempts<1||!Number.isInteger(r.correct))continue;
+    result.records[id]={tries:r.attempts,misses:r.attempts-r.correct,
+      grade:r.grade==='good'&&!r.wrong?'good':r.grade==='again'?'again':'partial',
+      level:r.stage||0,due:Number.isFinite(r.due)?r.due:Date.now()};
+  }
+  for(const mode of ['normal','sprint','exam']){
+    const saved=data.sessions&&data.sessions[mode];
+    if(isSession(saved,mode))result.sessions[mode]=saved;
+  }
+  if(has(['normal','sprint','exam'],data.active))result.active=data.active;
+  if(data.run&&!data.run.done&&Array.isArray(data.run.items)&&!result.sessions.normal){
+    const pending=data.run.items.filter(item=>item&&byId.has(item.id)&&item.level===null);
+    restoreV2Session(result,{ids:pending.map(item=>item.id),index:0});
+    for(const item of pending){
+      const q=byId.get(item.id);
+      if(q.t===S&&Number.isInteger(item.choice)&&item.choice>=0&&item.choice<q.choices.length)
+        result.sessions.normal.inputs[item.id]=item.choice;
+      if(q.t!==S&&Array.isArray(item.draft)&&item.draft.every(v=>typeof v==='string'))
+        result.sessions.normal.inputs[item.id]=item.draft;
+    }
+  }
+  return result;
+}
+function hydrate() {
+  const current=raw(storageKey);
+  if(current&&current.schema===3&&current.records&&current.settings&&current.sessions)return current;
+  const previous=raw(previousKey);
+  if(previous&&previous.schema===3&&previous.records)return adaptPrevious(previous);
+  const result=defaultData(), v2=raw('env-microbiology-recall-v2'), v1=raw('env-microbiology-record-v1')||raw('env-microbiology-recall-v1');
+  result.records=Object.assign(recordMap(v1&&(v1.records||v1),true),recordMap(v2&&v2.records));
+  restoreV2Session(result,v2&&v2.session);
+  return result;
+}
+function restoreV2Session(result,previous) {
+  if(previous&&Array.isArray(previous.ids)&&Number.isInteger(previous.index)) {
+    const ids=previous.ids.slice(previous.index).filter(id=>byId.has(id));
+    if(ids.length)result.sessions.normal={mode:'normal',queue:ids.map(id=>({id,retry:false})),position:0,started:Date.now(),elapsed:0,outcomes:{},streak:0,inputs:{},origin:'home'};
+  }
+}
+let state=hydrate();
+function write(next) {
+  next.updated=Date.now();
+  state=next;volatile=next;
+  try { localStorage.setItem(storageKey,JSON.stringify(next));storageBlocked=false; }
+  catch (error) { storageBlocked=true; }
+}
+if((raw(storageKey)||{}).schema!==3)write(state);
+function transact(change) {
+  const stored=raw(storageKey);
+  const current=(stored&&stored.schema)===3&&stored.updated>=volatile.updated?stored:state;
+  const next=JSON.parse(JSON.stringify(current));
+  change(next);
+  write(next);
+}
+let reviewIndex=0;
+let page='home', chapter=0, filter='全部', reviewTab='到期', reviewChapter='all', search='';
+let session=null, shown=null, hint=false, picked=null, draft=[], clockStart=0, timer=0, searchTimer=0, toastTimer=0, draftTimer=0;
+let examSize=30, confirmImport=null;
+const appPages=['home','chapter','review','progress','practice','exam','examResult','sprintResult'];
+
+// Route entries are independent of the saved study data.
+const historyOwner='microbiology-'+Date.now()+'-'+Math.random().toString(36).slice(2);
+const routeCache=Object.create(null), modalCache=Object.create(null);
+let routeNumber=0, routeEntry=null, hashHistory=false, historyReady=false;
+let isFromHistory=false, waitingForBack=false, backTimer=0;
+const workPage=name=>has(['practice','exam'],name);
+const sessionPage=name=>workPage(name)||has(['examResult','sprintResult'],name);
+
+function routeState(name,modal) {
+  return {
+    owner:historyOwner,page:name,chapter,filter,reviewTab,reviewChapter,search,reviewIndex,modal,
+    mode:sessionPage(name)&&session?session.mode:null,
+    started:sessionPage(name)&&session?session.started:null
+  };
+}
+function routeKey(a) {
+  return JSON.stringify([
+    a.page,a.modal,a.page==='chapter'?a.chapter:null,a.page==='chapter'?a.filter:null,
+    a.page==='review'?a.reviewTab:null,a.page==='review'?a.reviewChapter:null,
+    a.page==='review'?a.search:null,a.mode,a.started
+  ]);
+}
+function rememberRouteFilters() {
+  if(!routeEntry||routeEntry.page!==page||!has(['chapter','review'],page))return;
+  const next=routeState(page,routeEntry.modal);
+  Object.assign(routeEntry,next);
+}
+function persistRoute(method,entry) {
+  // Keep normal addresses unchanged. The fragment is only used if the API is restricted.
+  if(!hashHistory){
+    try{
+      window.history[method+'State'](entry,'');
+      return true;
+    }catch(error){hashHistory=true;}
+  }
+  const name=entry.modal?'modal':entry.page==='chapter'?'chapter-'+entry.chapter:entry.page;
+  const fragment='#'+name+'~'+historyOwner+'~'+entry.id;
+  try{
+    if(method==='replace')window.location.replace(fragment);
+    else window.location.hash=fragment;
+    return true;
+  }catch(error){return false;}
+}
+function recordRoute(name,modal,method) {
+  if(isFromHistory)return;
+  const next=routeState(name,modal);
+  if(method==='push'&&routeEntry&&routeKey(next)===routeKey(routeEntry))return;
+  next.id=++routeNumber;
+  next.depth=routeEntry?routeEntry.depth+(method==='push'?1:0):0;
+  routeCache[next.id]=next;
+  routeEntry=next;
+  historyReady=persistRoute(method,next);
+}
+function requestBack(distance) {
+  if(waitingForBack)return true;
+  if(!historyReady||!routeEntry||routeEntry.depth<-distance)return false;
+  try{
+    waitingForBack=true;
+    backTimer=setTimeout(()=>{waitingForBack=false;pendingTab='';},1000);
+    if(distance===-1)window.history.back();
+    else window.history.go(distance);
+    return true;
+  }catch(error){clearTimeout(backTimer);waitingForBack=false;return false;}
+}
+function browserRoute(event) {
+  let saved=event.state;
+  if(event.type!=='popstate'){
+    try{saved=window.history.state;}catch(error){}
+  }
+  if(saved&&saved.owner===historyOwner&&!hashHistory)return routeCache[saved.id]||saved;
+  const fragment=window.location.hash.split('~');
+  if(fragment[1]===historyOwner)return routeCache[fragment[2]];
+  // Earlier entries may still use history.state if the browser started restricting pushState later.
+  if(saved&&saved.owner===historyOwner)return routeCache[saved.id]||saved;
+  return null;
+}
+function leaveWork() {
+  if(!session||!workPage(page))return;
+  clearTimeout(draftTimer);
+  saveDraft();
+  stopClock();
+  saveSession();
+}
+function savedRouteSession(target) {
+  if(!has(['normal','sprint','exam'],target.mode))return null;
+  const saved=state.sessions[target.mode];
+  return saved&&saved.started===target.started?saved:null;
+}
+function applyBrowserRoute(event) {
+  const target=browserRoute(event), previous=routeEntry;
+  if(!target||previous&&target.id===previous.id)return;
+  clearTimeout(backTimer);
+  waitingForBack=false;
+  keepScroll();
+  const backward=!!previous&&target.depth<previous.depth;
+  const direction=pendingTab||(backward?'pop':'push');
+  pendingTab='';
+  const samePage=previous&&previous.page===target.page&&
+    previous.mode===target.mode&&previous.started===target.started&&
+    routeKey(Object.assign({},previous,{modal:false}))===routeKey(Object.assign({},target,{modal:false}));
+  routeEntry=target;
+  isFromHistory=true;
+  historyDirection=direction;
+  try{
+    if(samePage){
+      if(target.modal&&modalCache[target.id]){
+        const popup=modalCache[target.id];openDialog(popup.heading,popup.content);
+      }else{
+        hideDialog();
+        if(backward)signalBack();
+      }
+      return;
+    }
+    // Save against the outgoing session before replacing it with the target session.
+    leaveWork();
+    hideDialog();
+    if(sessionPage(target.page)){
+      const saved=savedRouteSession(target);
+      // A finished or superseded run cannot be reopened for edits by going back.
+      if((!saved||workPage(target.page)&&saved.finished)&&previous&&target.depth<previous.depth&&requestBack(-1))return;
+      if(!saved){if(backward)signalBack();go('home');return;}
+      session=JSON.parse(JSON.stringify(saved));
+      clearCard();
+      if(workPage(target.page)&&session.finished){
+        go(session.mode==='exam'?'examResult':session.mode==='sprint'?'sprintResult':'practice');
+        return;
+      }
+      if(workPage(target.page))resumeClock();
+    }
+    chapter=target.chapter;
+    filter=target.filter;
+    reviewTab=target.reviewTab;
+    reviewChapter=target.reviewChapter;
+    search=target.search;
+    reviewIndex=target.reviewIndex||0;
+    if(backward)signalBack();
+    go(target.page);
+    if(target.modal&&modalCache[target.id]){
+      const popup=modalCache[target.id];openDialog(popup.heading,popup.content);
+    }
+  }finally{historyDirection='';isFromHistory=false;}
+}
+
+const dateLabel=typeof Intl!=='undefined'&&Intl.DateTimeFormat?new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):null;
+const tabs=(items,value,act,label)=>`<div class="seg" role="group" aria-label="${label}"><span class="slide" aria-hidden="true"></span>${items.map(item=>{
+  const [key,title]=typeof item==='string'?[item,item]:item;
+  return `<button type="button" data-act="${act}" data-value="${h(key)}" aria-pressed="${key===value}">${h(title)}</button>`;
+}).join('')}</div>`;
+const btn=(title,act,val='',cls='',disabled=false)=>`<button type="button" class="button ${cls}" data-act="${act}" data-value="${h(val)}" ${disabled?'disabled':''}>${title}</button>`;
+const badge=q=>`<span class="pill">${q.t}</span>`;
+const progress=(n,total,aria)=>`<progress value="${n}" max="${Math.max(1,total)}" aria-label="${aria}"></progress>`;
+const learned=()=>ordered.filter(q=>state.records[q.id]);
+const due=()=>learned().filter(q=>state.records[q.id].due<=Date.now()).sort((a,b)=>state.records[a.id].due-state.records[b.id].due);
+const weak=()=>learned().filter(q=>state.records[q.id].grade!=='good');
+function statusText(q) {
+  const r=state.records[q.id];
+  return !r?'未练':r.due<=Date.now()?'现在可复练':(dateLabel?dateLabel.format(r.due):new Date(r.due).toLocaleString())+' 复练';
+}
+function notify(message) {
+  const el=document.querySelector('#toast');
+  el.textContent=message;el.hidden=false;clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>{el.hidden=true;},3600);
+}
+function restoreFocus(selector) {
+  const route=displayedRoute;
+  requestAnimationFrame(()=>{
+    if(displayedRoute===route&&!motionStage&&!isDialogOpen()&&!document.hidden)focusElement(app.querySelector(selector));
+  });
+}
+function placeSegments(root=document) {
+  for(const group of all(root,'.seg')) {
+    const selected=group.querySelector('[aria-pressed=true]');
+    if(!selected)continue;
+    group.style.setProperty('--seg-x',selected.offsetLeft+'px');
+    group.style.setProperty('--seg-w',selected.offsetWidth+'px');
+  }
+}
+if(typeof ResizeObserver!=='undefined'){
+  const resize=new ResizeObserver(()=>placeSegments(app));
+  resize.observe(document.body);
+}else{
+  window.addEventListener('resize',()=>placeSegments());
+}
+const systemDark=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):{matches:false};
+function theme() {
+  const pref=state.settings.theme;
+  const dark=pref==='dark'||pref==='system'&&systemDark.matches;
+  document.documentElement.dataset.theme=dark?'dark':'light';
+  document.querySelector('meta[name="theme-color"]').content=dark?'#000000':'#F2F2F7';
+}
+if(systemDark.addEventListener)systemDark.addEventListener('change',theme);
+else if(systemDark.addListener)systemDark.addListener(theme);
+function nav() {
+  const active=has(topPages,page)?page:'home';
+  const hidden=workPage(page);
+  const back=page!=='home';
+  topBar.dataset.back=String(back);
+  leadingControl.setAttribute('aria-label',back?'返回上一页':'闭卷复习台，回到顶部');
+  const context=page==='chapter'?chapters[chapter][1]:chromeTitles[page];
+  if(chromeContext.textContent!==context)chromeContext.textContent=context;
+  if(hidden&&navigation.contains(document.activeElement))document.activeElement.blur();
+  document.body.classList.toggle('dock-hidden',hidden);
+  navigation.setAttribute('aria-hidden',String(hidden));
+  navigation.dataset.active=active;
+  for(const tab of navigationTabs){
+    if(tab.dataset.nav===active)tab.setAttribute('aria-current','page');
+    else tab.removeAttribute('aria-current');
+    tab.tabIndex=hidden?-1:0;
+  }
+}
+function stat(n,title) {return `<div class="stat"><span>${title}</span><strong>${n}</strong></div>`;}
+function stats() {return `<div class="stats">${stat(learned().length+'<small> / '+bank.length+'</small>','已练题目')}${stat(due().length,'到期复练')}${stat(learned().filter(q=>state.records[q.id].level>=2).length,'熟练度 2 级及以上')}</div>`;}
+function title(text,desc='') {return `<header class="page-head"><h1>${text}</h1>${desc?`<p>${desc}</p>`:''}</header>`;}
+const examReminders=[
+  ['先看有无细胞结构，再看有无核膜。噬菌体是病毒，放线菌和蓝细菌都属于细菌。','三域是细菌域、古菌域和真核生物域。'],
+  ['衣壳是蛋白质外壳，部分病毒还有包膜。溶原菌是宿主，前噬菌体是处于溶原状态的遗传物质。','裂解周期按吸附、侵入、合成、组装、释放写。'],
+  ['拟核放主要染色体，质粒通常独立复制。接合靠接触，转化靠游离 DNA，转导靠噬菌体。','芽孢是耐受休眠结构。PHB 储碳，异染颗粒储磷，磁小体定向。'],
+  ['放线菌归细菌，酵母和霉菌归真菌。菌丝是一根，菌丝体是许多菌丝组成的整体。','变形虫用伪足，草履虫用纤毛，眼虫用鞭毛。藻殖段能长成新的丝状体。'],
+  ['营养类型把能量来源和碳源分开。产氧光合作用的氧来自水。','有氧呼吸用氧，无氧呼吸用其他外源受体，发酵多用内源有机物作受体。'],
+  ['生长曲线按停滞、对数、稳定、衰亡记。恒化看限制性营养与稀释速率，恒浊看菌体密度。','区分专性好氧、专性厌氧、兼性厌氧和耐氧厌氧。保藏看存活、性状和污染。'],
+  ['氧垂曲线要记两种速率。最低点耗氧与复氧速率相等，之后复氧占上风。','污化带由重到轻是多污、α-中污、β-中污、寡污。有机污染减轻时 P/H 通常上升，BIP 通常下降。','富营养化先写氮磷过量、藻类增殖，再写呼吸和藻体分解耗氧。'],
+  ['固氮从 N₂ 开始，氨化从有机氮开始。有氧硝化走向硝酸盐，缺氧反硝化走向气态氮。','硫酸盐还原生成硫化物。磷矿化释放无机磷，但要从系统真正除磷还得把磷移出去。'],
+  ['曝气池生物反应，二沉池固液分离，回流维持菌量。污泥膨胀是沉不好，反硝化上浮是气泡托起来。','分清 MLSS、SV₃₀、SVI 和污泥龄。生物膜附着在载体上，氧通常越往内越少。'],
+  ['A²/O 按厌氧、缺氧、好氧排。好氧区的硝化液回到缺氧区，排出富磷剩余污泥才实现净除磷。','人工湿地写基质、植物、微生物各自的作用。紫外线消毒的主要作用对象是核酸。'],
+  ['堆肥按升温、高温、降温、腐熟写，含水率过高会妨碍供氧。','填埋气记甲烷和二氧化碳。废气生物净化先有气相到湿润介质的传质，再有微生物降解。']
+];
+const openReminders=new Set();
+function reminderCard(){
+  return `<section class="card panel reminder-card">
+    <div class="reminder-title"><h2>考前提醒</h2><span class="muted">易考概念与易混点</span></div>
+    ${examReminders.map((points,index)=>`<details data-reminder="${index}"${openReminders.has(index)?' open':''}>
+      <summary>${chapters[index][0]} · ${chapters[index][1]}</summary>
+      <ul>${points.map(point=>`<li>${h(point)}</li>`).join('')}</ul>
+      ${btn('练本章补充题','bonusChapter',index,'plain')}
+    </details>`).join('')}
+  </section>`;
+}
+
+function home() {
+  const resume=values(state.sessions).some(canResume);
+  const needs=weak(), total=bank.length;
+  return `<section class="hero card">
+    <h1>环境微生物学</h1>
+    <p class="muted">已练 ${learned().length} / ${total} · 待补 ${needs.length}</p>
+    ${btn(resume?'继续上次练习':'开始速刷',resume?'resume':'sprintAll','','primary hero-action')}
+    <div class="hero-links">${resume?btn('重新速刷','sprintAll','','plain'):''}${btn('考前提醒','reminderJump','','plain')}${btn('筛选范围','sprintSetup','','plain')}${btn('模拟闭卷','examSetup','','plain')}</div>
+  </section>
+  <div class="quick-grid">
+    <button type="button" class="tile quick" data-act="duePage"><span>到期复练</span><strong>${due().length}</strong></button>
+    <button type="button" class="tile quick" data-act="weakPage"><span>待补弱项</span><strong>${needs.length}</strong></button>
+  </div>
+  <section><div class="section"><h2>按章节</h2><small>题库不含第 6 章</small></div>
+  <div class="chapter-grid">${chapters.map(([num,name],c)=>{
+    const list=chapterBank(c),n=list.filter(q=>state.records[q.id]).length, pending=needs.filter(q=>q.c===c).length;
+    return `<button type="button" class="tile chapter" data-act="chapter" data-value="${c}">
+      <span>${num}</span>${pending?`<span class="chapter-count" aria-label="待补 ${pending} 题">${pending}</span>`:''}
+      <strong>${name}</strong>${progress(n,list.length,'本章已练')}<small>${n}/${list.length}</small></button>`;
+  }).join('')}</div></section>
+  <section><div class="section"><h2>按题型</h2></div><div class="type-strip" aria-label="按题型刷题">
+  ${types.map(t=>btn(t+' <small>'+bank.filter(q=>q.t===t).length+'</small>','typeStart',t,'type-chip')).join('')}
+  </div></section>${reminderCard()}`;
+}
+function row(q) {return `<button type="button" class="question-row" data-act="question" data-value="${q.id}">${badge(q)}<span><strong>${h(q.prompt)}</strong><small>${chapters[q.c][0]} · ${h(q.tag)}</small></span><small class="row-status">${statusText(q)}</small></button>`;}
+function chapterPage() {
+  const list=chapterBank(chapter), filtered=filter==='全部'?list:list.filter(q=>q.t===filter);
+  return `${title(chapters[chapter][0]+' · '+chapters[chapter][1],chapters[chapter][2])}
+  <div class="section">${tabs(['全部',...types.filter(t=>list.some(q=>q.t===t))],filter,'chapterFilter','题型筛选')}${btn('开始本组','chapterStart','','primary')}</div>
+  <div class="list">${filtered.map(row).join('')}</div>`;
+}
+function reviewBase() {return reviewTab==='到期'?due():reviewTab==='没记牢'?weak():learned();}
+function reviewCards() {
+  const terms=search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return reviewBase().filter(q=>(reviewChapter==='all'||q.c===Number(reviewChapter))&&terms.every(term=>has([q.prompt,q.tag,q.ex].concat(q.points||[],q.choices||[],flatten(q.blanks||[])).join(' ').toLowerCase(),term)));
+}
+function reviewList() {
+  const list=reviewCards();
+  const size=list.length>150?50:Math.max(1,list.length);
+  const pages=Math.ceil(list.length/size);
+  reviewIndex=Math.max(0,Math.min(reviewIndex,pages-1));
+  const rows=list.slice(reviewIndex*size,(reviewIndex+1)*size);
+  const pager=pages>1?'<nav class="pager" aria-label="复练清单分页">'+
+    btn('上一页','reviewPage',-1,'',reviewIndex===0)+
+    '<strong role="status">'+(reviewIndex+1)+' / '+pages+'</strong>'+
+    btn('下一页','reviewPage',1,'',reviewIndex===pages-1)+'</nav>':'';
+  return `<div class="section results"><strong>${list.length} 题</strong><div class="actions">${search||reviewChapter!=='all'?btn('清空筛选','reviewClear','','plain'):''}${btn('开始复练','reviewStart','','primary',!list.length)}</div></div>
+  ${list.length?`<div class="list">${rows.map(row).join('')}</div>`:'<div class="empty card">没有符合条件的题目。</div>'}${pager}`;
+}
+function reviewPage() {
+  return `${title('复练清单','按到期情况、章节或关键词找题。')}${tabs(['到期','没记牢','已练过'],reviewTab,'reviewTab','复练状态')}
+    <div class="search-row"><label>章节<select id="review-chapter"><option value="all">全部章节</option>${chapters.map(([num,name],i)=>`<option value="${i}" ${String(i)===reviewChapter?'selected':''}>${num} · ${name}</option>`).join('')}</select></label>
+    <label>关键词<input id="review-search" type="search" value="${h(search)}" placeholder="例如 氧垂曲线"></label></div><div id="review-results">${reviewList()}</div>`;
+}
+function topTags(ids) {
+  const count=new Map();
+  for(const id of ids){const tag=byId.get(id).tag;count.set(tag,(count.get(tag)||0)+1);}
+  return [...count].sort((a,b)=>b[1]-a[1]).slice(0,3);
+}
+function topTagList(ids,click=false) {
+  return ids.length?`<ul class="tag-list">${topTags(ids).map(([tag,n])=>`<li>${click?btn(h(tag),'weakTag',tag,'plain'):`<strong>${h(tag)}</strong>`}<span>${n} 题</span></li>`).join('')}</ul>`:'<p class="muted">暂时没有要补漏的知识点。</p>';
+}
+function progressPage() {
+  return `${title('学习进度','错题和自评记录都会用于安排复练。')}${stats()}
+  <div class="section"><h2>薄弱知识点</h2></div><div class="card panel">${topTagList(weak().map(q=>q.id),true)}</div>
+  <div class="section"><h2>章节进度</h2></div><div class="list">${chapters.map(([num,name],c)=>{
+    const cards=chapterBank(c),n=cards.filter(q=>state.records[q.id]).length;
+    return `<button type="button" class="progress-row" data-act="chapter" data-value="${c}"><strong>${num} · ${name}</strong>${progress(n,cards.length,'本章已练')}<span>${n} / ${cards.length}</span></button>`;
+  }).join('')}</div><div class="section"><h2>数据管理</h2></div><div class="card panel actions">${dataButtons()}</div>`;
+}
+
+const currentItem=()=>session.queue[session.position];
+const question=()=>byId.get((currentItem()||{}).id);
+const elapsed=()=>session.elapsed+(clockStart?Date.now()-clockStart:0);
+const formatTime=ms=>{const seconds=Math.max(0,Math.floor(ms/1000));return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');};
+const modeName={normal:'常规练习',sprint:'冲刺速刷',exam:'模拟闭卷'};
+function saveSession() {
+  if(!session)return;
+  const snapshot=Object.assign({},session,{elapsed:elapsed()});
+  transact(next=>{next.sessions[session.mode]=snapshot;next.active=session.mode;});
+}
+function newSession(mode,list,extras={}) {
+  if(!list.length){notify('这个范围暂时没有题目。');return;}
+  session={mode,queue:list.map(q=>({id:q.id,retry:false})),position:0,started:Date.now(),elapsed:0,
+    outcomes:{},streak:0,inputs:{},origin:page};
+  Object.assign(session,extras);
+  clockStart=Date.now();
+  saveSession();clearCard();go(mode==='exam'?'exam':'practice');
+}
+function resumeClock() {
+  if(!session||session.finished||document.hidden)return;
+  if(session.hiddenAt){
+    if(session.deadline)session.deadline+=Math.max(0,Date.now()-session.hiddenAt);
+    delete session.hiddenAt;
+  }
+  if(!clockStart)clockStart=Date.now();
+}
+function stopClock() {
+  if(session&&clockStart){session.elapsed=elapsed();clockStart=0;}
+  clearInterval(timer);timer=0;
+}
+function pause() {
+  if(!requestBack(-1)){signalBack();go('home','pop');}
+}
+function resume(mode) {
+  const saved=state.sessions[mode];
+  if(!saved)return;
+  session=JSON.parse(JSON.stringify(saved));
+  clearCard();
+  if(session.finished) {go(mode==='exam'?'examResult':mode==='sprint'?'sprintResult':'home');return;}
+  resumeClock();
+  go(mode==='exam'?'exam':'practice');
+}
+function clearCard() {
+  clearTimeout(draftTimer);
+  shown=null;hint=false;
+  const input=session&&session.inputs[(session.queue[session.position]||{}).id];
+  picked=typeof input==='number'?input:null;
+  draft=Array.isArray(input)?[...input]:[];
+}
+const scopeNames={all:'全量速过',weak:'只刷薄弱题',recall:'只刷名词解释 / 填空',written:'只刷简答 / 论述'};
+function sprintPriority(q) {
+  const r=state.records[q.id];
+  if((r&&r.grade)==='again'||(r&&r.misses)&&r.grade!=='partial')return 0;
+  if((r&&r.grade)==='partial')return 1;
+  if(q.t===K||has([A,E],q.t)&&has([5,6,7,8,9],q.c))return 2;
+  return r?4:3;
+}
+function startSprint(retryIds,full=false) {
+  const scopes=full?['all']:all(dialog,'[name="sprint-scope"]:checked').map(i=>i.value);
+  const match=(q,scope)=>scope==='all'||scope==='weak'&&(state.records[q.id]||{}).grade!=='good'&&!!state.records[q.id]||
+    scope==='recall'&&has([K,F],q.t)||scope==='written'&&has([A,E],q.t);
+  const ids=retryIds?new Set(retryIds):null;
+  const list=ordered.filter(q=>ids?ids.has(q.id):scopes.some(scope=>match(q,scope))).sort((a,b)=>sprintPriority(a)-sprintPriority(b));
+  if(!list.length){notify('所选范围暂无题目。');return;}
+  newSession('sprint',list);
+}
+const examPlan=[[K,4,4],[F,5,3],[S,8,3],[A,3,10],[E,1,15]];
+const marksByType=keyMap(examPlan.map(([t,_,mark])=>[t,mark]));
+function randomSet(items,count) {
+  const shuffled=[...items];
+  for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
+  return shuffled.slice(0,count);
+}
+function startExam() {
+  const minutes=Number(dialog.querySelector('#exam-minutes').value);
+  const list=flatten(examPlan.map(([type,count])=>randomSet(bank.filter(q=>q.t===type),count)));
+  newSession('exam',list,{deadline:minutes?Date.now()+minutes*60000:null,checked:{},submitted:null});
+}
+function normalize(input) {
+  let value=String(input==null?'':input);
+  if(value.normalize)value=value.normalize('NFKC');
+  else value=value.replace(/[！-～]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-65248))
+    .replace(/[₀-₉]/g,ch=>String(ch.charCodeAt(0)-8320)).replace(/⁺/g,'+').replace(/⁻/g,'-');
+  return value.toLowerCase().replace(/[‐–−－]/g,'-').replace(/[\s，。；、·]/g,'');
+}
+const flags=(q,answer)=>q.blanks.map((aliases,i)=>aliases.some(alias=>normalize(alias)===normalize((answer||[])[i])));
+function choices(q,selected,feedback=false) {
+  // Same fixed offset as v2 so a given item keeps its original display order.
+  const offset=[...q.id].reduce((n,ch)=>n+ch.charCodeAt(0),0)%q.choices.length;
+  return `<div class="choices">${q.choices.map((_,i)=>{
+    const k=(i+offset)%q.choices.length;
+    const tone=feedback?(k===q.answer?'good':k===selected?'again':''):'';
+    return `<button type="button" class="choice ${tone}" data-act="pick" data-value="${k}" aria-pressed="${selected===k}" ${feedback?'disabled':''}><span class="letter">${'ABCD'[i]}</span>${h(q.choices[k])}${feedback&&k===q.answer?'<small>✓ 正确答案</small>':''}</button>`;
+  }).join('')}</div>`;
+}
+function fields(q,values,revealed=false) {
+  if(q.t===F)return `<div class="blanks">${q.blanks.map((_,i)=>`<label>第 ${i+1} 空<input data-blank="${i}" value="${h((values||[])[i])}" placeholder="回想后填写" autocomplete="off" ${revealed?'readonly':''}></label>`).join('')}</div>`;
+  if(revealed&&(values||[])[0])return matchedInput(q,values[0])||`<div class="matched"><span>你的作答</span><div class="matched-input">${h(values[0])}</div></div>`;
+  return `<label class="write-label" for="recall">写关键词，或先口头作答</label><textarea id="recall" rows="${q.t===E?5:3}" placeholder="输入你想起来的内容" ${revealed?'readonly':''}>${h((values||[])[0])}</textarea>`;
+}
+function matchedInput(q,answer) {
+  if(!(answer&&answer.trim()))return '';
+  const reference=q.points.join('')+q.ex;
+  const pattern=/[\u4e00-\u9fff]{2,}|[A-Za-z][A-Za-z₀-₉0-9₂⁺⁻/]{1,}/g;
+  const common=new Set(['什么','可以','进行','过程','通常','可以是','这里','主要','有利','之间','然后','这个','需要','一些','所以','一个']);
+  const hits=[];
+  let token;
+  while((token=pattern.exec(answer))!==null){
+    const text=token[0], chinese=/[\u4e00-\u9fff]/.test(text);
+    for(let i=0;i<text.length;) {
+      const longest=chinese?Math.min(14,text.length-i):text.length;
+      let hit='';
+      for(let len=longest;len>=(chinese?2:longest);len--){
+        const candidate=text.slice(i,i+len);
+        if(!common.has(candidate)&&has(reference.toLowerCase(),candidate.toLowerCase())){hit=candidate;break;}
+      }
+      if(hit){hits.push([token.index+i,token.index+i+hit.length]);i+=hit.length;}
+      else i+=chinese?1:longest;
+    }
+  }
+  if(!hits.length)return '';
+  let html='',pos=0;
+  for(const [start,end] of hits){html+=h(answer.slice(pos,start))+'<mark>'+h(answer.slice(start,end))+'</mark>';pos=end;}
+  return `<div class="matched"><span>你的作答 · 高亮为参考答案中的相同词句</span><div class="matched-input">${html+h(answer.slice(pos))}</div></div>`;
+}
+function reference(q,answer,grade=null) {
+  const subject=isWritten(q);
+  const heading=subject?(q.t===K?'参考定义':'参考答案与采分点'):(grade==='good'?'答对了':grade==='partial'?'有些空还需要复练':'看一下正确答案');
+  const body=q.t===S?`<p><b>正确答案</b> ${h(q.choices[q.answer])}</p>`:
+    q.t===F?`<ol>${q.blanks.map(([expected],i)=>`<li>${h(expected)} ${grade?`<small>${flags(q,answer)[i]?'答对':(answer||[])[i]?'需订正':'未填写'}</small>`:''}</li>`).join('')}</ol>`:
+    `<ol>${q.points.map(point=>`<li>${h(point)}</li>`).join('')}</ol>`;
+  return `<div class="answer ${grade||''}" tabindex="-1">
+    <h2>${grade==='good'?'<span class="check" aria-hidden="true">✓</span> ':''}${heading}</h2>${body}
+    <p class="memory"><b>${subject?'怎么记':'解析'}</b> ${h(q.ex)}</p>
+    ${subject&&page==='examResult'?matchedInput(q,(answer||[])[0]):''}</div>`;
+}
+function getGrade(q) {
+  if(q.t===S)return picked===q.answer?'good':'again';
+  const correct=flags(q,draft);
+  return correct.every(Boolean)?'good':correct.some(Boolean)?'partial':'again';
+}
+function remember(q,grade,next) {
+  const before=next.records[q.id]||{level:0,tries:0,misses:0};
+  const level=grade==='good'?Math.min(5,before.level+1):grade==='partial'?Math.max(0,before.level-1):0;
+  const sprint=session.mode==='sprint'||next.settings.schedule==='tomorrow';
+  const wait=grade==='again'?0:grade==='partial'?(sprint?10*60000:hour):sprint?day:intervals[level-1]*day;
+  next.records[q.id]={level,grade,tries:before.tries+1,misses:before.misses+Number(grade!=='good'),due:Date.now()+wait};
+}
+function completeCard(grade) {
+  if(!shown||shown.graded)return;
+  const item=currentItem(), q=question(), mode=session.mode;
+  shown.grade=grade;shown.graded=true;
+  session.outcomes[q.id]=grade;
+  session.streak=grade==='good'?session.streak+1:0;
+  if(mode==='sprint'&&!item.retry&&grade!=='good') {
+    const retry={id:q.id,retry:true};
+    if(grade==='partial')session.queue.push(retry);
+    else {
+      const distance=3+(q.id.length%3);
+      session.queue.splice(Math.min(session.queue.length,session.position+1+distance),0,retry);
+    }
+  }
+  session.position++;
+  delete session.inputs[q.id];
+  if(session.position===session.queue.length){stopClock();session.finished=true;}
+  const snapshot=Object.assign({},session,{elapsed:elapsed()});
+  transact(next=>{remember(q,grade,next);next.sessions[mode]=snapshot;next.active=mode;});
+}
+function reveal(skip=false) {
+  if(shown)return;
+  const q=question();
+  if(q.t===S&&picked===null)return;
+  if(q.t===F&&!skip&&!draft.some(v=>(v&&v.trim()))){notify('请先填写答案，或点「想不起来」');focusElement(app.querySelector('[data-blank]'));return;}
+  if(isWritten(q))saveDraft();
+  shown={id:q.id,graded:false,grade:null};
+  if(!isWritten(q))completeCard(getGrade(q));
+  render(false);
+  const target=app.querySelector('.answer');
+  focusElement(target);
+  if(target&&target.scrollIntoView){
+    try{target.scrollIntoView({block:'nearest',behavior:'auto'});}catch(error){try{target.scrollIntoView(false);}catch(ignored){}}
+  }
+}
+function nextQuestion() {
+  clearCard();
+  if(session.finished){go(session.mode==='sprint'?'sprintResult':'practice');return;}
+  render();
+}
+function practice(animateCard) {
+  const q=shown?byId.get(shown.id):question();
+  if(!q)return `<div class="focus"><div class="empty card"><h1>本组练习完成</h1><p>已练 ${Object.keys(session.outcomes).length} 题。</p><div class="actions">${btn('返回首页','home','','primary')}${btn('复练没记牢的题','weakPage')}</div></div></div>`;
+  const sprint=session.mode==='sprint';
+  const number=Math.min(session.position+((shown&&shown.graded)?0:1),session.queue.length);
+  const quick=state.settings.quickRecall&&isWritten(q);
+  const help=isWritten(q)?(shown?'1 不会 · 2 模糊 · 3 稳了 · Esc 暂停':'Space 看答案 · H 提示 · Esc 暂停'):
+    q.t===S?'1–4 选择并判分 · Enter 下一题 · Esc 暂停':'Enter 下一空或提交 · Esc 暂停';
+  const retries=sprint?session.queue.filter(item=>item.retry).length:0;
+  const controls=shown?(shown.graded?btn(session.finished?'看本组结果':'下一题','next','','primary stretch'):
+    `<div class="grade-buttons">${Object.keys(gradeLabel).map(grade=>btn(gradeLabel[grade],'grade',grade,grade==='good'?'primary':'')).join('')}</div>`):
+    isWritten(q)?`${!hint?btn('提示','hint','','plain'):''}${btn('看答案','reveal','','primary stretch')}`:
+    q.t===F?`${btn('想不起来','skip','','plain')}${btn('提交答案','reveal','','primary stretch')}`:'';
+  return `<div class="focus">
+    <div class="focus-meta">${btn('暂停','pause','','plain')}<span>${number} / ${session.queue.length} 题${retries?` <small>（含重刷 ${retries}）</small>`:''}</span>
+    ${sprint?`<span id="clock">${formatTime(elapsed())}</span><span>连续稳了 ${session.streak}</span>`:''}</div>
+    ${progress(number,session.queue.length,'当前练习进度')}
+    <article class="card question${animateCard?' enter':''}"><div class="meta">${badge(q)}<span>${chapters[q.c][0]} · ${h(q.tag)}</span></div>
+      <h1 id="prompt" tabindex="-1">${h(q.prompt)}</h1>
+      ${quick?(!shown?'<button class="button fast-recall" type="button" data-act="reveal" aria-expanded="false">•••　轻点查看得分点</button>':
+        !shown.graded?'<button class="button fast-recall" type="button" data-act="conceal" aria-expanded="true">重新遮住</button>':''):
+        q.t===S?choices(q,picked,!!shown):fields(q,draft,!!shown)}
+      ${hint&&!shown?`<p class="hint enter"><b>提示</b> ${h(q.hint)}</p>`:''}
+      ${shown?reference(q,q.t===S?picked:draft,shown.grade):''}
+    </article>
+    <div class="${controls?'control-dock glass':'key-only'}">${controls?`<div class="actions practice-actions">${controls}</div>`:''}<small class="keyhelp">${help}</small></div>
+  </div>`;
+}
+function sprintResult() {
+  const entries=pairs(session.outcomes), total=entries.length||1;
+  const grades=['good','partial','again'];
+  const count=keyMap(grades.map(g=>[g,entries.filter(([,v])=>v===g).length]));
+  const remaining=entries.filter(([,g])=>g!=='good').map(([id])=>id);
+  return `<div class="focus">${title('冲刺小结',`用时 ${formatTime(session.elapsed)} · ${entries.length} 道不同题 · 按每题最后一次作答统计`)}
+  <div class="panel card"><div class="score-bar" aria-label="冲刺结果比例">${grades.map(g=>`<span class="${g}" style="flex:${count[g]}"></span>`).join('')}</div>
+  <div class="stats nested">${grades.map(g=>stat(count[g]+'<small> · '+Math.round(count[g]/total*100)+'%</small>',gradeLabel[g])).join('')}</div></div>
+  <div class="section"><h2>最需补漏的知识点</h2></div><div class="card panel">${topTagList(remaining)}</div>
+  <div class="section actions">${remaining.length?btn('立刻重刷模糊和不会的题','sprintRetry','','primary'):''}${btn('返回首页','home')}</div></div>`;
+}
+
+function answered(value) {return typeof value==='number'||Array.isArray(value)&&value.some(text=>(text&&text.trim()));}
+function exam() {
+  const q=question(), input=session.inputs[q.id];
+  const card=`<div class="answer-grid">${session.queue.map(({id},i)=>`<button type="button" data-act="examJump" data-value="${i}" aria-current="${i===session.position?'step':'false'}" aria-label="第 ${i+1} 题，${answered(session.inputs[id])?'已作答':'未作答'}" class="${answered(session.inputs[id])?'filled':''}">${i+1}</button>`).join('')}</div>`;
+  return `<div class="focus">
+  <div class="focus-meta">${btn('暂停','pause','','plain')}<span>模拟闭卷 · ${session.position+1} / ${session.queue.length}</span><span id="clock">${formatTime(session.deadline?session.deadline-Date.now():elapsed())}</span></div>
+  ${progress(values(session.inputs).filter(answered).length,session.queue.length,'试卷已作答进度')}
+  <article class="question card enter"><div class="meta">${badge(q)}<span>${marksByType[q.t]} 分</span></div><h1 id="prompt" tabindex="-1">${h(q.prompt)}</h1>
+  ${q.t===S?choices(q,input):fields(q,input)}</article>
+  <div class="control-dock glass"><div class="actions">
+  ${btn('上一题','examJump',session.position-1,'',session.position===0)}
+  ${btn('下一题','examJump',session.position+1,'',session.position===session.queue.length-1)}
+  ${btn('答题卡','examCard')}${btn('交卷','submitAsk','','primary')}</div>
+  <small class="keyhelp">${q.t===S?'1–4 选项 · Enter 下一题':'填空 Enter 下一空或下一题'} · Esc 暂停</small></div>
+  <section class="card panel answer-grid-panel"><h2>答题卡</h2>${card}</section></div>`;
+}
+function submitExam(automatic=false) {
+  if(session.finished)return;
+  if(!automatic)vibrate(10);
+  stopClock();session.finished=true;session.submitted=automatic?'timeout':'manual';
+  saveSession();go('examResult');
+}
+function examScore() {
+  let objective=0, subject=0, checked=0;
+  for(const {id} of session.queue){
+    const q=byId.get(id), input=session.inputs[id],max=marksByType[q.t];
+    if(q.t===S)objective+=input===q.answer?max:0;
+    else if(q.t===F)objective+=flags(q,input).filter(Boolean).length/q.blanks.length*max;
+    else if(hasOwn(session.checked,id)){
+      checked++;subject+=session.checked[id].length/q.points.length*max;
+    }
+  }
+  return {objective,subject,checked};
+}
+const pointsText=n=>Math.round(n*10)/10;
+function examTotals() {
+  const score=examScore(), total=score.objective+score.subject;
+  return `${stat(pointsText(score.objective)+'<small> / 39</small>','客观题得分')}${stat(pointsText(score.subject)+'<small> / 61</small>','主观题自评')}${stat(pointsText(total)+'<small> / 100</small>',score.checked===8?'总评':'暂计 · 自评 '+score.checked+'/8')}`;
+}
+function examResult() {
+  return `<div class="focus">${title('模拟闭卷总评',`${session.submitted==='timeout'?'时间到，已自动交卷':'已交卷'} · 用时 ${formatTime(session.elapsed)}。展开主观题，勾选实际答到的点。`)}
+  <div class="stats" id="exam-totals">${examTotals()}</div>
+  <div class="list">${session.queue.map(({id},i)=>{
+    const q=byId.get(id), input=session.inputs[id], subject=isWritten(q);
+    const score=subject?(hasOwn(session.checked,id)?session.checked[id].length/q.points.length*marksByType[q.t]:null):q.t===S?(input===q.answer?marksByType[q.t]:0):flags(q,input).filter(Boolean).length/q.blanks.length*marksByType[q.t];
+    const text=q.t===S?q.choices[input]:(input||[]).map((value,j)=>q.t===F?`第 ${j+1} 空 ${value||'未作答'}`:value).join(' / ');
+    return `<details class="exam-result card" id="r-${id}"><summary><span>${i+1}. ${h(q.prompt)}</span><small data-result-score="${id}">${score===null?'待自评':pointsText(score)+' / '+marksByType[q.t]+' 分'}</small></summary>
+      <div class="result-body"><p class="muted">你的作答</p><p class="own-answer">${h(text||'未作答')}</p>${reference(q,input)}
+      ${subject?`<fieldset data-rubric="${id}"><legend>勾选答到的采分点</legend>${q.points.map((p,n)=>`<label class="rubric"><input type="checkbox" value="${n}" ${has(session.checked[id]||[],n)?'checked':''}> <span>${h(p)}</span></label>`).join('')}${btn('确认本题自评','examGrade',id)}</fieldset>`:''}</div></details>`;
+  }).join('')}</div><div class="section actions">${btn('返回首页','home')}${btn('再组一卷','examSetup','','primary')}</div></div>`;
+}
+
+function dataButtons() {
+  return `${btn('复制备份文本','copyBackup')}${btn('粘贴恢复','pasteBackup')}${btn('下载 JSON','export','','plain')}${btn('导入文件','import','','plain')}${btn('重置进度','resetAsk','','plain danger')}`;
+}
+function openDialog(heading,content) {
+  const alreadyOpen=isDialogOpen();
+  if(!alreadyOpen){
+    clearEdge();
+    if(!isFromHistory)recordRoute(page,true,'push');
+    if(!modalClosing)modalOverflow=document.body.style.overflow;
+    dialogReturn=document.activeElement;
+  }
+  stopDockDrag();
+  stopSheetDrag();
+  clearSheetDrag();
+  dialogBox.innerHTML=`<button type="button" class="sheet-grabber" data-act="close" tabindex="-1" aria-label="下拉或点击关闭"></button><div class="dialog-inner"><header><h2 id="dialog-title">${heading}</h2><button type="button" class="icon-button close" data-act="close" aria-label="关闭">×</button></header>${content}</div>`;
+  if(!isFromHistory&&routeEntry)modalCache[routeEntry.id]={heading,content};
+  if(!alreadyOpen)openModalMotion();
+  document.body.style.overflow='hidden';
+  focusDialog();
+  requestAnimationFrame(()=>placeSegments(dialog));
+}
+function showSettings() {
+  openDialog('外观与设置',`
+    <div class="setting"><strong>外观</strong>${tabs([['system','跟随系统'],['light','浅色'],['dark','深色']],state.settings.theme,'theme','外观')}</div>
+    <div class="setting"><strong>复练计划</strong>${tabs([['normal','正常模式'],['tomorrow','明天考试']],state.settings.schedule,'schedule','复练计划')}
+    <p class="muted">正常模式按 1、3、7、14、30 天安排复练。答得模糊时熟练度降 1 级，短期再练。明天考试时，答得模糊的题 10 分钟后到期，答稳的题安排次日复练。</p></div>
+    <div class="setting"><strong>主观题速背</strong>${tabs([['write','回忆书写'],['quick','单手遮罩']],state.settings.quickRecall?'quick':'write','recallMode','主观题速背')}
+    <p class="muted">练习时轻点遮罩查看得分点，可重新遮住再背一次。自评后才计入记录。</p></div>
+    <div class="setting"><strong>数据管理</strong><div class="actions">${dataButtons()}</div></div>`);
+}
+function sprintSetup() {
+  const saved=state.sessions.sprint;
+  openDialog('冲刺速刷',`<p class="muted">薄弱题排前面。不会的题隔几道再考，模糊的题放到本轮末尾。</p>
+  <fieldset><legend>选择冲刺范围</legend>${pairs(scopeNames).map(([id,name])=>`<label class="rubric"><input type="checkbox" name="sprint-scope" value="${id}" ${id==='all'?'checked':''}><span>${name}</span></label>`).join('')}</fieldset>
+  <div class="actions">${btn('开始冲刺','sprintGo','','primary')}${saved&&!saved.finished?btn('继续上次冲刺','resumeMode','sprint'):(saved&&saved.finished)?btn('查看上次小结','resumeMode','sprint'):''}</div>`);
+}
+function examSetup() {
+  const saved=state.sessions.exam;
+  openDialog('模拟闭卷',`<p>随机组卷，21 题，满分 100 分。交卷后客观题自动判分，主观题按采分点自评。</p>
+  <p class="muted">${examPlan.map(([t,n,mark])=>`${t} ${n} 题 × ${mark} 分`).join(' · ')}</p>
+  <label class="timer-setting">考试时长<select id="exam-minutes"><option value="0">不限时</option>${[20,30,45,60].map(n=>`<option value="${n}" ${n===examSize?'selected':''}>${n} 分钟</option>`).join('')}</select></label>
+  <p class="muted">开启倒计时后，切到后台会暂停。手动返回首页时仍计时，时间到自动交卷。</p>
+  <div class="actions">${btn('开始考试','examGo','','primary')}${saved?btn(saved.finished?'查看上次总评':'继续上次考试','resumeMode','exam'):''}</div>`);
+}
+function examCard() {
+  const wrapper=app.querySelector('.answer-grid-panel');
+  openDialog('答题卡',wrapper.querySelector('.answer-grid').outerHTML+`<p class="muted">填有答案的题用实心底色标记。</p>`);
+}
+function saveDraft() {
+  if(!session||session.finished)return;
+  if(page==='practice'&&shown)return;
+  if(page==='exam'||page==='practice') {
+    const q=question();
+    session.inputs[q.id]=q.t===S?picked:[...draft];
+  }
+  saveSession();
+}
+function backupText() {
+  if(session&&!session.finished&&has(['exam','practice'],page))saveDraft();
+  return JSON.stringify(state,null,2);
+}
+function exportData() {
+  const text=backupText(), api=window.URL||window.webkitURL;
+  if(!api||!api.createObjectURL||!('download' in document.createElement('a'))||typeof Blob==='undefined'){
+    manualCopy(text);return;
+  }
+  try {
+    const url=api.createObjectURL(new Blob([text],{type:'application/json'}));
+    const link=document.createElement('a');
+    link.href=url;link.download='environmental-microbiology-backup.json';
+    document.body.appendChild(link);link.click();link.parentNode.removeChild(link);
+    setTimeout(()=>api.revokeObjectURL(url),30000);
+    notify('已请求下载。若浏览器拦截，请用「复制备份文本」。');
+  }catch(error){manualCopy(text);}
+}
+function legacyCopy(text) {
+  const area=document.createElement('textarea'), current=document.activeElement;
+  area.value=text;area.readOnly=true;area.className='copy-proxy';
+  const host=isDialogOpen()?dialogBox:document.body;
+  host.appendChild(area);
+  let copied=false;
+  try{
+    focusElement(area);area.select();area.setSelectionRange(0,area.value.length);
+    copied=!!(document.execCommand&&document.execCommand('copy'));
+  }catch(error){}
+  host.removeChild(area);focusElement(current);return copied;
+}
+function manualCopy(text) {
+  openDialog('复制备份文本',`<p>长按下方文本，选择全选并复制。</p>
+    <label for="manual-copy">备份文本</label><textarea id="manual-copy" rows="7" readonly data-autofocus>${h(text)}</textarea>
+    <div class="actions">${btn('选中全部','selectBackup')}${btn('完成','close','','primary')}</div>`);
+  const field=dialogBox.querySelector('#manual-copy');
+  field.select();field.setSelectionRange(0,field.value.length);
+}
+function copyBackup() {
+  const text=backupText();
+  const fallback=()=>{if(legacyCopy(text))notify('已复制备份文本');else manualCopy(text);};
+  if(navigator.clipboard&&navigator.clipboard.writeText) {
+    try{navigator.clipboard.writeText(text).then(()=>notify('已复制备份文本'),fallback);}
+    catch(error){fallback();}
+  }else fallback();
+}
+function pasteBackup() {
+  openDialog('粘贴恢复',`<p>粘贴之前保存的完整 JSON 备份文本。</p>
+    <label for="paste-backup">备份文本</label><textarea id="paste-backup" rows="7" placeholder="在此粘贴" data-autofocus autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+    <div class="actions">${btn('取消','close')}${btn('检查备份','parsePaste','','primary')}</div>`);
+}
+function fileReaderText(file) {
+  return new Promise((resolve,reject)=>{
+    const reader=new FileReader();
+    reader.onload=()=>resolve(String(reader.result||''));
+    reader.onerror=reader.onabort=reject;
+    reader.readAsText(file,'UTF-8');
+  });
+}
+function readBackup(file) {
+  if(!file)return;
+  if(file.size>2097152){notify('备份文件超过 2 MB。');return;}
+  let source;
+  try {source=typeof file.text==='function'?file.text().catch(()=>fileReaderText(file)):fileReaderText(file);}
+  catch(error){source=Promise.resolve().then(()=>fileReaderText(file));}
+  source.then(checkBackup,()=>notify('无法读取该备份文件。'));
+}
+function checkBackup(text) {
+  const content=text.trim();
+  if(!content){notify('请先粘贴备份文本。');return;}
+  try {
+    if(content.length>2097152)throw Error();
+    const json=JSON.parse(content);
+    if(!json||typeof json!=='object'||Array.isArray(json))throw Error();
+    if(json.schema!==3&&!json.records&&!pairs(json).some(([id,v])=>byId.has(id)&&v&&typeof v.last==='boolean'))throw Error();
+    if(json.schema===3&&json.records&&hasOwn(json,'revision')){
+      const adapted=adaptPrevious(json);
+      if(Object.keys(json.records).length!==Object.keys(adapted.records).length)throw Error();
+      json.records=adapted.records;
+      json.sessions=adapted.sessions;
+    }
+    const source=json.records||json;
+    if(typeof source!=='object'||Array.isArray(source))throw Error();
+    const legacy=!json.records||!json.schema&&values(source).some(r=>r&&typeof r.last==='boolean'&&!r.grade);
+    const records=recordMap(source,legacy);
+    if(Object.keys(source).length!==Object.keys(records).length)throw Error();
+    confirmImport=Object.assign(defaultData(),{records});
+    const previous=json.session;
+    if(json.schema===3){
+      if(typeof (json.settings||{}).quickRecall==='boolean')confirmImport.settings.quickRecall=json.settings.quickRecall;
+      if(json.settings&&has(['system','light','dark'],json.settings.theme))confirmImport.settings.theme=json.settings.theme;
+      if(json.settings&&has(['normal','tomorrow'],json.settings.schedule))confirmImport.settings.schedule=json.settings.schedule;
+      for(const mode of ['normal','sprint','exam']){
+        const saved=json.sessions&&json.sessions[mode];
+        if(saved&&!isSession(saved,mode))throw Error();
+        if(saved)confirmImport.sessions[mode]=saved;
+      }
+      if(hasOwn(modeName,json.active))confirmImport.active=json.active;
+    }else restoreV2Session(confirmImport,previous);
+    openDialog('恢复备份',`<p>备份包含 ${Object.keys(records).length} 道题的记录。恢复会覆盖当前进度和设置。</p><div class="actions">${btn('取消','close')}${btn('确认恢复','importApply','','primary')}</div>`);
+  }catch(error){notify('备份格式有误，请检查是否复制了完整文本。');}
+}
+function isSession(s,mode) {
+  if(!s||s.mode!==mode||!Array.isArray(s.queue)||!s.queue.length||s.queue.length>bank.length*2||
+     !s.queue.every(v=>byId.has((v&&v.id))&&typeof v.retry==='boolean')||
+     !Number.isInteger(s.position)||s.position<0||s.position>s.queue.length||
+     (!s.finished&&s.position===s.queue.length)||
+     !Number.isFinite(s.elapsed)||s.elapsed<0||!Number.isInteger(s.streak)||s.streak<0)return false;
+  if(!s.inputs||typeof s.inputs!=='object'||!pairs(s.inputs).every(([id,input])=>
+    byId.has(id)&&(input===null||(byId.get(id).t===S
+      ?Number.isInteger(input)&&input>=0&&input<byId.get(id).choices.length
+      :Array.isArray(input)&&input.every(v=>v===null||typeof v==='string')))))return false;
+  if(!s.outcomes||!pairs(s.outcomes).every(([id,grade])=>byId.has(id)&&hasOwn(gradeLabel,grade)))return false;
+  return mode!=='exam'||(s.deadline===null||Number.isFinite(s.deadline))&&s.checked&&pairs(s.checked).every(([id,items])=>
+    (byId.get(id)||{}).points&&Array.isArray(items)&&new Set(items).size===items.length&&items.every(i=>Number.isInteger(i)&&i>=0&&i<byId.get(id).points.length));
+}
+
+function tick() {
+  if(!session||document.hidden||!has(['practice','exam'],page))return;
+  if(page==='exam'&&session.deadline&&Date.now()>=session.deadline){saveDraft();submitExam(true);return;}
+  const el=document.querySelector('#clock');
+  if(el)el.textContent=formatTime(page==='exam'&&session.deadline?session.deadline-Date.now():elapsed());
+}
+function render(resetScroll=true,targetY=0,deferFocus=false) {
+  theme();nav();
+  app.innerHTML=({home,chapter:chapterPage,review:reviewPage,progress:progressPage,practice,exam,examResult,sprintResult})[page](resetScroll);
+  document.body.classList.toggle('focused',page==='exam'||page==='practice'&&(session&&session.mode)==='sprint');
+  if(storageBlocked)app.insertAdjacentHTML('beforeend','<p class="notice">浏览器未允许本地存档。关闭页面前可从设置导出当前进度。</p>');
+  placeSegments(app);
+  if(resetScroll){window.scrollTo(0,targetY);if(!targetY&&!deferFocus)restoreFocus('#prompt');}
+}
+function go(next,kind) {
+  if(!has(appPages,next))return;
+  keepScroll();
+  if(!isFromHistory&&next==='home'&&page!=='home'&&routeEntry&&routeEntry.depth>0){
+    pendingTab=kind==='tab-next'||kind==='tab-prev'?kind:'';
+    if(requestBack(-routeEntry.depth))return;
+    pendingTab='';
+    kind=kind||'pop';
+  }
+  const swipeFrom=swipeOffset;
+  stopDockDrag();
+  clearEdge();
+  endRouteMotion();
+  const planned=kind||historyDirection||'push';
+  const oldView=next!==page?routeSnapshot():null;
+  if(!isFromHistory){
+    if(next!==page)leaveWork();
+    const method=routeEntry&&routeEntry.modal?'replace':'push';
+    hideDialog();
+    recordRoute(next,false,method);
+  }
+  clearInterval(timer);timer=0;
+  displayedRoute=routeEntry?routeEntry.id:null;
+  const targetY=isFromHistory?scrollPositions[displayedRoute]||0:0;
+  page=next;render(true,targetY,!!oldView);
+  syncScrollEffects();
+  updateEdgeMode();
+  if(oldView)paintRoute(planned,oldView,swipeFrom,!targetY);
+  if(!document.hidden&&workPage(page)){
+    if(!isFromHistory)tick();
+    if(workPage(page)&&session&&!session.finished)timer=setInterval(tick,1000);
+  }
+}
+function updateSearch() {
+  const el=app.querySelector('#review-results');
+  if(el)el.innerHTML=reviewList();
+}
+function fresh() {
+  const unseen=ordered.filter(q=>!state.records[q.id]);
+  newSession('normal',(due().length?due():unseen.length?unseen:ordered).slice(0,10));
+}
+function vibrate(pattern) {
+  if(navigator.vibrate)try{navigator.vibrate(pattern);}catch(error){}
+}
+function selectOption(value) {
+  if(shown)return;
+  picked=Number(value);
+  if(page==='practice'){
+    vibrate(picked===question().answer?10:[12,30,12]);
+    reveal();return;
+  }
+  if(page==='exam')vibrate(10);
+  for(const b of all(app,'.choice'))b.setAttribute('aria-pressed',String(Number(b.dataset.value)===picked));
+  saveDraft();
+  if(page==='exam'){
+    const nav=app.querySelectorAll('.answer-grid button')[session.position];
+    if(nav){nav.classList.add('filled');nav.setAttribute('aria-label',`第 ${session.position+1} 题，已作答`);}
+    app.querySelector('progress').value=values(session.inputs).filter(answered).length;
+  }
+}
+function jumpExam(i) {
+  if(i<0||i>=session.queue.length)return;
+  saveDraft();if(isDialogOpen())closeDialog();
+  session.position=i;clearCard();saveSession();render();
+}
+function action(act,value) {
+  switch(act) {
+    case 'close': closeDialog();break;
+    case 'home': go('home');break;
+    case 'chromeBack':
+      if(page==='home')window.scrollTo(0,0);
+      else pause();
+      break;
+    case 'conceal':
+      if(page==='practice'&&shown&&!shown.graded){
+        shown=null;
+        hint=false;
+        render(false);
+        focusElement(app.querySelector('.fast-recall'));
+        window.scrollTo(0,0);
+      }
+      break;
+    case 'settings': showSettings();break;
+    case 'recallMode':
+    case 'theme':case 'schedule':
+      transact(next=>{
+        if(act==='recallMode')next.settings.quickRecall=value==='quick';
+        else next.settings[act]=value;
+      });
+      theme();all(dialog,`[data-act="${act}"]`).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===value)));
+      placeSegments(dialog);
+      focusElement(dialog.querySelector(`[data-act="${act}"][aria-pressed="true"]`));
+      break;
+    case 'chapter': chapter=Number(value);filter='全部';go('chapter');break;
+    case 'chapterFilter': {
+      filter=value;rememberRouteFilters();const seg=app.querySelector('.seg');
+      all(seg,'button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===value)));
+      placeSegments(app);
+      app.querySelector('.list').innerHTML=chapterBank(chapter).filter(q=>value==='全部'||q.t===value).map(row).join('');
+      break;
+    }
+    case 'reminderJump': {
+      const card=app.querySelector('.reminder-card');
+      if(card){
+        try{card.scrollIntoView({block:'start',behavior:motionPreference.matches?'auto':'smooth'});}
+        catch(error){card.scrollIntoView();}
+      }
+      break;
+    }
+    case 'bonusChapter': newSession('normal',bonusBank.filter(q=>q.c===Number(value)));break;
+    case 'chapterStart': newSession('normal',chapterBank(chapter).filter(q=>filter==='全部'||q.t===filter));break;
+    case 'typeStart': newSession('normal',ordered.filter(q=>q.t===value));break;
+    case 'fresh': fresh();break;
+    case 'reviewPage': {
+      reviewIndex+=Number(value);
+      updateSearch();
+      rememberRouteFilters();
+      const first=app.querySelector('#review-results .question-row');
+      focusElement(first);
+      if(first)window.scrollBy(0,first.getBoundingClientRect().top-112);
+      break;
+    }
+    case 'reviewTab':
+      reviewIndex=0;reviewTab=value;rememberRouteFilters();all(app,'[data-act="reviewTab"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===value)));
+      placeSegments(app);updateSearch();break;
+    case 'reviewStart': newSession('normal',reviewCards());break;
+    case 'reviewClear':
+      reviewIndex=0;search='';reviewChapter='all';rememberRouteFilters();
+      app.querySelector('#review-search').value='';
+      app.querySelector('#review-chapter').value='all';
+      updateSearch();focusElement(app.querySelector('#review-search'));break;
+    case 'duePage': reviewIndex=0;reviewTab='到期';reviewChapter='all';search='';go('review');break;
+    case 'weakPage': reviewIndex=0;reviewTab='没记牢';reviewChapter='all';search='';go('review');break;
+    case 'weakTag': reviewIndex=0;reviewTab='没记牢';reviewChapter='all';search=value;go('review');break;
+    case 'question': newSession('normal',[byId.get(value)]);break;
+    case 'sprintSetup': sprintSetup();break;
+    case 'sprintAll': startSprint(null,true);break;
+    case 'sprintGo': startSprint();break;
+    case 'sprintRetry': startSprint(Object.keys(session.outcomes).filter(id=>session.outcomes[id]!=='good'));break;
+    case 'resume': {
+      const modes=[state.active,'normal','sprint','exam'];
+      const mode=modes.find(mode=>canResume(state.sessions[mode]));
+      if(mode)resume(mode);break;
+    }
+    case 'resumeMode': resume(value);break;
+    case 'pause': pause();break;
+    case 'pick': selectOption(value);break;
+    case 'hint': {
+      const q=session&&question();
+      if(q&&!hint&&isWritten(q)&&!shown){
+        hint=true;render(false);
+        const hintBlock=app.querySelector('.hint');
+        if(hintBlock)hintBlock.setAttribute('role','status');
+      }
+      break;
+    }
+    case 'reveal': reveal();break;
+    case 'skip': reveal(true);break;
+    case 'grade':
+      if(shown&&!shown.graded){vibrate(10);completeCard(value);nextQuestion();}
+      break;
+    case 'next': nextQuestion();break;
+    case 'examSetup': examSetup();break;
+    case 'examGo': startExam();break;
+    case 'examCard': examCard();break;
+    case 'examJump': jumpExam(Number(value));break;
+    case 'submitAsk': {
+      saveDraft();
+      const remaining=session.queue.filter(({id})=>!answered(session.inputs[id])).length;
+      openDialog('确认交卷',`<p>${remaining?`还有 ${remaining} 道题未作答。`:'所有题目都已作答。'}</p><div class="actions">${btn('继续答题','close')}${btn('确认交卷','submitExam','','primary')}</div>`);
+      break;
+    }
+    case 'submitExam': submitExam();break;
+    case 'examGrade': {
+      const block=app.querySelector(`[data-rubric="${value}"]`);
+      session.checked[value]=Array.from(block.querySelectorAll('input:checked'),b=>Number(b.value));
+      saveSession();
+      const q=byId.get(value),n=session.checked[value].length;
+      app.querySelector(`[data-result-score="${value}"]`).textContent=pointsText(n/q.points.length*marksByType[q.t])+' / '+marksByType[q.t]+' 分';
+      document.querySelector('#exam-totals').innerHTML=examTotals();notify('已计入总评。');break;
+    }
+    case 'copyBackup': copyBackup();break;
+    case 'pasteBackup': pasteBackup();break;
+    case 'selectBackup': {
+      const field=dialogBox.querySelector('#manual-copy');
+      focusElement(field);field.select();field.setSelectionRange(0,field.value.length);break;
+    }
+    case 'parsePaste': checkBackup(dialogBox.querySelector('#paste-backup').value);break;
+    case 'export': exportData();break;
+    case 'import': document.querySelector('#import-file').click();break;
+    case 'importApply':
+      if(!confirmImport)break;
+      stopClock();session=null;write(confirmImport);confirmImport=null;go('progress');notify('已恢复备份。');break;
+    case 'resetAsk': openDialog('重置进度',`<p>此操作会清除题目掌握记录和未完成练习。题库会保留。</p>
+      <label class="rubric"><input id="reset-check" type="checkbox">我确认清除练习数据</label>
+      <div class="actions">${btn('取消','close')}${btn('确认重置','reset','','danger',true)}</div>`);break;
+    case 'reset':
+      if(!(dialog.querySelector('#reset-check')||{}).checked)break;
+      stopClock();session=null;write(Object.assign(defaultData(),{settings:state.settings}));go('progress');notify('已重置进度。');break;
+  }
+}
+document.addEventListener('focusin',e=>{if(isDialogOpen()&&!dialogBox.contains(e.target))focusDialog();});
+dialog.addEventListener('click',e=>{
+  if(e.target===dialog)closeDialog();
+});
+document.addEventListener('click',e=>{
+  const b=nearestButton(e.target);
+  if(!b||b.disabled||waitingForBack||isDialogOpen()&&!dialogBox.contains(b)||modalClosing&&dialogBox.contains(b))return;
+  if(b.dataset.nav){
+    chooseDock(b.dataset.nav);
+    return;
+  }
+  action(b.dataset.act,b.dataset.value);
+});
+document.addEventListener('toggle',event=>{
+  const target=event.target;
+  if(target.tagName!=='DETAILS'||!target.hasAttribute('data-reminder')||!app.contains(target))return;
+  const index=Number(target.dataset.reminder);
+  if(target.open)openReminders.add(index);
+  else openReminders.delete(index);
+},true);
+document.addEventListener('input',e=>{
+  if(e.target.id==='review-search'){reviewIndex=0;search=e.target.value;rememberRouteFilters();clearTimeout(searchTimer);searchTimer=setTimeout(updateSearch,120);return;}
+  if(e.target.id==='recall'||e.target.dataset&&e.target.dataset.blank!==undefined){
+    if(shown)return;
+    draft[e.target.id==='recall'?0:Number(e.target.dataset.blank)]=e.target.value;
+    clearTimeout(draftTimer);draftTimer=setTimeout(()=>{
+      saveDraft();
+      if(page==='exam'){
+        const filled=answered(draft),b=app.querySelectorAll('.answer-grid button')[session.position];
+        if(b){b.classList.toggle('filled',filled);b.setAttribute('aria-label',`第 ${session.position+1} 题，${filled?'已作答':'未作答'}`);}
+        app.querySelector('progress').value=values(session.inputs).filter(answered).length;
+      }
+    },180);
+  }
+});
+document.addEventListener('change',e=>{
+  const target=e.target;
+  if(target.id==='review-chapter'){reviewIndex=0;reviewChapter=target.value;rememberRouteFilters();updateSearch();}
+  if(target.id==='import-file'){readBackup(target.files&&target.files[0]);target.value='';}
+  if(target.id==='reset-check')dialog.querySelector('[data-act="reset"]').disabled=!target.checked;
+  if(target.id==='exam-minutes')examSize=Number(target.value);
+  if(target.name==='sprint-scope'&&target.checked){
+    const all=dialog.querySelector('[name="sprint-scope"][value="all"]');
+    if(target===all){
+      for(const box of Array.prototype.slice.call(dialog.querySelectorAll('[name="sprint-scope"]')))if(box!==all)box.checked=false;
+    }else{all.checked=false;}
+  }
+});
+document.addEventListener('keydown',e=>{
+  if(waitingForBack)return;
+  if(isDialogOpen()){
+    if(e.key==='Escape'||e.key==='Esc'){e.preventDefault();closeDialog();}
+    if(e.key==='Tab'){
+      const targets=all(dialogBox,'button:not([disabled]):not(.sheet-grabber),input:not([disabled]),textarea:not([disabled]),select:not([disabled]),[href],[tabindex="0"]').filter(el=>el.getClientRects().length);
+      const first=targets[0],last=targets[targets.length-1],active=document.activeElement;
+      if(!first){e.preventDefault();focusElement(dialogBox);}
+      else if(!dialogBox.contains(active)||e.shiftKey&&active===first||!e.shiftKey&&active===last){
+        e.preventDefault();focusElement(e.shiftKey?last:first);
+      }
+    }
+    return;
+  }
+  if(!has(['practice','exam'],page)||e.isComposing||!session)return;
+  const q=shown?byId.get(shown.id):question();
+  if(!q||typeof e.key!=='string')return;
+  if(e.key==='Escape'||e.key==='Esc'){e.preventDefault();action('pause');return;}
+  if(e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
+  if(has(['INPUT','TEXTAREA','SELECT'],e.target.tagName)){
+    if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.blank!==undefined){
+      e.preventDefault();
+      const next=app.querySelector(`[data-blank="${Number(e.target.dataset.blank)+1}"]`);
+      if(next)next.focus();else if(page==='exam')jumpExam(session.position+1);else reveal();
+    }
+    return;
+  }
+  if(e.target.tagName==='BUTTON'&&(e.key===' '||e.key==='Enter'&&!e.target.classList.contains('choice')))return;
+  if(q.t===S&&/^[1-4]$/.test(e.key)&&!shown){
+    e.preventDefault();app.querySelectorAll('.choice')[Number(e.key)-1].click();
+  }else if(page==='exam'&&e.key==='Enter'){e.preventDefault();jumpExam(session.position+1);}
+  else if(page==='practice'){
+    if(e.key==='Enter'&&(shown&&shown.graded)){e.preventDefault();nextQuestion();}
+    else if(e.key==='Enter'&&!shown&&q.t===F){e.preventDefault();reveal();}
+    else if(e.key===' '&&isWritten(q)&&!shown){e.preventDefault();reveal();}
+    else if(e.key.toLowerCase()==='h'&&isWritten(q)&&!shown){e.preventDefault();action('hint');}
+    else if(isWritten(q)&&shown&&!shown.graded&&/^[1-3]$/.test(e.key)){e.preventDefault();action('grade',['again','partial','good'][Number(e.key)-1]);}
+  }
+});
+window.addEventListener('storage',e=>{
+  if(e.key!==storageKey)return;
+  state=hydrate();volatile=state;
+  if(!has(['practice','exam','examResult','sprintResult'],page)&&(document.activeElement||{}).id!=='review-search')render(false);
+  else{theme();nav();if(page==='review')updateSearch();}
+});
+function background() {
+  clearTimeout(draftTimer);
+  if(!session||session.finished||!has(['practice','exam'],page))return;
+  if(!session.hiddenAt)session.hiddenAt=Date.now();
+  stopClock();
+  if(shown)saveSession();else saveDraft();
+}
+function foreground() {
+  if(!session||session.finished||!has(['practice','exam'],page))return;
+  const wasHidden=!!session.hiddenAt;
+  resumeClock();
+  if(wasHidden)saveSession();
+  tick();
+  if(!timer&&!session.finished&&has(['practice','exam'],page))timer=setInterval(tick,1000);
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)background();else foreground();});
+window.addEventListener('pagehide',background);
+window.addEventListener('pageshow',event=>{if(event.persisted&&!document.hidden)foreground();});
+
+document.addEventListener('touchstart', function(){}, {passive:true});
+window.addEventListener('popstate',applyBrowserRoute);
+window.addEventListener('hashchange',event=>{if(hashHistory)applyBrowserRoute(event);});
+
+// A snapshot is visual only. The actual page and history update synchronously.
+const motionRoot=document.querySelector('#app-motion');
+const pullStatus=document.querySelector('#pull-status');
+const pullLabel=document.querySelector('#pull-label');
+const topBar=document.querySelector('#top');
+const leadingControl=document.querySelector('#chrome-leading');
+const chromeContext=document.querySelector('#chrome-context');
+const navigation=document.querySelector('#navigation');
+const navigationTabs=all(navigation,'[data-nav]');
+const chromeTitles={home:'环境微生物学',review:'复练清单',progress:'学习进度',practice:'练习',
+  exam:'模拟闭卷',examResult:'模拟总评',sprintResult:'冲刺小结'};
+const motionPreference=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
+const scrollPositions=Object.create(null);
+let motionStage=null,motionTimer=0,motionFrame=0,displayedRoute=null;
+let pendingTab='',historyDirection='',modalMotionTimer=0;
+const topPages=['home','review','progress'];
+const scrollTopValue=()=>Math.max(0,window.pageYOffset||window.scrollY||document.documentElement.scrollTop||0);
+function keepScroll() {
+  if(displayedRoute!==null)scrollPositions[displayedRoute]=scrollTopValue();
+}
+function rememberScrollRestoration() {
+  try{if('scrollRestoration' in window.history)window.history.scrollRestoration='manual';}catch(error){}
+}
+// 所有结束路径共用同一收尾。切换被打断时，旧页面不能再抢焦点。
+function endRouteMotion() {
+  if(!motionStage)return;
+  cancelAnimationFrame(motionFrame);
+  clearTimeout(motionTimer);
+  motionRoot.removeEventListener('animationend',motionStage.onFinish);
+  motionRoot.classList.remove('route-active','route-running','route-push','route-pop','route-tab-next','route-tab-prev');
+  motionRoot.style.removeProperty('--route-reveal');
+  if(motionStage.parentNode)motionStage.parentNode.removeChild(motionStage);
+  motionStage=null;
+  motionFrame=motionTimer=0;
+}
+function routeSnapshot() {
+  if(motionPreference.matches||document.hidden||!app.firstElementChild)return null;
+  const rect=app.getBoundingClientRect();
+  const panel=document.createElement('div');
+  panel.className='route-panel route-old';
+  const copy=app.cloneNode(true);
+  copy.removeAttribute('id');
+  for(const node of all(copy,'[id]'))node.removeAttribute('id');
+  copy.classList.add('route-copy');
+  copy.style.left=rect.left+'px';
+  copy.style.top=rect.top+'px';
+  copy.style.width=rect.width+'px';
+  panel.appendChild(copy);
+  return panel;
+}
+function paintRoute(direction,oldView,swipeFrom,focusPrompt) {
+  const stage=document.createElement('div');
+  stage.className='motion-stage';
+  stage.setAttribute('aria-hidden','true');
+  stage.setAttribute('inert','');
+  stage.appendChild(oldView);
+  const duration=direction==='tab-next'||direction==='tab-prev'?220:260;
+  if(direction==='pop'){
+    const covered=Math.min(1,Math.max(0,1-swipeFrom/swipeWidth()));
+    stage.style.setProperty('--route-from',swipeFrom+'px');
+    motionRoot.style.setProperty('--route-reveal',(-24*covered)+'%');
+    stage.classList.add('route-above');
+  }
+  motionStage=stage;
+  document.body.appendChild(stage);
+  motionRoot.classList.add('route-active','route-'+direction);
+  function finish(event) {
+    if(stage!==motionStage||event&&event.target!==motionRoot)return;
+    endRouteMotion();
+    if(focusPrompt&&!app.contains(document.activeElement))restoreFocus('#prompt');
+  }
+  stage.onFinish=finish;
+  motionRoot.addEventListener('animationend',finish);
+  motionFrame=requestAnimationFrame(()=>{
+    if(stage!==motionStage)return;
+    stage.classList.add(direction);
+    motionRoot.classList.add('route-running');
+    motionTimer=setTimeout(finish,duration+80);
+  });
+}
+function openModalMotion() {
+  clearTimeout(modalMotionTimer);
+  modalClosing=false;
+  dialog.removeAttribute('aria-hidden');
+  dialog.removeAttribute('inert');
+  dialog.classList.remove('sheet-out','sheet-in');
+  dialog.hidden=false;
+  if(!motionPreference.matches&&!document.hidden){
+    dialog.classList.add('sheet-in');
+    modalMotionTimer=setTimeout(()=>dialog.classList.remove('sheet-in'),310);
+  }
+}
+function moveFocusOutOfModal() {
+  if(!dialogBox.contains(document.activeElement))return;
+  if(dialogReturn&&document.documentElement.contains(dialogReturn))focusElement(dialogReturn);
+  else focusElement(document.querySelector('[data-act="settings"]'));
+}
+function finishModalClose() {
+  clearTimeout(modalMotionTimer);
+  stopSheetDrag();
+  clearSheetDrag();
+  dialog.hidden=true;
+  dialog.classList.remove('sheet-in','sheet-out');
+  dialog.removeAttribute('aria-hidden');
+  dialog.removeAttribute('inert');
+  document.body.style.overflow=modalOverflow;
+  modalClosing=false;
+  dialogReturn=null;
+}
+function signalBack() {
+  if(!motionPreference.matches)vibrate(8);
+}
+function syncScrollEffects() {
+  const y=scrollTopValue();
+  topBar.classList.toggle('scrolled',y>72);
+  if(displayedRoute!==null)scrollPositions[displayedRoute]=y;
+}
+let scrollFrame=0;
+function onPageScroll() {
+  if(!scrollFrame)scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;syncScrollEffects();});
+}
+
+// Native iOS bounce is left in charge of motion; other engines get a bounded translation.
+const appleScroll=/iPhone|iPad|iPod/.test(navigator.userAgent||'')||
+  navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;
+let touchDrag=null,edgeY=0,edgeTimer=0,edgeFrame=0,pullTimer=0,wheelTimer=0;
+let wheelDistance=0;
+const dragThreshold=66, edgeLimit=56;
+function edgeAvailable() {
+  return (!motionPreference.matches||canRefreshHere())&&!isDialogOpen()&&!modalClosing&&!motionStage&&!document.hidden;
+}
+function canRefreshHere() {return has(topPages,page);}
+function updateEdgeMode() {
+  document.documentElement.classList.toggle('eased-edge',!motionPreference.matches&&(!appleScroll||canRefreshHere()));
+}
+function clearPullStatus() {
+  clearTimeout(pullTimer);
+  pullStatus.classList.remove('visible','loading');
+}
+function showPullStatus(text,loading) {
+  pullLabel.textContent=text;
+  pullStatus.classList.toggle('loading',!!loading);
+  pullStatus.classList.add('visible');
+}
+function paintEdge() {
+  edgeFrame=0;
+  if(!motionPreference.matches&&!appleScroll&&edgeY)motionRoot.style.transform='translate3d(0,'+edgeY+'px,0)';
+  else motionRoot.style.removeProperty('transform');
+}
+function applyEdge(distance) {
+  const magnitude=Math.abs(distance);
+  edgeY=(distance<0?-1:1)*Math.min(edgeLimit,magnitude*.28/(1+magnitude/600));
+  if(!edgeFrame&&!appleScroll)edgeFrame=requestAnimationFrame(paintEdge);
+}
+function releaseEdge(animate) {
+  if(edgeFrame)cancelAnimationFrame(edgeFrame);
+  edgeFrame=0;
+  clearTimeout(edgeTimer);
+  if(animate&&edgeY&&!appleScroll&&!motionPreference.matches){
+    motionRoot.classList.add('edge-return');
+    motionRoot.style.transform='translate3d(0,0,0)';
+    edgeTimer=setTimeout(()=>{
+      motionRoot.classList.remove('edge-return');
+      motionRoot.style.removeProperty('transform');
+    },430);
+  }else{
+    motionRoot.classList.remove('edge-return');
+    motionRoot.style.removeProperty('transform');
+  }
+  edgeY=0;
+}
+function clearEdge() {
+  touchDrag=null;
+  clearSwipe();
+  wheelDistance=0;
+  clearTimeout(wheelTimer);
+  releaseEdge(false);
+  clearPullStatus();
+}
+function maxScroll() {
+  const root=document.documentElement;
+  return Math.max(0,Math.max(root.scrollHeight,document.body.scrollHeight)-(window.innerHeight||root.clientHeight));
+}
+function edgeBlocked(target,horizontal) {
+  for(let node=target;node&&node!==document.body;node=node.parentNode) {
+    if(node.nodeType!==1)continue;
+    if(has(['INPUT','TEXTAREA','SELECT','OPTION','LABEL'],node.tagName)||node.isContentEditable)return true;
+    if(node===dialog||node===topBar||node===navigation)return true;
+    if(horizontal&&node.scrollWidth>node.clientWidth+2){
+      const overflow=window.getComputedStyle(node).overflowX;
+      if(has(['auto','scroll'],overflow))return true;
+    }
+    if(node.scrollHeight>node.clientHeight+2){
+      const overflow=window.getComputedStyle(node).overflowY;
+      if(has(['auto','scroll'],overflow))return true;
+    }
+  }
+  const selection=window.getSelection&&window.getSelection();
+  return !!(selection&&!selection.isCollapsed);
+}
+function touchStart(event) {
+  if(event.touches.length!==1){if(touchDrag)clearEdge();return;}
+  if((!edgeAvailable()&&!motionPreference.matches)||isDialogOpen()||modalClosing||motionStage||
+     document.hidden||waitingForBack||edgeBlocked(event.target,true))return;
+  clearEdge();
+  const finger=event.touches[0], now=Date.now();
+  const scrollLimit=maxScroll(), startY=scrollTopValue();
+  touchDrag={id:finger.identifier,x:finger.clientX,y:finger.clientY,last:finger.clientY,path:page,
+    back:finger.clientX<=28&&swipeBackAllowed()&&!swipeBackExcluded(event.target),owner:'',
+    lastX:finger.clientX,lastTime:now,sampleX:finger.clientX,sampleTime:now,
+    scrollLimit,width:swipeWidth(),top:startY<=1,bottom:startY>=scrollLimit-1,direction:0,anchor:0,armed:false};
+}
+function touchMove(event) {
+  if(!touchDrag||event.touches.length!==1||(!edgeAvailable()&&!touchDrag.back)||touchDrag.path!==page||isDialogOpen()){
+    if(touchDrag)clearEdge();
+    return;
+  }
+  const finger=event.touches[0], drag=touchDrag;
+  if(finger.identifier!==drag.id){clearEdge();return;}
+  const dx=finger.clientX-drag.x,dy=finger.clientY-drag.y,delta=finger.clientY-drag.last;
+  drag.last=finger.clientY;
+  if(!drag.owner){
+    if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)*1.2){
+      if(!drag.back||dx<=0){clearEdge();return;}
+      drag.owner='back';
+    }else if(Math.abs(dy)>=8&&Math.abs(dy)>=Math.abs(dx)){
+      drag.owner='vertical';
+    }else return;
+  }
+  if(drag.owner==='back'){
+    const now=Date.now();
+    if(now-drag.sampleTime>100){drag.sampleTime=drag.lastTime;drag.sampleX=drag.lastX;}
+    drag.lastTime=now;
+    drag.lastX=finger.clientX;
+    if(event.cancelable)event.preventDefault();
+    dragSwipe(dx,drag.width);
+    return;
+  }
+  if(!edgeAvailable())return;
+  if(!drag.direction){
+    const y=scrollTopValue();
+    if(delta>0&&y<=1){drag.direction=1;drag.anchor=drag.top?drag.y:finger.clientY;}
+    else if(delta<0&&y>=drag.scrollLimit-1){drag.direction=-1;drag.anchor=drag.bottom?drag.y:finger.clientY;}
+    else return;
+  }
+  const distance=finger.clientY-drag.anchor;
+  if(distance*drag.direction<=0){
+    releaseEdge(false);clearPullStatus();
+    drag.armed=false;drag.direction=0;drag.top=false;drag.bottom=false;return;
+  }
+  if(motionPreference.matches&&drag.direction<0)return;
+  if(!appleScroll&&event.cancelable)event.preventDefault();
+  if(!motionPreference.matches)applyEdge(distance);
+  if(drag.direction===1&&canRefreshHere()){
+    const armed=distance>=dragThreshold;
+    if(armed!==drag.armed){drag.armed=armed;if(armed)showPullStatus('松手刷新',false);else clearPullStatus();}
+  }
+}
+function refreshOverview() {
+  if(!canRefreshHere()||isDialogOpen()||modalClosing)return;
+  showPullStatus('刷新中',true);
+  // Counts are derived from the current clock and records. Never write storage here.
+  if(page==='review'){nav();updateSearch();}
+  else{const y=scrollTopValue();render(false);window.scrollTo(0,y);}
+  vibrate(8);
+  notify('已刷新');
+  pullTimer=setTimeout(()=>{clearPullStatus();},330);
+}
+function touchFinish(event) {
+  if(!touchDrag)return;
+  if(touchDrag.owner==='back'){
+    const drag=touchDrag;
+    touchDrag=null;
+    finishSwipe(event,drag);
+    return;
+  }
+  if(touchDrag.direction&&event.type==='touchend')muteGestureClick('page');
+  const refresh=touchDrag.armed&&event.type==='touchend'&&edgeAvailable()&&touchDrag.path===page&&canRefreshHere();
+  touchDrag=null;
+  releaseEdge(true);
+  if(refresh)refreshOverview();else clearPullStatus();
+}
+function wheelEdge(event) {
+  if(motionPreference.matches||appleScroll||touchDrag||waitingForBack||motionRoot.classList.contains('edge-snap')||event.ctrlKey||!edgeAvailable()||Math.abs(event.deltaX)>Math.abs(event.deltaY)||edgeBlocked(event.target,true))return;
+  const y=scrollTopValue(),delta=event.deltaY;
+  if(!delta||!(delta<0&&y<=1||delta>0&&y>=maxScroll()-1))return;
+  const unit=event.deltaMode===1?16:event.deltaMode===2?80:1;
+  wheelDistance=Math.max(-145,Math.min(145,wheelDistance-delta*unit));
+  clearTimeout(edgeTimer);
+  motionRoot.classList.remove('edge-return');
+  applyEdge(wheelDistance);
+  clearTimeout(wheelTimer);
+  wheelTimer=setTimeout(()=>{wheelDistance=0;releaseEdge(true);},80);
+}
+function bindMotion() {
+  let passive=false;
+  try{
+    const probe=Object.defineProperty({},'passive',{get:function(){passive=true;}});
+    const noop=function(){};
+    window.addEventListener('scroll-probe',noop,probe);
+    window.removeEventListener('scroll-probe',noop,probe);
+  }catch(error){}
+  const gentle=passive?{passive:true}:false;
+  const cancelable=passive?{passive:false}:false;
+  document.addEventListener('touchstart',touchStart,gentle);
+  document.addEventListener('touchmove',touchMove,cancelable);
+  document.addEventListener('touchend',touchFinish,gentle);
+  document.addEventListener('touchcancel',touchFinish,gentle);
+  bindGestures(cancelable);
+  window.addEventListener('wheel',wheelEdge,gentle);
+  window.addEventListener('scroll',onPageScroll,gentle);
+  const stopMotion=()=>{stopDockDrag();stopSheetDrag();clearSheetDrag();clearEdge();endRouteMotion();};
+  window.addEventListener('pagehide',stopMotion);
+  window.addEventListener('blur',()=>{stopDockDrag();stopSheetDrag();});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopMotion();});
+  const preferenceChanged=()=>{
+    stopMotion();updateEdgeMode();
+    if(modalClosing)finishModalClose();
+    else dialog.classList.remove('sheet-in');
+  };
+  if(motionPreference.addEventListener)motionPreference.addEventListener('change',preferenceChanged);
+  else if(motionPreference.addListener)motionPreference.addListener(preferenceChanged);
+}
+
+// A single owner handles horizontal edge back or the existing vertical edge gesture.
+const swipeUnderlay=document.querySelector('#swipe-underlay');
+let swipeOffset=0, swipeFrame=0, swipeTimer=0;
+function swipeWidth(){return document.documentElement.clientWidth||window.innerWidth||1;}
+function clearSwipe(){
+  if(swipeFrame)cancelAnimationFrame(swipeFrame);
+  clearTimeout(swipeTimer);
+  swipeFrame=0;
+  swipeOffset=0;
+  swipeUnderlay.hidden=true;
+  motionRoot.classList.remove('edge-page','edge-snap');
+  motionRoot.style.removeProperty('transform');
+}
+function paintSwipe(){
+  swipeFrame=0;
+  motionRoot.style.transform='translate3d('+swipeOffset+'px,0,0)';
+}
+function dragSwipe(distance,width){
+  if(motionPreference.matches)return;
+  swipeOffset=Math.min(width,Math.max(0,distance));
+  swipeUnderlay.hidden=false;
+  motionRoot.classList.add('edge-page');
+  if(!swipeFrame)swipeFrame=requestAnimationFrame(paintSwipe);
+}
+function snapSwipe(){
+  if(motionPreference.matches||!swipeOffset){clearSwipe();return;}
+  clearTimeout(swipeTimer);
+  if(swipeFrame)cancelAnimationFrame(swipeFrame);
+  paintSwipe();
+  swipeFrame=requestAnimationFrame(()=>{
+    swipeFrame=0;
+    motionRoot.classList.add('edge-snap');
+    motionRoot.style.transform='translate3d(0,0,0)';
+    swipeOffset=0;
+    swipeTimer=setTimeout(clearSwipe,280);
+  });
+}
+function swipeBackAllowed(){
+  return page!=='home'&&!waitingForBack&&!document.hidden;
+}
+function swipeBackExcluded(node){
+  for(;node&&node!==document.body;node=node.parentNode){
+    if(node.nodeType!==1)continue;
+    if(node.isContentEditable||has(['INPUT','TEXTAREA','SELECT','OPTION','LABEL'],node.tagName))return true;
+    if(node.classList.contains('seg')||node.classList.contains('type-strip'))return true;
+    if(has(['auto','scroll'],window.getComputedStyle(node).overflowX))return true;
+  }
+  return false;
+}
+function finishSwipe(event,drag){
+  const finger=event.changedTouches&&event.changedTouches[0];
+  const distance=Math.max(0,(finger?finger.clientX:drag.lastX)-drag.x);
+  const elapsed=Math.max(1,Date.now()-drag.sampleTime);
+  const velocity=(drag.lastX-drag.sampleX)/Math.max(1,drag.lastTime-drag.sampleTime);
+  if(event.type==='touchend')muteGestureClick('page');
+  if(event.type==='touchend'&&swipeBackAllowed()&&
+     (distance>=drag.width*.30||distance>=36&&elapsed<155&&velocity>=.55)){
+    if(requestBack(-1)){
+      if(swipeOffset)swipeTimer=setTimeout(snapSwipe,1010);
+    }else{signalBack();go('home','pop');}
+  }else snapSwipe();
+}
+
+// Suppress the pointer-generated click after a drag, while leaving keyboard clicks intact.
+let mutedClick=null,lastControlTouch=0;
+function muteGestureClick(scope){mutedClick={scope,until:Date.now()+380};}
+function filterGestureClick(event){
+  if(!mutedClick||Date.now()>mutedClick.until||event.detail===0)return;
+  const target=event.target, scope=mutedClick.scope;
+  if(scope==='dock'&&!navigation.contains(target))return;
+  if(scope==='sheet'&&!dialog.contains(target))return;
+  if(scope==='page'&&(topBar.contains(target)||navigation.contains(target)))return;
+  mutedClick=null;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+}
+function clearMutedClick(event){
+  if(event.type==='touchstart')lastControlTouch=Date.now();
+  if(event.type==='mousedown'&&Date.now()-lastControlTouch<650)return;
+  mutedClick=null;
+}
+
+function scrollToTop(){
+  if(!motionPreference.matches&&'scrollBehavior' in document.documentElement.style){
+    try{window.scrollTo({top:0,behavior:'smooth'});return;}catch(error){}
+  }
+  window.scrollTo(0,0);
+}
+function tabDirection(from,to){
+  return topPages.indexOf(to)>topPages.indexOf(from)?'tab-next':'tab-prev';
+}
+function chooseDock(next){
+  if(waitingForBack||isDialogOpen()||modalClosing||workPage(page))return;
+  if(next===page){scrollToTop();return;}
+  if(next==='home'&&!has(topPages,page)){go(next,'pop');return;}
+  go(next,tabDirection(has(topPages,page)?page:'home',next));
+}
+
+// Pointer events cover mouse and modern touch. Older WebViews use touch and mouse.
+function bindControlDrag(element,locate,move,finish,cancelable){
+  let drag=null,lastTouch=0;
+  function start(event,point,id){
+    const target=locate(event);
+    if(!target||drag)return;
+    drag={id,target,x:point.clientX,y:point.clientY,time:Date.now(),active:false};
+  }
+  function update(event,point,id){
+    if(!drag||id!==drag.id)return;
+    move(event,point,drag);
+  }
+  function complete(point,id,cancelled){
+    if(!drag||id!==drag.id)return;
+    const previous=drag;
+    drag=null;
+    if(previous.active)finish(point,previous,cancelled);
+  }
+  if(window.PointerEvent){
+    element.addEventListener('pointerdown',event=>{
+      if(event.isPrimary!==false&&event.button===0)start(event,event,event.pointerId);
+    });
+    document.addEventListener('pointermove',event=>update(event,event,event.pointerId),cancelable);
+    document.addEventListener('pointerup',event=>complete(event,event.pointerId,false));
+    document.addEventListener('pointercancel',event=>complete(event,event.pointerId,true));
+  }else{
+    element.addEventListener('touchstart',event=>{
+      if(event.touches.length!==1)return;
+      lastTouch=Date.now();
+      const point=event.touches[0];
+      start(event,point,point.identifier);
+    });
+    document.addEventListener('touchmove',event=>{
+      if(!drag||drag.id==='mouse')return;
+      if(event.touches.length!==1){complete(null,drag.id,true);return;}
+      const point=event.touches[0];
+      update(event,point,point.identifier);
+    },cancelable);
+    for(const name of ['touchend','touchcancel']){
+      document.addEventListener(name,event=>{
+        for(let index=0;index<event.changedTouches.length;index++){
+          const point=event.changedTouches[index];
+          complete(point,point.identifier,name==='touchcancel');
+        }
+      });
+    }
+    element.addEventListener('mousedown',event=>{
+      if(event.button===0&&Date.now()-lastTouch>650)start(event,event,'mouse');
+    });
+    document.addEventListener('mousemove',event=>update(event,event,'mouse'));
+    document.addEventListener('mouseup',event=>complete(event,'mouse',false));
+  }
+  return function cancel(){
+    if(!drag)return;
+    complete(null,drag.id,true);
+  };
+}
+function lockDrag(drag,primary,secondary){
+  if(drag.active)return true;
+  if(drag.rejected)return false;
+  if(Math.abs(secondary)>=8&&Math.abs(secondary)>Math.abs(primary)){drag.rejected=true;return false;}
+  if(primary<6)return false;
+  drag.active=true;
+  return true;
+}
+
+let dockFrame=0,sheetFrame=0,stopDockDrag=function(){},stopSheetDrag=function(){};
+function resetDockDrag(){
+  if(dockFrame)cancelAnimationFrame(dockFrame);
+  dockFrame=0;
+  navigation.classList.remove('scrubbing');
+  navigation.style.removeProperty('--scrub-x');
+  navigation.style.removeProperty('--scrub-light');
+}
+function moveDock(event,point,drag){
+  if(workPage(page)||isDialogOpen()||modalClosing||waitingForBack)return;
+  if(!lockDrag(drag,Math.abs(point.clientX-drag.x),point.clientY-drag.y))return;
+  if(event.cancelable)event.preventDefault();
+  if(!drag.track){
+    drag.track=navigation.querySelector('.dock-track').getBoundingClientRect();
+    drag.index=topPages.indexOf(navigation.dataset.active);
+  }
+  const step=drag.track.width/3;
+  if(!step)return;
+  const relative=point.clientX-drag.track.left;
+  const chosen=Math.max(0,Math.min(2,Math.floor(relative/step)));
+  if(chosen!==drag.index){drag.index=chosen;vibrate(6);}
+  drag.offset=Math.max(0,Math.min(2*step,relative-step/2));
+  if(!dockFrame)dockFrame=requestAnimationFrame(()=>{
+    dockFrame=0;
+    navigation.style.setProperty('--scrub-x',drag.offset+'px');
+    navigation.style.setProperty('--scrub-light',(drag.offset/step-1)*3+'px');
+    navigation.classList.add('scrubbing');
+  });
+}
+function finishDock(point,drag,cancelled){
+  muteGestureClick('dock');
+  if(!cancelled&&drag.track){
+    const index=Math.max(0,Math.min(2,Math.floor((point.clientX-drag.track.left)/(drag.track.width/3))));
+    // A release on the current tab only snaps the indicator back. A tap scrolls to top.
+    if(topPages[index]!==navigation.dataset.active)chooseDock(topPages[index]);
+  }
+  resetDockDrag();
+}
+function clearSheetDrag(){
+  if(sheetFrame)cancelAnimationFrame(sheetFrame);
+  sheetFrame=0;
+  dialog.classList.remove('sheet-drag','sheet-snap');
+  dialog.style.removeProperty('--sheet-y');
+  dialog.style.removeProperty('--sheet-dim');
+}
+function moveSheet(event,point,drag){
+  if(!isDialogOpen())return;
+  if(!lockDrag(drag,point.clientY-drag.y,point.clientX-drag.x))return;
+  if(event.cancelable)event.preventDefault();
+  drag.distance=Math.max(0,point.clientY-drag.y);
+  if(motionPreference.matches)return;
+  if(!sheetFrame)sheetFrame=requestAnimationFrame(()=>{
+    sheetFrame=0;
+    if(!isDialogOpen())return;
+    clearTimeout(modalMotionTimer);
+    dialog.classList.remove('sheet-in','sheet-snap');
+    dialog.style.setProperty('--sheet-y',drag.distance+'px');
+    dialog.style.setProperty('--sheet-dim',String(Math.max(.16,1-drag.distance/230)));
+    dialog.classList.add('sheet-drag');
+  });
+}
+function finishSheet(point,drag,cancelled){
+  muteGestureClick('sheet');
+  if(sheetFrame)cancelAnimationFrame(sheetFrame);
+  sheetFrame=0;
+  if(!isDialogOpen())return;
+  const distance=point?Math.max(0,point.clientY-drag.y):drag.distance||0;
+  if(!cancelled&&(distance>=84||distance>=34&&distance/Math.max(1,Date.now()-drag.time)>.65)){
+    closeDialog();
+    return;
+  }
+  if(!dialog.classList.contains('sheet-drag'))return;
+  dialog.classList.add('sheet-snap');
+  dialog.style.setProperty('--sheet-y','0px');
+  dialog.style.setProperty('--sheet-dim','1');
+  clearTimeout(modalMotionTimer);
+  modalMotionTimer=setTimeout(clearSheetDrag,290);
+}
+function bindGestures(cancelable){
+  document.addEventListener('click',filterGestureClick,true);
+  document.addEventListener('touchstart',clearMutedClick,true);
+  document.addEventListener(window.PointerEvent?'pointerdown':'mousedown',clearMutedClick,true);
+  stopDockDrag=bindControlDrag(navigation,()=>!workPage(page)&&!isDialogOpen()&&!modalClosing,moveDock,finishDock,cancelable);
+  stopSheetDrag=bindControlDrag(dialog,event=>{
+    const button=nearestButton(event.target);
+    return isDialogOpen()&&button&&button.classList.contains('sheet-grabber');
+  },moveSheet,finishSheet,cancelable);
+}
+
+rememberScrollRestoration();
+bindMotion();
+recordRoute('home',false,'replace');
+go('home');
+</script>
+</body>
+</html>
