@@ -1,32 +1,105 @@
-# 离线学习网站 / 闭卷复习台制作规范
+# 离线学习网站 / 闭卷复习台通用制作规范
 
-本规范记录环境微生物学 185 题闭卷复习台的制作要求。后续改版须保留原有题库、功能和学习记录；视觉调整须满足原有兼容性与性能要求。120 Hz 为设计目标，实际帧率需在目标设备上测量。
+本规范适用于手机和电脑上的单文件离线学习网页。环境微生物学闭卷复习台以 **185 题**为核对基线。其他课程沿用这些要求时，按各自经确认的题库核对。改版须保留既有功能、题库内容和学习记录。标有“可选”的功能按需启用。
 
-## 1. 架构与兼容性
-- 纯离线单文件 HTML（`<meta charset="utf-8">`），零外部 CDN、字体、图片依赖。
-- 配置 `viewport-fit=cover`，固定顶栏/底栏/提示条适配 `env(safe-area-inset-top/bottom/left/right)`。
-- 兼容国产浏览器内核，禁用：`Object.hasOwn`、`<dialog>.showModal()`、正则 `\p{Script=Han}`、CSS 逻辑属性（`margin-inline` / `padding-inline` / `inset`）、`scrollIntoView({behavior:'instant'})`。
-- 改版严禁删减或篡改既有题库与数据，修改后必须校验 JS 语法、题量与重复 ID。
+## 1. 架构、离线体验与兼容性底线
 
-## 2. 数据与基础交互
-- 路由返回栈：使用 `history.pushState` / `popstate` / `hashchange` 接入浏览器/手机原生返回键。
-- 存档与备份：`localStorage` 持久化并兼容旧版迁移，支持 JSON 导入/导出及复制粘贴备份。
-- 状态与无障碍：`visibilitychange` 切后台暂停计时、`navigator.vibrate` 可降级触控震动，适配 `prefers-reduced-motion` / `prefers-reduced-transparency` / `prefers-contrast`。
+### 单文件与独立应用体验
 
-## 3. 视觉风格（苹果生态 Liquid Glass）
-- 中性灰克制配色：浅色 `#F2F2F7`、深色 `#000000`，默认跟随系统并支持手动切换。
-- 控制层（顶栏按钮、底部 Dock、弹窗、提示条）使用实时 `backdrop-filter: blur(...) saturate(...)` 与高光描边；内容卡片保持高不透明度保证阅读清晰。
-- 极简浮动导航：顶部浮动圆形玻璃按钮（返回 `<` / 外观与设置 `◐`），底部浮动胶囊 Tab Dock。
+- 交付一个带 `<meta charset="utf-8">` 的 HTML 文件。脚本、样式和题库均内嵌，外部 CDN、外部字体和外部图片依赖均为零。断网后首次打开即可练习。
+- 为独立应用体验（PWA 就绪）配置 `viewport-fit=cover` 和 `<meta name="apple-mobile-web-app-capable" content="yes">`。图标使用内联 SVG data URI，主题变化时同步更新 `<meta name="theme-color">` 的 `content` 值。
+- 固定顶栏、底栏和提示条统一处理 `env(safe-area-inset-top)`、`env(safe-area-inset-bottom)`、`env(safe-area-inset-left)`、`env(safe-area-inset-right)`。横竖屏切换后，内容与可点区域都应避开屏幕遮挡区。
 
-## 4. 原生级手势反馈
-- 底部 Dock 支持点击切换与左右拖动滑动（scrubbing）预览，指示器纯 GPU `translate3d` 位移。
-- 支持左边缘右滑返回上一页、Sheet 顶部 grabber 下拉关闭、触底橡皮筋回弹、总览页下拉刷新。
-- 拖动结束后屏蔽合成 `click` 防误触；输入控件与横向滚动区排除边缘返回手势。
+### 国产浏览器内核兼容
 
-## 5. 120Hz 高帧率性能红线
-- 严禁双重整页克隆：转场最多保留一份轻量旧页面快照（仅清理重复 `id`），新页面直接由真实容器 `#app-motion` 上 GPU 位移。
-- 动画仅用 `transform: translate3d(...)` 与 `opacity`，禁用满屏移动的 `box-shadow` 与重复 `radial-gradient` 层，覆盖页边缘用 `1px` 细线（`border-left`）。
-- 转场期间在移动层临时关闭 `backdrop-filter` 和重阴影，结束自动恢复液态玻璃；顶栏和底栏位于移动层外，保持实时模糊不断档。
-- 背景光影/噪点层提前用 `transform: translate3d(0,0,0)` + `will-change: transform` 固定在独立 GPU 合成层。
-- 转场用 `requestAnimationFrame` 统一起跑首帧，`animationend` + 超时兜底收尾；焦点恢复延后到动画结束后执行；`touchStart` 缓存 `maxScroll()`，禁止在 `touchMove` 每帧读取 `scrollHeight`。
-- 动画曲线 `cubic-bezier(.22,1,.36,1)`，`push/pop` 约 260ms，Tab 切换约 220ms。
+以下写法在交付文件中禁用。扫描时按 JavaScript、正则表达式和 CSS 的上下文分别检查。
+
+| 类别 | 禁用写法 |
+| --- | --- |
+| 对象属性检查 | `Object.hasOwn` |
+| 原生模态框 | 在 `<dialog>` 上调用 `showModal()`，即 `<dialog>.showModal()` |
+| 汉字匹配 | 正则 `\p{Script=Han}` |
+| CSS 布局 | `margin-inline`、`padding-inline` 等逻辑属性，以及 `inset` 定位简写 |
+| 滚动行为 | `scrollIntoView({behavior:'instant'})` |
+
+这里禁用的 `inset` 指定位属性。玻璃内晕所用的 `box-shadow: inset …` 是阴影写法，按第 3 节处理。
+
+### 数据保护与大题库
+
+改版前保存原始题库和进度备份。禁止删减、截断或篡改已有题目和学习进度。逐题按 ID 比对题干、选项、答案和得分点，核对记录仍指向原题。清单超过 **150 条** 时必须分页或增量渲染，首帧只构建当前批次的 DOM，后续批次须能访问全部条目。
+
+## 2. 数据流、路由与基础交互
+
+| 场景 | 实现与验收要求 |
+| --- | --- |
+| 原生返回栈 | 用 `history.pushState` 记录页面状态，通过 `popstate` 和 `hashchange` 响应浏览器及手机返回键。切页时局部更新内容，避免整页硬跳转。一次返回只退一层。 |
+| 存档与迁移 | 使用 `localStorage` 持久化进度。升级时兼容旧版数据，迁移后按题号核对作答次数、错题、复习阶段和到期时间。再次打开时避免重复迁移。 |
+| 备份与恢复 | 支持 JSON 导出、导入和复制粘贴备份。导入前校验格式，失败时保留现有记录。可选提醒仅在长期未备份且新增记录较多时，在设置图标旁显示小圆点。 |
+| 计时与触觉 | 监听 `visibilitychange`，切至后台时自动暂停计时。触控震动用 `navigator.vibrate`，缺少支持或调用失败时仍可正常作答。 |
+| 辅助功能 | 响应 `prefers-reduced-motion` 减少位移与缩放，响应 `prefers-reduced-transparency` 提高表面不透明度并关闭模糊，响应 `prefers-contrast` 增强文字和控件边界的对比度。 |
+
+**可选学习功能**
+
+- 简化间隔重复。根据“会 / 模糊 / 不会”更新下次到期时间并生成复习队列。
+- 主观题单手速背。先遮住关键词或得分点，轻点揭示，再次轻点可重新遮住。
+
+## 3. 苹果生态 Liquid Glass 视觉规范
+
+### 亮色与暗色分层
+
+默认跟随系统，允许用户手动切换主题。用中性灰光影拉开背景明暗差，避免大面积彩色光斑。正文与浮动控件分别调节透明度。
+
+| 区域 | 浅色 | 深色 |
+| --- | --- | --- |
+| 背景 | `#F2F2F7` | `#000000` |
+| 题干、答案与长段正文 | 高不透明度的浅色阅读卡片 | 高不透明度的深色阅读卡片 |
+| 顶部圆形按钮、底部胶囊 Dock、弹窗与提示条 | 清澈明亮的实时玻璃 | 烟熏半透明深灰，背景不透明度约 `0.48–0.56` |
+
+浮层透明度仅作用于背景，文字和图标保持清晰。不支持模糊效果或用户要求降低透明度时，使用可读的实色表面。
+
+### 玻璃厚度与控件结构
+
+- 用纯 CSS 在左上、右下绘制对角双弧形高光边，配合柔和的 `inset` 边缘内晕。静止时 `backdrop-filter` 的模糊半径取 `26px–28px`，饱和度取 `190%–210%`。参考值为 `backdrop-filter: blur(27px) saturate(200%) brightness(1.06)`，暗色可适当提高 `brightness`。
+- 禁用 SVG `feDisplacementMap` 像素折射滤镜，规避 Safari 和国产浏览器的渲染兼容及滑动性能风险。
+- 顶部只保留返回 `<` 和外观与设置 `◐` 两个浮动圆形玻璃按钮，省去重复的“返回首页”。底部使用浮动胶囊 Tab Dock。
+- 列表与设置项优先用极细的半透明分割线，亮色可用 `rgba(0,0,0,.10)`，暗色可用 `rgba(255,255,255,.12)`。避免多层嵌套边框，卡片阴影宽而淡。
+
+## 4. 原生级手势与液态张力反馈
+
+| 操作 | 预期反馈 |
+| --- | --- |
+| 点击或左右拖动 Dock | 点击切换标签，左右拖动时连续预览（scrubbing）。指示器用 GPU 合成的 `translate3d` 移动，高光边轻微跟随。 |
+| 轻按或拖动浮动圆形按钮、Dock 胶囊 | 放大至原尺寸的 1.04–1.06 倍并提亮高光，例如 `scale(1.05)`。 |
+| 轻按普通列表行或答题选项 | 以 `scale(0.97)` 轻压，松开后复位。 |
+| 左边缘右滑 | 返回上一页。可选视差预览让底层上一页快照随手指从 `-24%` 移至 `0%`。 |
+| 下拉弹窗 | 从 Sheet 顶部拖动条（grabber）向下拖动关闭。 |
+| 滚动与刷新 | 触底提供橡皮筋回弹。总览、清单和进度页均支持在顶部下拉刷新。 |
+
+拖动结束后屏蔽紧随其后的合成 `click`，一次手势只触发一次操作。输入控件和横向滚动区域排除左边缘返回手势，确保选字、输入和横向浏览可正常使用。
+
+## 5. 120 Hz 高帧率转场性能红线
+
+120 Hz 是目标设备的刷新率。验收时记录设备、浏览器、刷新率设置和实测帧率。
+
+### 图层与合成
+
+1. **禁止双重整页克隆。** 转场最多保留一份轻量旧页面快照，仅清理重复 `id`。新页面直接移动真实容器 `#app-motion`。
+2. **仅动画合成属性。** 页面位移和淡入淡出只用 `transform: translate3d(...)` 与 `opacity`。禁用随整屏移动的 `box-shadow` 和重复的 `radial-gradient` 层。覆盖页边缘使用 `1px` 的 `border-left` 细线。
+3. **移动层临时去模糊。** 转场期间关闭 `.motion-stage`、`#app-motion.route-active`、`#app-motion.edge-page` 上的 `backdrop-filter` 与重阴影，收尾时立即恢复。顶部按钮与底部 Dock 留在移动层外，实时模糊保持连续。
+4. **独立背景层。** 背景光影和噪点层预先设置 `transform: translate3d(0,0,0)` 与 `will-change: transform`，使其独立合成。
+
+### 手势、首帧与收尾
+
+- 在 `touchStart` 一次性缓存 `maxScroll()`。禁止在 `touchMove` 每帧读取 `scrollHeight`，避免拖动期间强制同步布局。
+- 通过 `requestAnimationFrame` 统一启动首帧。使用 `cubic-bezier(.22,1,.36,1)`，入栈和出栈（`push/pop`）约 `260ms`，Tab 切换约 `220ms`。
+- 监听 `animationend` 并设置超时兜底。两条路径共用一次收尾操作，移除旧快照、恢复滤镜和阴影，动画结束后再恢复焦点。
+
+## 6. 每次改版强制自检清单
+
+每次修改网页后逐项记录结果。以下三项全部通过后，再按改动范围复测第 1 至 5 节的对应场景。
+
+- [ ] **脚本语法**。按文档顺序提取并合并全部 `<script>` 的脚本内容，保存为临时文件 `combined.js`。运行 `node --check combined.js`，要求退出码为 0，语法错误为 0。
+- [ ] **题库完整性**。对照改版前基线核对总量，环境微生物学版本应为 185 题。逐题检查 ID、题型、题干、答案和各题型必填字段，要求重复 ID、缺失字段和异常条目均为 0。用旧备份核对题目与学习进度的对应关系。
+- [ ] **静态扫描**。扫描交付 HTML 及内嵌脚本和样式中的资源引用、网络请求、禁用写法和 SVG 滤镜。要求未授权的外部 HTTP/HTTPS 或 CDN 链接为 0，第 1 节禁用写法与第 3 节禁用滤镜命中数均为 0。
+
+文档导航 · [项目总结](README.md) · [更新记录](CHANGELOG.md)
